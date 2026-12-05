@@ -2,7 +2,8 @@
 
 This directory documents how the groups of degrees 49, 50 and 51 in
 `data/trans49*.grp`, `data/trans50*.grp` and `data/trans51*.grp` were
-obtained. It is not needed to use the library.
+obtained. It is not needed to use the library. The groups were computed
+with AI tools on the initiative of Stefanos Aivazidis.
 
 | Degree | Imprimitive | Primitive | Total |
 | --- | ---: | ---: | ---: |
@@ -14,10 +15,10 @@ All computations used GAP 4.16.1 with TransGrp 3.6.5 and PrimGrp 4.0.3.
 
 ## Degrees 49 and 50
 
-The groups of degrees 49 and 50 were determined by Stefanos Aivazidis. The
-manuscript `paper/transitive_groups_49_50.pdf` contains the completeness
-and conjugacy arguments. The GAP sources are in `degree49/` and `degree50/`,
-the logs of the original runs in their `logs/` subdirectories.
+The manuscript `paper/transitive_groups_49_50.pdf` contains the
+completeness and conjugacy arguments. The GAP sources are in `degree49/`
+and `degree50/`, the logs of the original runs in their `logs/`
+subdirectories.
 
 Degree 49 follows the classification of groups of prime-square degree by
 Dobson and Witte. Run `sh run_all.sh` in a copy of `degree49/` with

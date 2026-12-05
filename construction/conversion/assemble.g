@@ -4,12 +4,10 @@
 LoadPackage("transgrp");;
 Read("splittrans");;
 (function()
-local deg,recs,f,n,grps,props,i,g,min,open,out,owner,over,o,r;
+local deg,recs,f,n,grps,props,i,g,min,open,out,over,o,r;
   # minimality decided separately for the groups the fast tests left open:
   # [degree, construction index, minimal?]
   over:=ReadAsFunction("open_cases_result.g")();
-  owner:=rec(49:="2026, Stefanos Aivazidis",50:="2026, Stefanos Aivazidis",
-             51:="2026, Benjamin Sambale");
   for deg in [49,50,51] do
     recs:=[];
     for f in Filtered(DirectoryContents("out"),
@@ -29,7 +27,7 @@ local deg,recs,f,n,grps,props,i,g,min,open,out,owner,over,o,r;
       g:=Group(grps[i]);
       Assert(0,Size(g)=props[i][1] and IsTransitive(g,[1..deg]));
     od;
-    COPYRIGHT:=Concatenation(owner.(deg),"\n");
+    COPYRIGHT:="";
     PrintTransGrps(deg,grps,props);
     min:=Filtered([1..n],i->recs[i][3]=true);
     open:=Filtered([1..n],i->recs[i][3]="open");

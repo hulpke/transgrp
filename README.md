@@ -3,8 +3,8 @@ A package for the library of transitive groups.
 Groups of degree 15-30 are due to Alexander Hulpke
 Degree 32 is due to John Cannon and Derek Holt
 Degree 34-48 is due to Derek Holt and Gordon Royle.
-Degrees 49 and 50 are due to Stefanos Aivazidis, degree 51 to Benjamin Sambale.
-The directory construction/ documents how these three degrees were obtained.
+Degrees 49, 50 and 51 were computed with AI tools on the initiative of
+Stefanos Aivazidis; see construction/.
 
 Groups of degree 32 need to be downloaded separately (~300MB) from
 https://www.math.colostate.edu/~hulpke/transgrp/trans32.tgz
