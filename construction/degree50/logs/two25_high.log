@@ -1,0 +1,46 @@
+two-block n=25 L=189 raw kernels=12
+two-block n=25 L=189 kernels=12 pairs=24 ms=6077
+two-block n=25 L=190 raw kernels=6
+two-block n=25 L=190 kernels=6 pairs=10 ms=3283
+two-block n=25 L=191 raw kernels=22
+two-block n=25 L=191 kernels=22 pairs=44 ms=9627
+two-block n=25 L=192 raw kernels=3
+two-block n=25 L=192 kernels=3 pairs=7 ms=2343
+two-block n=25 L=193 raw kernels=5
+two-block n=25 L=193 kernels=5 pairs=9 ms=6613
+two-block n=25 L=194 raw kernels=5
+two-block n=25 L=194 kernels=5 pairs=11 ms=4453
+two-block n=25 L=195 raw kernels=4
+two-block n=25 L=195 kernels=4 pairs=6 ms=2617
+two-block n=25 L=196 raw kernels=4
+two-block n=25 L=196 kernels=4 pairs=6 ms=3629
+two-block n=25 L=197 raw kernels=6
+two-block n=25 L=197 kernels=6 pairs=10 ms=7645
+two-block n=25 L=198 raw kernels=9
+two-block n=25 L=198 kernels=9 pairs=17 ms=9778
+two-block n=25 L=199 raw kernels=6
+two-block n=25 L=199 kernels=6 pairs=12 ms=6268
+two-block n=25 L=200 raw kernels=12
+two-block n=25 L=200 kernels=12 pairs=20 ms=6518
+two-block n=25 L=201 raw kernels=7
+two-block n=25 L=201 kernels=7 pairs=11 ms=8054
+two-block n=25 L=202 raw kernels=18
+two-block n=25 L=202 kernels=18 pairs=35 ms=16563
+two-block n=25 L=203 raw kernels=7
+two-block n=25 L=203 kernels=7 pairs=11 ms=7758
+two-block n=25 L=204 raw kernels=25
+two-block n=25 L=204 kernels=25 pairs=49 ms=20682
+two-block n=25 L=205 raw kernels=4
+two-block n=25 L=205 kernels=4 pairs=9 ms=4474
+two-block n=25 L=206 raw kernels=7
+two-block n=25 L=206 kernels=7 pairs=17 ms=8687
+two-block n=25 L=207 raw kernels=5
+two-block n=25 L=207 kernels=5 pairs=7 ms=6853
+two-block n=25 L=208 raw kernels=5
+two-block n=25 L=208 kernels=5 pairs=7 ms=6302
+two-block n=25 L=209 raw kernels=15
+two-block n=25 L=209 kernels=15 pairs=25 ms=13765
+two-block n=25 L=210 raw kernels=2
+two-block n=25 L=210 kernels=2 pairs=3 ms=871
+two-block n=25 L=211 raw kernels=3
+two-block n=25 L=211 kernels=3 pairs=4 ms=10063

@@ -1,0 +1,32 @@
+normal Sylow p=3 classes=4 stats=[ [ "C1", 6, 2 ], [ "C2", 6, 2 ] ]
+grid p=3 raw=4 classes=4
+exceptional p=3 classes=5 stats=[ [ 1, 2 ], [ 2, 3 ] ]
+quotient p=3 m=2 H=1 kernels=4 raw=4 classes=4 ms=7
+quotient p=3 m=2 H=2 kernels=4 raw=6 classes=6 ms=7
+full Sylow p=3 classes before final filtering=10 stats=
+[ [ 1, [ [ "affine", 4 ] ] ], [ 2, [ [ "affine", 6 ] ] ] ]
+final conjugacy filtering p=3 candidates=34
+CENSUS p=3 counts=[ 11, 4, 4, 5, 10, 34 ] cpu_ms=100
+CATALOGUE MATCH degree=9 groups=34 bijective=true
+normal Sylow p=5 classes=42 stats=[ [ "C1", 20, 3 ], [ "C2", 20, 3 ], 
+  [ "E2", 80, 15 ], [ "C3", 20, 3 ], [ "E3", 80, 15 ], [ "C4", 20, 3 ] ]
+grid p=5 raw=23 classes=23
+exceptional p=5 classes=23 stats=[ [ 1, 3 ], [ 2, 5 ], [ 3, 7 ], [ 4, 3 ], 
+  [ 5, 5 ] ]
+quotient p=5 m=4 H=1 kernels=9 raw=9 classes=9 ms=31
+quotient p=5 m=2 H=1 kernels=4 raw=4 classes=4 ms=9
+quotient p=5 m=4 H=2 kernels=9 raw=15 classes=15 ms=42
+quotient p=5 m=2 H=2 kernels=4 raw=6 classes=6 ms=12
+quotient p=5 m=4 H=3 kernels=9 raw=21 classes=21 ms=53
+quotient p=5 m=2 H=3 kernels=4 raw=6 classes=6 ms=44
+quotient p=5 m=4 H=4 kernels=9 raw=9 classes=9 ms=158
+quotient p=5 m=2 H=4 kernels=4 raw=4 classes=4 ms=31
+quotient p=5 m=4 H=5 kernels=9 raw=15 classes=15 ms=280
+quotient p=5 m=2 H=5 kernels=4 raw=6 classes=6 ms=38
+full Sylow p=5 classes before final filtering=95 stats=
+[ [ 1, [ [ "affine", 9 ], [ 4, 4 ] ] ], [ 2, [ [ "affine", 15 ], [ 4, 6 ] ] ],
+  [ 3, [ [ "affine", 21 ], [ 4, 6 ] ] ], [ 4, [ [ "affine", 9 ], [ 4, 4 ] ] ],
+  [ 5, [ [ "affine", 15 ], [ 4, 6 ] ] ] ]
+final conjugacy filtering p=5 candidates=211
+CENSUS p=5 counts=[ 28, 42, 23, 23, 95, 211 ] cpu_ms=18484
+CATALOGUE MATCH degree=25 groups=211 bijective=true

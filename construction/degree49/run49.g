@@ -1,0 +1,14 @@
+Read("census_common.g");;
+Read("verify49.g");;
+start49:=Runtime();;
+prim49:=List([1..NrPrimitiveGroups(49)],i->PrimitiveGroup(49,i));;
+normal49:=T49NormalSylow(7);;
+grid49:=T49Grid(7);;
+exc49:=T49Exceptional(7);;
+full49:=T49FullSylow(7,"data");;
+all49:=Concatenation(prim49,normal49,grid49,exc49,full49);;
+T49Dump("data/transitive_degree49.g",all49,49);;
+PrintTo("data/counts_degree49.g","return ",List([prim49,normal49,grid49,exc49,full49,all49],Length),";\n");
+T49Verify(prim49,normal49,grid49,exc49,full49,"data");;
+Print("CPU MS DEGREE49 INCLUDING VERIFICATION ",Runtime()-start49,"\n");
+QUIT;

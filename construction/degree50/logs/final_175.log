@@ -1,0 +1,2 @@
+two-block n=25 L=175 raw kernels=6
+two-block n=25 L=175 kernels=6 pairs=13 ms=24617

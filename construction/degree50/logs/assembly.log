@@ -1,0 +1,3 @@
+ASSEMBLED 15527 classes: [ [ "binary", 3587 ], [ "two25", 6401 ], 
+  [ "affine5", 4818 ], [ "simple5", 414 ], [ "simple10", 298 ], 
+  [ "primitive", 9 ] ]; two25 raw=6911 ms=44663

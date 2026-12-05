@@ -1,0 +1,65 @@
+binary-fast n=3 H=1 submodules=4 orbits=4 classes=3 ms=40
+binary-fast n=3 H=2 submodules=4 orbits=4 classes=5 ms=13
+VERIFIED binary degree=6 bijection=8
+binary-fast n=5 H=1 submodules=4 orbits=4 classes=3 ms=10
+binary-fast n=5 H=2 submodules=4 orbits=4 classes=5 ms=18
+binary-fast n=5 H=3 submodules=4 orbits=4 classes=5 ms=18
+binary-fast n=5 H=4 submodules=4 orbits=4 classes=3 ms=51
+binary-fast n=5 H=5 submodules=4 orbits=4 classes=5 ms=67
+VERIFIED binary degree=10 bijection=21
+binary-fast n=7 H=1 submodules=8 orbits=6 classes=5 ms=20
+binary-fast n=7 H=2 submodules=4 orbits=4 classes=5 ms=25
+binary-fast n=7 H=3 submodules=8 orbits=6 classes=5 ms=27
+binary-fast n=7 H=4 submodules=4 orbits=4 classes=5 ms=23
+binary-fast n=7 H=5 submodules=6 orbits=6 classes=9 ms=568
+binary-fast n=7 H=6 submodules=4 orbits=4 classes=3 ms=136
+binary-fast n=7 H=7 submodules=4 orbits=4 classes=5 ms=236
+VERIFIED binary degree=14 bijection=37
+binary-fast n=9 H=1 submodules=8 orbits=8 classes=7 ms=45
+binary-fast n=9 H=2 submodules=32 orbits=10 classes=9 ms=88
+binary-fast n=9 H=3 submodules=8 orbits=8 classes=11 ms=71
+binary-fast n=9 H=4 submodules=16 orbits=16 classes=23 ms=127
+binary-fast n=9 H=5 submodules=32 orbits=10 classes=14 ms=94
+binary-fast n=9 H=6 submodules=8 orbits=8 classes=7 ms=51
+binary-fast n=9 H=7 submodules=8 orbits=8 classes=7 ms=56
+binary-fast n=9 H=8 submodules=16 orbits=12 classes=25 ms=192
+binary-fast n=9 H=9 submodules=8 orbits=6 classes=8 ms=57
+binary-fast n=9 H=10 submodules=8 orbits=8 classes=11 ms=79
+binary-fast n=9 H=11 submodules=8 orbits=8 classes=11 ms=89
+binary-fast n=9 H=12 submodules=8 orbits=8 classes=11 ms=90
+binary-fast n=9 H=13 submodules=8 orbits=8 classes=11 ms=88
+binary-fast n=9 H=14 submodules=4 orbits=4 classes=5 ms=75
+binary-fast n=9 H=15 submodules=4 orbits=4 classes=5 ms=85
+binary-fast n=9 H=16 submodules=8 orbits=6 classes=12 ms=91
+binary-fast n=9 H=17 submodules=8 orbits=8 classes=7 ms=57
+binary-fast n=9 H=18 submodules=8 orbits=8 classes=19 ms=132
+binary-fast n=9 H=19 submodules=4 orbits=4 classes=9 ms=78
+binary-fast n=9 H=20 submodules=8 orbits=8 classes=11 ms=101
+binary-fast n=9 H=21 submodules=8 orbits=8 classes=11 ms=104
+binary-fast n=9 H=22 submodules=8 orbits=8 classes=11 ms=148
+binary-fast n=9 H=23 submodules=4 orbits=4 classes=3 ms=39
+binary-fast n=9 H=24 submodules=8 orbits=8 classes=19 ms=161
+binary-fast n=9 H=25 submodules=8 orbits=8 classes=15 ms=174
+binary-fast n=9 H=26 submodules=4 orbits=4 classes=5 ms=66
+binary-fast n=9 H=27 submodules=4 orbits=4 classes=3 ms=276
+binary-fast n=9 H=28 submodules=8 orbits=8 classes=23 ms=283
+binary-fast n=9 H=29 submodules=8 orbits=8 classes=17 ms=194
+binary-fast n=9 H=30 submodules=8 orbits=8 classes=17 ms=199
+binary-fast n=9 H=31 submodules=8 orbits=8 classes=29 ms=357
+binary-fast n=9 H=32 submodules=4 orbits=4 classes=3 ms=236
+binary-fast n=9 H=33 submodules=4 orbits=4 classes=3 ms=433
+binary-fast n=9 H=34 submodules=4 orbits=4 classes=5 ms=607
+VERIFIED binary degree=18 bijection=387
+simple m=10 n=3 S=1 H=1 classes=4 stats=
+[ [ 3, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=41
+simple m=10 n=3 S=1 H=2 classes=6 stats=
+[ [ 3, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=38
+simple m=10 n=3 S=3 H=1 classes=30 stats=
+[ [ 3, 35, 30, 30, 30 ], [ 1, 5, 5, 5, 0 ] ] ms=177
+simple m=10 n=3 S=3 H=2 classes=55 stats=
+[ [ 3, 25, 25, 55, 55 ], [ 1, 5, 5, 11, 0 ] ] ms=338
+simple m=10 n=3 S=8 H=1 classes=4 stats=
+[ [ 3, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=86
+simple m=10 n=3 S=8 H=2 classes=6 stats=
+[ [ 3, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=113
+VERIFIED primitive-local degree30 bijection=105

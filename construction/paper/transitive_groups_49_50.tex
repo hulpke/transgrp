@@ -1,0 +1,842 @@
+\documentclass[a4paper,12pt,reqno]{amsart}
+\usepackage{amsmath,amsthm,amssymb,amscd}
+\usepackage{fullpage}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{thmtools}
+\usepackage[shortlabels]{enumitem}
+\setlist[enumerate,1]{label={\upshape(\roman*)}}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{csquotes}
+\usepackage[
+  activate={true,nocompatibility},
+  final,
+  tracking=true,
+  kerning=true,
+  spacing=true
+]{microtype}
+\microtypecontext{spacing=nonfrench}
+\usepackage[
+  pdfencoding=unicode,
+  pdftex,
+  bookmarks=true,
+  bookmarksnumbered=true
+]{hyperref}
+\definecolor{citecolour}{rgb}{0.0,0.0,0.8}
+\colorlet{linkcolour}{green!50!black}
+\hypersetup{
+  colorlinks,
+  breaklinks,
+  linkcolor=linkcolour,
+  citecolor=citecolour,
+  filecolor=linkcolour,
+  urlcolor=linkcolour
+}
+\urlstyle{same}
+
+\mathtoolsset{showonlyrefs}
+
+% Adjust theorem spacing to account for parskip.
+\begingroup
+  \makeatletter
+  \@for\theoremstyle:=definition,remark,plain\do{%
+    \expandafter\g@addto@macro\csname th@\theoremstyle\endcsname{%
+      \addtolength\thm@preskip\parskip
+    }%
+  }
+\endgroup
+
+% Main theorems labelled A, B, C, ...
+\newtheorem{prevtheorem}{Theorem}
+\renewcommand*{\theprevtheorem}{\Alph{prevtheorem}}
+\providecommand*{\prevtheoremautorefname}{Theorem}
+
+% Theorem environments.
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{question}[theorem]{Question}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+% General notation.
+\newcommand{\md}[1]{\,\left(\textnormal{mod}\ #1\right)}
+\newcommand{\card}[1]{\left\lvert #1\right\rvert}
+\newcommand{\gensub}[1]{\left\langle #1\right\rangle}
+
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\geq}{\geqslant}
+
+% Group-theoretic operators.
+\DeclareMathOperator{\fratt}{\boldsymbol{\Phi}}
+\DeclareMathOperator{\fitt}{\mathbf{F}}
+\DeclareMathOperator{\zent}{\mathbf{Z}}
+\DeclareMathOperator{\cent}{\mathbf{C}}
+\DeclareMathOperator{\aut}{\mathbf{Aut}}
+\DeclareMathOperator{\inn}{\mathbf{Inn}}
+\DeclareMathOperator{\out}{\mathbf{Out}}
+\DeclareMathOperator{\soc}{\mathbf{Soc}}
+\DeclareMathOperator{\syl}{\mathbf{Syl}}
+\DeclareMathOperator{\core}{\mathbf{Core}}
+
+% Use one global Arabic sequence of right-hand equation numbers.
+\makeatletter
+\@removefromreset{equation}{section}
+\makeatother
+\renewcommand{\theequation}{\arabic{equation}}
+
+% Proofs and solutions.
+\renewcommand{\qedsymbol}{\ensuremath{\blacksquare}}
+
+\newenvironment{proofof}[1][Proof]
+  {\begin{proof}[{\upshape\bfseries #1}]}
+  {\end{proof}}
+
+\newenvironment{solution}[1][Solution]
+  {\begin{proof}[{\upshape\bfseries #1}]}
+  {\end{proof}}
+
+\newenvironment{proofofref}[1]
+  {\begin{proofof}[Proof of \autoref{#1}]}
+  {\end{proofof}}
+
+% Additional notation; the canonical preamble above is unchanged.
+\usepackage{needspace}
+% Explicit PDF anchors for the shared theorem counter.
+\providecommand*{\theHtheorem}{}
+\renewcommand*{\theHtheorem}{\thesection.\arabic{theorem}}
+\providecommand*{\theHlemma}{}
+\renewcommand*{\theHlemma}{\thesection.\arabic{theorem}}
+\providecommand*{\theHproposition}{}
+\renewcommand*{\theHproposition}{\thesection.\arabic{theorem}}
+\providecommand*{\theHcorollary}{}
+\renewcommand*{\theHcorollary}{\thesection.\arabic{theorem}}
+
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Alt}{Alt}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\PSU}{PSU}
+\DeclareMathOperator{\AGL}{AGL}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}[2]{\mathbf N_{#1}(#2)}
+\newcommand{\C}[2]{\mathbf C_{#1}(#2)}
+\newcommand{\Osub}[2]{\mathbf O_{#1}(#2)}
+\newcommand{\Hone}{\mathrm H^1}
+\newcommand{\Zcoc}{\mathrm Z^1}
+\newcommand{\Bcoc}{\mathrm B^1}
+\newcommand{\file}[1]{\texttt{\nolinkurl{#1}}}
+\hypersetup{pdftitle={The transitive groups of degrees 49 and 50},
+  pdfauthor={Stefanos Aivazidis},
+  pdfsubject={GAP computations of the transitive groups of degrees 49 and 50}}
+\raggedbottom
+
+\title[Transitive groups of degrees 49 and 50]{The transitive groups of degrees 49 and 50}
+\author{Stefanos Aivazidis}
+\date{}
+\subjclass[2020]{20B40, 20B35, 20-08}
+\keywords{transitive permutation group, block system, subgroup enumeration, first cohomology}
+
+\begin{document}
+\begin{abstract}
+We describe GAP computations of representatives of the $545$ conjugacy
+classes of transitive subgroups of $S_{49}$ and the $15\,527$ classes
+of transitive subgroups of $S_{50}$. For degree $49$ we use the
+classification of groups of prime-squared degree. For degree $50$ we
+construct the groups from their actions on blocks of sizes $2$, $25$,
+$5$, and $10$. The representatives and programs are included in an
+electronic supplement.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+
+We describe the construction of the transitive groups of degrees $49$
+and $50$, up to conjugacy in the symmetric group. There are $545$ groups
+of degree $49$ and $15\,527$ of degree $50$, including $40$ and $9$
+primitive groups, respectively. The computations were carried out in GAP
+\cite{GAP}. They use the existing primitive-group catalogue
+\cite{CouttsQuickRoneyDougal2011} and the transitive-group catalogues
+in degrees at most $25$.
+
+There are two rather different calculations. In degree $49$, the
+classification of Dobson and Witte \cite{DobsonWitte2002} gives a
+short list of possibilities for a Sylow $7$-subgroup and separates the
+imprimitive groups into four cases. Most of the work then takes place
+in small normalizer quotients. In degree $50$, we first construct the
+groups preserving a partition into pairs, and then those preserving a
+partition into two blocks of size $25$. These constructions overlap.
+After removing the groups already obtained, the remaining imprimitive
+groups have minimal blocks of size $5$ or $10$.
+
+Our constructions use the methods of Hulpke \cite{Hulpke2005},
+Cannon and Holt \cite{CannonHolt2008}, and Holt and Royle
+\cite{HoltRoyle2020}. In particular, the module and complement
+calculation for pairs is the one used in degree $48$ by Holt, Royle,
+and Tracey \cite[Section 2]{HoltRoyleTracey2022}. We describe the
+choices needed in the present degrees and explain how conjugate groups
+are identified. The subgroup and complement algorithms themselves
+are standard; see \cite{CannonCoxHolt2001}.
+
+Throughout, a block system is a partition of the point set preserved
+by the group. The primitive groups, which have no nontrivial such
+partition, are taken directly from the catalogue. For an imprimitive
+group $G$ and a chosen block system $\mathcal B$, we call the induced
+action on $\mathcal B$ the top group $H$, and write $K$ for its
+kernel. The local group is the action of a block stabilizer on that
+block. If there are $r$ blocks of size $b$, these choices place $G$
+in $S_b\wr H=S_b^r\rtimes H$. A minimal block system is one with no
+proper nontrivial invariant refinement.
+
+We use $S_n$, $A_n$, $C_m$, and $\F_q$ for the symmetric group,
+alternating group, cyclic group of order $m$, and field of order $q$.
+We write $\N XG=\{x\in X:G^x=G\}$ for a normalizer and
+$\C XG$ for the elements of $X$ commuting with $G$.
+The supplement contains the two lists of groups, the GAP sources,
+and the comparisons described in Section~\ref{sec:verification}.
+
+\section{Degree 49}\label{sec:degree49}
+
+We use the corrected 2009 version of the prime-square classification
+\cite{DobsonWitte2002}. To state the cases in the notation used by
+our programs, put $p=7$ and label the points by
+$\F_p\times\F_p$. The first coordinate labels the blocks. Let
+$V=\F_p^p$ act by independent translations within them, and let $t$
+cycle the blocks. The $t$-invariant subspaces are the ideals in
+$\F_p[x]/((x-1)^p)$, so there is exactly one, $V_d$, of each
+dimension $d$. If $z$ translates one block and $c=tz$, put
+\[
+\mathcal E_d=\gensub{V_d,t},\qquad
+\mathcal C_d=\gensub{V_d,c}\quad(1\leq d\leq p).
+\]
+Both groups have order $p^{d+1}$. For $d<p$, the first has exponent
+$p$ and the second contains a $p^2$-cycle; at $d=p$ they coincide
+with $C_p\wr C_p$.
+
+By \cite[Theorems 3, 4, 9 and Proposition 1]{DobsonWitte2002}, every
+transitive group of degree $49$ has a transitive Sylow $7$-subgroup
+of one of these types. For an imprimitive group, that Sylow subgroup
+is normal unless its type is $\mathcal E_1$, $\mathcal E_6$, or
+$\mathcal E_7$. These give the four cases in Table~\ref{tab:degree49}.
+
+\begin{table}[ht]
+\centering
+\caption{The disjoint degree-$49$ calculation.}\label{tab:degree49}
+\begin{tabular}{p{12cm}r}
+\toprule
+Construction & Classes\\
+\midrule
+Normal Sylow subgroup, excluding the exceptional types & $144$\\
+Elementary abelian Sylow subgroup, array action & $42$\\
+Sylow subgroup $\mathcal E_6$ & $44$\\
+Full wreath Sylow subgroup, local simple group $C_7$ & $224$\\
+Full wreath Sylow subgroup, local simple group $A_7$ & $44$\\
+Full wreath Sylow subgroup, local simple group $\PSL(3,2)$ & $7$\\
+Primitive & $40$\\
+\midrule
+Total & $545$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+There is a useful simplification of the conjugacy tests. Except in the
+$\mathcal E_1=C_7^2$ case, the nontrivial block system is unique.
+Indeed, two distinct systems of blocks of size $7$ have singleton
+intersections, and identify the point set with a $7$ by $7$ array.
+The group then embeds in $S_7\times S_7$ in product action, whose
+Sylow $7$-subgroups are $C_7^2$. Thus only the array case requires us
+to compare groups arising from different block systems.
+
+\subsection{Normal Sylow subgroups}
+
+There are ten normal types: $\mathcal C_d$ with $1\leq d\leq6$ and
+$\mathcal E_d$ with $2\leq d\leq5$. For each $P$, we computed
+$Q=\N{S_{49}}P/P$ and its conjugacy classes of subgroups of order
+coprime to $7$. Their inverse images give the required groups. Since
+$P$ is transitive, no transitivity test is needed at this stage;
+since it is the unique Sylow $7$-subgroup, a conjugacy between two
+inverse images must be induced by $\N{S_{49}}P$.
+
+The quotient orders are $42$ for the six $\mathcal C_d$ types and
+$252$ for the four $\mathcal E_d$ types, in agreement with
+\cite[Lemmas 5--6]{DobsonWitte2002}. In each case $Q$ has a normal
+subgroup of order $7$, with complement $C_6$ or $C_6^2$, respectively.
+Schur--Zassenhaus shows that every subgroup of order coprime to $7$
+is conjugate into this complement. Distinct subgroups of the abelian
+complement remain distinct modulo the normal subgroup, so cannot be
+conjugate in $Q$. The two complements have $4$ and $30$ subgroups.
+This gives $6\cdot4+4\cdot30=144$, also obtained by the direct subgroup
+calculation.
+
+\subsection{The elementary abelian case}
+
+For Sylow type $\mathcal E_1$, the classification places the group
+in the product action of $S_7\times S_7$ on an array. Its two
+projections $H$ and $L$ are transitive of degree $7$. We construct
+the subdirect products, that is, the subgroups surjecting onto both
+factors, by the usual Goursat description
+\cite{Hulpke2005}. For normal subgroups $D_1\trianglelefteq H$ and
+$D_2\trianglelefteq L$ and an isomorphism of their quotients, this is
+\begin{equation}\label{eq:goursat}
+K_\phi=\{(h,l):\phi(hD_1)=lD_2\},\qquad
+\phi:H/D_1\longrightarrow L/D_2.
+\end{equation}
+The common quotient must have order coprime to $7$, since
+$|K_\phi|=|H||L|/|H/D_1|$ must be divisible by $49$. Conversely,
+this condition places a transitive $C_7^2$ in $K_\phi$.
+
+The seven possible projections, in catalogue order, are
+\begin{equation}\label{eq:tops7}
+C_7,\quad C_7\rtimes C_2,\quad C_7\rtimes C_3,\quad
+C_7\rtimes C_6,\quad\PSL(3,2),\quad A_7,\quad S_7.
+\end{equation}
+The scalar actions in the semidirect products are faithful, and
+$\PSL(3,2)$ is the projective special linear group in its action
+on the seven points of the projective plane over $\F_2$.
+The common quotients in \eqref{eq:goursat} are $C_q$ with $q\mid6$.
+For $q=1,2,3,6$ we obtain $28,6,6,2$ groups, respectively, allowing
+for interchange of the two projections. We compared these $42$
+groups under the full $S_{49}$; no two were conjugate.
+
+\subsection{The augmentation case}
+
+For Sylow type $\mathcal E_6$, put
+$M=V_6=\{(a_i)\in\F_7^7:\sum a_i=0\}$.
+By \cite[Lemma 9]{DobsonWitte2002}, the groups have the form
+$M\rtimes R$, where $R\leq C_6\times H$ projects onto a top group
+$H$ from \eqref{eq:tops7}. Here $C_6$ acts by a common scalar on
+all coordinates.
+
+This leaves a particularly small calculation. If $D=R\cap C_6$,
+then $R/D$ is the graph of a homomorphism $H\to C_6/D$.
+Consequently the number before conjugacy is
+$\sum_{q\mid6}|\Hom(H,C_q)|$, where $\Hom(H,C_q)$ denotes the
+homomorphisms between these groups. The abelianizations $H/[H,H]$
+of the seven tops are $C_7,C_2,C_3,C_6,1,1,C_2$, so the respective
+counts are $4,6,8,12,4,4,6$. Their sum is $44$.
+
+There is no further identification. The unique block system determines
+its kernel, and $M$ is the largest normal $7$-subgroup of that kernel.
+Its normalizer is $V\rtimes(C_6\times S_7)$: a normalizing permutation
+is affine on each block because the coordinate projections of $M$
+are $C_7$, and preserving the sum-zero relation forces all scalars
+to agree. The remaining top normalizers preserve the relevant
+abelian quotients, since they preserve scalar multipliers for the
+affine groups and sign for $S_7$.
+
+\subsection{The full wreath Sylow subgroup}
+
+For type $\mathcal E_7$, the classification gives a normal base
+$T^7$, with $T=C_7$, $A_7$, or $\PSL(3,2)$. Its coordinate
+normalizer quotient is $C_6$, $C_2$, or $1$, respectively.
+Thus, for $T=C_7$ or $A_7$ and each top $H$, we need the subgroups
+$R\leq C_m\wr H$ projecting onto $H$, with $m=6$ or $2$.
+Their inverse images above $T^7$ are the required groups. For
+$T=\PSL(3,2)$ there is just the wreath product $T\wr H$.
+
+We used the standard complement construction
+\cite[Sections 4--5]{CannonCoxHolt2001}. If $B=C_m^7$ and
+$D=R\cap B$, then $D$ is $H$-invariant and $R/D$ is a complement
+to $B/D$ in $(B/D)\rtimes H$. Every top contains a $7$-cycle $t$,
+so we found the possible $D$ among the normal subgroups of
+$B\rtimes\gensub t$ contained in $B$, retained the $H$-invariant
+ones, and took normalizer orbits. For each $D$, we computed the
+complements and identified them under its normalizer stabilizer.
+The conjugacy group for the quotient calculation is
+$C_m\wr\N{S_7}H$. The auxiliary group $R$ need not itself be
+transitive; only its projection onto $H$ is required to be transitive.
+
+\begin{table}[ht]
+\centering
+\caption{The full wreath Sylow case in degree $49$.}\label{tab:full49}
+\begin{tabular}{rrrrr}
+\toprule
+$|H|$ & $C_6$ quotient & $C_2$ quotient & $\PSL(3,2)$ & Total\\
+\midrule
+$7$ & $24$ & $6$ & $1$ & $31$\\
+$14$ & $24$ & $6$ & $1$ & $31$\\
+$21$ & $48$ & $6$ & $1$ & $55$\\
+$42$ & $48$ & $6$ & $1$ & $55$\\
+$168$ & $40$ & $10$ & $1$ & $51$\\
+$2\,520$ & $16$ & $4$ & $1$ & $21$\\
+$5\,040$ & $24$ & $6$ & $1$ & $31$\\
+\midrule
+Total & $224$ & $44$ & $7$ & $275$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These are also the conjugacy classes in $S_{49}$. The block system
+is unique, and the base $T^7$ can be recovered from its kernel:
+it is the largest normal $7$-subgroup when $T=C_7$, and the last
+nontrivial term of the derived series when $T$ is nonabelian.
+The latter series is obtained by repeatedly taking commutator
+subgroups. Hence any conjugator normalizes $T^7$ and induces one
+of the quotient conjugacies already considered.
+
+\section{Degree 50}\label{sec:degree50}
+
+The possible nontrivial block sizes are $2$, $5$, $10$, and $25$.
+We begin with pairs and with two blocks of size $25$, because these
+can be constructed directly from the degree-$25$ catalogue. In the
+remaining cases the relevant block system is unique, as shown below.
+Table~\ref{tab:degree50} records the resulting disjoint counts.
+
+\begin{table}[ht]
+\centering
+\caption{The disjoint degree-$50$ calculation.}\label{tab:degree50}
+\begin{tabular}{p{12cm}r}
+\toprule
+Condition & Classes\\
+\midrule
+A system of blocks of size $2$ & $3\,587$\\
+Blocks of size $25$, no blocks of size $2$ & $6\,401$\\
+Blocks of size $5$, no blocks of size $2$ or $25$: affine local action
+ & $4\,818$\\
+The same block conditions: local action $A_5$ or $S_5$ & $414$\\
+Blocks of size $10$, no blocks of size $2$, $5$, or $25$ & $298$\\
+Primitive & $9$\\
+\midrule
+Total & $15\,527$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pairs}\label{subsec:pairs50}
+
+Fix one of the $211$ transitive groups $H$ of degree $25$. Every
+group with this top action on pairs has a conjugate in
+$W=V\rtimes H$, where $V=\F_2^{25}$. We regard $V$ as the binary
+permutation module for $H$. If $M=G\cap V$, the possibilities for
+$G/M$ are the complements to $V/M$ in $W/M$. We therefore enumerated
+the $H$-invariant subspaces $M$ and then the complements, following
+\cite[Section 2.2]{CannonHolt2008} and
+\cite[Section 3]{HoltRoyle2020}. The zero subspace must be included:
+a complement with trivial pair kernel can still be transitive.
+
+For each $M$, the classes of complements under $V/M$ are parametrized
+by the first cohomology group $\Hone(H,V/M)$
+\cite[Chapter IV, Proposition 2.3]{Brown1982}. We represent them
+by the translation parts of lifts of fixed generators $h$ of $H$,
+modulo the changes $x-x^h$ with $x\in V/M$. The top normalizer
+then acts by conjugation on these tuples, as in
+\cite[Section 5]{CannonCoxHolt2001}.
+The group $V\rtimes\N{S_{25}}H$ first acts on subspaces; the
+stabilizer of a chosen $M$ then acts on its complement classes.
+We retained the transitive inverse images, giving $3\,587$ groups.
+
+\Needspace{8\baselineskip}
+For the larger complement calculations, we reduced the module before
+computing these classes. For $N\trianglelefteq H$ and $U=V/M$,
+inflation--restriction gives
+\[
+\Hone(H,U)\simeq\Hone(H/N,U^N)
+\]
+when $\Hone(N,U)=0$, where $U^N$ is the subspace fixed by $N$
+\cite[Chapter VII, Section 6]{Brown1982}.
+A nontrivial normal $5$-subgroup gives this vanishing by averaging and reduces
+the calculation to orbit-constant vectors, of dimension at most $5$.
+For $36$ other tops we used the socle, the subgroup generated by
+the minimal nontrivial normal subgroups. In these cases the restricted
+permutation module was checked to be semisimple, a direct sum of
+modules with no proper nonzero invariant subspace, and each orbit
+stabilizer had odd-order abelianization. Shapiro's lemma
+\cite[Chapter III, Proposition 6.2]{Brown1982} gives
+$\Hone(N,V)=0$. The direct-sum decomposition passes this to $V/M$
+and makes fixed vectors lift from $V/M$ to $V$. We thus obtain the
+same complement classes in a smaller split extension. The quotient
+maps used for the lift are recorded in the supplement.
+
+No further comparison between pair systems is needed in degree $50$.
+A pair system corresponds to an involution in $C=\C{S_{50}}G$,
+interchanging the two points of each pair. Conversely every involution
+of $C$ gives such a system. Since $C$ is semiregular, meaning that
+only its identity fixes a point, its order divides $50$
+\cite[Theorem 4.2A(i)]{DixonMortimer1996}. Its Sylow $2$-subgroups
+therefore have order $2$, and all its involutions are conjugate in
+$C$. Thus $\N{S_{50}}G$ is transitive on pair systems. A conjugacy
+can be adjusted to preserve the chosen pair partition, so the wreath
+product calculation already gives the $S_{50}$ classes.
+
+\subsection{Two blocks of size 25}\label{subsec:twoblocks50}
+
+Suppose $G$ has two blocks of size $25$. Its kernel $K$ has index
+$2$ and these two blocks are its orbits. An element interchanging
+them identifies the two orbit actions of $K$. We may therefore
+construct $K$ as a subdirect subgroup of $L\times L$, for one of
+the degree-$25$ transitive groups $L$.
+
+Put $N_L=\N{S_{25}}L$. The Goursat description
+\eqref{eq:goursat} applies, with base conjugacy under $N_L\times N_L$.
+A kernel occurring here must have a normalizer element interchanging its two orbits. Its
+coordinate kernels are consequently conjugate under $N_L$, and we
+may take them equal to $D\trianglelefteq L$. We choose $D$ up to
+$N_L$ conjugacy and put $Q=L/D$. If $A\leq\aut(Q)$ is the group
+of automorphisms induced by $\N{N_L}D$, coordinate conjugation
+identifies quotient isomorphisms through double cosets
+$A\phi A=\{a\phi b:a,b\in A\}$. Interchanging coordinates replaces
+$\phi$ by $\phi^{-1}$. We therefore need only the double cosets
+satisfying $A\phi A=A\phi^{-1}A$. For these classes, allowing the
+interchange introduces no further identification.
+
+For each surviving $K$ we computed $N=\N{N_L\wr C_2}K$ and its
+quotient $Q=N/K$. Write $Q_0$ for the image of the block-fixing
+subgroup of $N$. The required groups $G$ are the inverse images
+of order-$2$ subgroups of $Q$ outside $Q_0$. We obtained their
+$Q$-conjugacy classes from involution classes, or by the equivalent
+complement calculation. This step decides whether a kernel admitting
+a coordinate interchange actually has an index-$2$ extension.
+
+The normalizer used here is the full $S_{50}$ normalizer of $K$:
+a normalizing permutation permutes its two orbits and normalizes
+their induced copies of $L$. Also $G$ has a unique two-block
+system. Otherwise, by the block--subgroup correspondence
+\cite[Theorem 1.5A]{DixonMortimer1996}, two distinct index-$2$
+subgroups would contain a point stabilizer. Their intersection has
+index $4$, impossible in degree $50$.
+
+We obtained $6\,911$ groups, of which $510$ admit pairs. The pair
+construction also contains $510$ groups admitting blocks of size
+$25$. Removing these groups leaves $6\,401$ for this part of the
+list. The independent overlap calculation compares counts; the
+conjugacy classification comes from the normalizer calculation above.
+
+\subsection{Blocks of size 5}\label{subsec:five50}
+
+We may now assume that $G$ admits blocks of size $5$ and none of
+size $2$ or $25$. The local group is one of
+$C_5$, $C_5\rtimes C_2$, $C_5\rtimes C_4$, $A_5$, or $S_5$.
+The top $H$ has degree $10$ and cannot have blocks of size $5$,
+whose inverse images would have size $25$. This leaves $22$ of the
+$45$ transitive groups of degree $10$.
+
+\begin{lemma}\label{lem:kernel5}
+Under these assumptions, the kernel $K$ is nontrivial and transitive
+on each block, and the size-$5$ block system is unique.
+\end{lemma}
+
+\begin{proofof}
+If $K=1$, then $G\simeq H$ has order divisible by $50$, and a point
+stabilizer of $H$ has an index-$5$ subgroup. An imprimitive eligible
+$H$ preserves pairs, so lies in $C_2\wr S_5$, whose order is not
+divisible by $25$. Among the primitive degree-$10$ groups, only
+$A_{10}$ and $S_{10}$ have orders divisible by $25$. Their point
+stabilizers $A_9$ and $S_9$ have no subgroup of index $5$:
+simplicity makes every homomorphism $A_9\to S_5$ trivial, leaving
+an image of order at most $2$ for $S_9$. Hence $K\neq1$.
+Its projections are conjugate nontrivial normal subgroups of the
+primitive local group, and are therefore transitive.
+
+If a second size-$5$ block system existed, its blocks would meet
+those of the first in singletons. The five blocks meeting a fixed
+block of the first system form a $K$-orbit, because $K$ is transitive
+on that block. Normality makes all $K$-orbits on the second system
+have size $5$. Their two unions would give blocks of size $25$,
+a contradiction.
+\end{proofof}
+
+For the first three local groups, we work in
+$\AGL(1,5)\wr H=V\rtimes(C_4\wr H)$, where $V=\F_5^{10}$ and
+$\AGL(1,5)$ is the group of maps $x\mapsto ax+b$ on $\F_5$ with
+$a\neq0$. This is the successive extension construction used for
+local degree $5$ in \cite[Section 3]{HoltRoyle2020}.
+Put $M=G\cap V$ and let $R$ be the image of $G$ in $C_4\wr H$.
+The kernel's normal Sylow $5$-subgroup is $M$, and its projections
+onto the blocks are $C_5$, so $M\neq0$.
+
+There are two enumeration steps. First we find the possible $R$,
+using their invariant kernels $D\leq C_4^{10}$ and complements
+modulo $D$. We do this up to $C_4\wr\N{S_{10}}H$ conjugacy and
+compute the full normalizer of each representative. We represent the base as $\Z^{10}/4\Z^{10}$. A finite
+presentation of $H$ gives integer linear congruences on the translation
+parts of the lifted generators. We compute their solution lattice
+and factor out changes of lifts and coboundaries. This is the derivation calculation of
+\cite[Chapter IV, Section 2, Exercises 3--4]{Brown1982} over finite
+abelian coefficients. The same equations, with prescribed differences
+of lifts, determine the base corrections in the normalizer.
+
+Second, $R$ acts on $V$ by permuting coordinates and multiplying
+them by nonzero scalars. We enumerate its nonzero invariant subspaces
+$M$, up to the normalizer just computed, and then the complements
+modulo $M$, up to its stabilizer. Every such $M$ projects onto
+each coordinate, since $H$ is transitive; its translations therefore
+make the resulting groups transitive within the blocks.
+
+The second step simplifies when $D\neq1$. In that case, its projections are nontrivial in every coordinate,
+so $V^D=0$. Averaging over this $2$-group gives $(V/M)^D=0$
+and $\Hone(D,V/M)=0$. Inflation--restriction then gives
+$\Hone(R,V/M)=0$, and the lift is conjugate by translations to
+$M\rtimes R$. When $D=1$ we use a normal $2$-subgroup reduction
+where possible, and otherwise compute all complement classes.
+The first step gives $4\,330$ groups $R$; after the second step and
+the exclusions of block sizes $2$ and $25$, we obtain $4\,818$
+groups $G$. The unique size-$5$ system determines $K$, and
+$M$ is its largest normal $5$-subgroup. A conjugator must normalize
+its coordinate projections $C_5$, so lies in the affine wreath
+product used in the construction.
+
+For local group $A_5$ or $S_5$, take the stable last term $N$ of
+the derived series of $K$. It is a subdirect subgroup of $A_5^{10}$.
+By Scott's lemma \cite[Lemma 2.3(1)]{DaldeganSchneider2020}, it is
+a direct product of full strips with disjoint supports. Here a full
+strip is a diagonal copy of $A_5$ on a nonempty coordinate set,
+its support, trivial elsewhere. Every automorphism of $A_5$ is
+induced by $S_5$, so coordinate conjugation removes the diagonal
+twists. The supports form an $H$-invariant partition of the ten
+positions, with sizes $1$, $2$, or $10$; size $5$ has been excluded.
+
+For each such partition, chosen up to $\N{S_{10}}H$, we construct
+$N$ and its normalizer. If there are $r$ strips, the block-fixing
+normalizer is a product of $r$ diagonal copies of $S_5$: on each
+support the coordinates must induce the same automorphism, and
+$A_5$ has trivial centralizer on five points. Above $H$ the quotient
+over $N$ is therefore $C_2^r\rtimes H$. We enumerate its subgroups
+projecting onto $H$, take their inverse images, and again exclude
+blocks of size $2$ or $25$. The action of $H$ on the ten positions
+is retained throughout; its action on the supports alone need not
+be faithful. For conjugacy we use the stabilizer of the support
+partition in $\N{S_{10}}H$. The unique block system determines
+$K$, then $N$, then its support partition, so this accounts for
+all conjugacies. The result is $414$ groups.
+
+\subsection{Blocks of size 10}\label{subsec:ten50}
+
+The remaining imprimitive groups have minimal blocks of size $10$.
+The top $H$ is one of the five degree-$5$ groups, and the local
+group is primitive of degree $10$, with simple socle
+$S=A_5$, $A_6$, or $A_{10}$. The kernel $K$ is nontrivial:
+otherwise $G\simeq H\leq S_5$, whereas $25\mid|G|$.
+Its stable last derived term is subdirect in $S^5$.
+Scott's lemma now leaves only the full direct product and a single
+diagonal strip, since the top has prime degree.
+
+All automorphisms of these degree-$10$ copies of $S$ are induced
+by their permutation normalizers. We computed the normalizers in
+the given actions; Table~\ref{tab:soclenormalizers} records the data.
+
+\begin{table}[ht]
+\centering
+\caption{Normalizer data for the degree-$10$ socles.}
+\label{tab:soclenormalizers}
+\begin{tabular}{lrrl}
+\toprule
+$S$ & $|S|$ & $|\N{S_{10}}S|$ & $\N{S_{10}}S/S$\\
+\midrule
+$A_5$ & $60$ & $120$ & $C_2$\\
+$A_6$ & $360$ & $1\,440$ & $C_2\times C_2$\\
+$A_{10}$ & $1\,814\,400$ & $3\,628\,800$ & $C_2$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Write $O=\N{S_{10}}S/S$. Above $H$, the two normalizer quotients
+are $O^5\rtimes H$ and $O\times H$, respectively. Their bases are
+binary vector spaces, so the same submodule and complement method
+applies; for $A_6$ the full base has dimension $10$.
+The groups are constructed as inverse images under the normalizer
+quotient maps. In particular, this does not require
+$\aut(A_6)$ to split over $A_6$.
+
+\begin{table}[ht]
+\centering
+\caption{The minimal-block-$10$ calculation.}\label{tab:ten50}
+\begin{tabular}{lrrrrrr}
+\toprule
+$S$ & $C_5$ & $C_5\rtimes C_2$ & $C_5\rtimes C_4$
+    & $A_5$ & $S_5$ & Total\\
+\midrule
+$A_5$ & $4$ & $6$ & $6$ & $4$ & $6$ & $26$\\
+$A_6$ & $45$ & $66$ & $55$ & $25$ & $55$ & $246$\\
+$A_{10}$ & $4$ & $6$ & $6$ & $4$ & $6$ & $26$\\
+\midrule
+Total & $53$ & $78$ & $67$ & $33$ & $67$ & $298$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Needspace{7\baselineskip}
+After excluding block sizes $2$, $5$, and $25$, the count is $298$.
+There is no ambiguity from the chosen size-$10$ system. Two distinct
+minimal systems of this size would have singleton intersections,
+but a block of size $10$ cannot meet ten different blocks when
+there are only five. Thus the system is unique and determines the
+kernel, its last derived term, and its strip partition. Conjugacy
+is consequently the normalizer conjugacy already used above.
+
+
+\section{Implementation and checks}\label{sec:verification}
+
+The computations used GAP $4.16.1$, with \file{transgrp} $3.6.5$
+and \file{primgrp} $4.0.3$. Submodules were found with GAP's
+MeatAxe routines, and complements with its general complement routine
+or the integer calculation above. In the quotient calculations, complement classes were
+identified through the normalizer action on generator-value tuples,
+using row reduction over finite fields or integer lattice reduction.
+The supplement gives the sources, generator lists, per-top counts,
+and commands for loading the lists or repeating the computations.
+
+We tested the constructions against complete smaller catalogues.
+Table~\ref{tab:regressions} gives the comparisons: in every row, each
+constructed group was conjugate in the symmetric group to exactly
+one required catalogue group, and every required group was obtained.
+For the two local degree-$5$ constructions the test degree was $20$;
+for local degree $10$ it was $30$.
+
+\begin{table}[ht]
+\centering
+\caption{Bijective comparisons with complete catalogues.}
+\label{tab:regressions}
+\begin{tabular}{lrl}
+\toprule
+Construction & Degree & Classes matched\\
+\midrule
+Entire prime-square construction & $9$ & $34$\\
+Entire prime-square construction & $25$ & $211$\\
+Pair construction & $6,10,14,18$ & $8,21,37,387$\\
+Two equal odd blocks & $6,10,14,18$ & $7,23,32,449$\\
+Affine degree-$5$ local action & $20$ & $401$\\
+$A_5$ or $S_5$ local action & $20$ & $81$\\
+Primitive degree-$10$ local action & $30$ & $105$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We also compared the specialized routines with general GAP calculations.
+The integer normalizer calculation agreed with the general normalizer
+in $274$ smaller quotient examples. The presentation-based complement
+calculation and the reductions by normal subgroups were compared
+with unrestricted complement calculations; the detailed comparison
+counts are in the supplement.
+
+There is a second construction of the $224$ degree-$49$ groups with
+local base $C_7^7$. We decomposed the quotient base $C_6^7$ into
+$C_2^7\times C_3^7$, constructed the two parts separately, and took
+fibre products over the common top, consisting of pairs with the
+same top image. To justify pairing representatives without losing
+relative positions, we checked that every ternary representative's
+normalizer projects onto the full top normalizer. The resulting
+$224$ groups match the first construction bijectively by conjugacy.
+
+Finally, a separate program reconstructed all $15\,527$ degree-$50$
+groups from the saved generator images. It checked their orders,
+transitivity, block sizes, construction cases, top actions, and the
+kernel and local actions required in the respective cases.
+The saved CSV inventory was compared with the GAP metadata as well.
+Distinctness in degree $50$ is established by the normalizer orbit
+calculations and the block-system arguments in Section~\ref{sec:degree50};
+the full list was not subjected to unrestricted pairwise conjugacy
+tests in $S_{50}$.
+
+For comparison with catalogues arranged by smallest block size, the
+counts in degree $50$ are $3\,587$, $11\,056$, $298$, and $577$
+for sizes $2$, $5$, $10$, and $25$, respectively. The $6\,401$
+two-block groups retained in our calculation consist of $5\,824$
+with smallest block size $5$ and $577$ with smallest block size $25$.
+In degree $49$, all $505$ imprimitive groups have smallest block
+size $7$.
+
+\begin{thebibliography}{99}
+
+\bibitem{Brown1982}
+K.~S. Brown,
+\emph{Cohomology of Groups},
+Graduate Texts in Mathematics, vol.~87,
+Springer-Verlag, New York, 1982,
+\href{https://doi.org/10.1007/978-1-4684-9327-6}
+{doi:10.1007/978-1-4684-9327-6}.
+
+\bibitem{CannonCoxHolt2001}
+J.~J. Cannon, B.~C. Cox, and D.~F. Holt,
+Computing the subgroups of a permutation group,
+\emph{J. Symbolic Comput.} \textbf{31} (2001), nos.~1--2, 149--161,
+\href{https://doi.org/10.1006/jsco.2000.1012}
+{doi:10.1006/jsco.2000.1012}.
+
+\bibitem{CannonHolt2008}
+J.~J. Cannon and D.~F. Holt,
+The transitive permutation groups of degree $32$,
+\emph{Experiment. Math.} \textbf{17} (2008), no.~3, 307--314,
+\href{https://doi.org/10.1080/10586458.2008.10129046}
+{doi:10.1080/10586458.2008.10129046}.
+
+\bibitem{CouttsQuickRoneyDougal2011}
+H.~J. Coutts, M. Quick, and C.~M. Roney-Dougal,
+The primitive permutation groups of degree less than $4096$,
+\emph{Comm. Algebra} \textbf{39} (2011), no.~10, 3526--3546,
+\href{https://doi.org/10.1080/00927872.2010.515521}
+{doi:10.1080/00927872.2010.515521}.
+
+\bibitem{DaldeganSchneider2020}
+P.~H.~P. Daldegan and C. Schneider,
+Transitive characteristically simple subgroups of finite quasiprimitive
+permutation groups,
+\emph{J. Algebra} \textbf{545} (2020), 135--158,
+\href{https://doi.org/10.1016/j.jalgebra.2019.06.004}
+{doi:10.1016/j.jalgebra.2019.06.004}.
+
+\bibitem{DixonMortimer1996}
+J.~D. Dixon and B. Mortimer,
+\emph{Permutation Groups},
+Graduate Texts in Mathematics, vol.~163,
+Springer-Verlag, New York, 1996,
+\href{https://doi.org/10.1007/978-1-4612-0731-3}
+{doi:10.1007/978-1-4612-0731-3}.
+
+\bibitem{DobsonWitte2002}
+E. Dobson and D. Witte,
+Transitive permutation groups of prime-squared degree,
+\emph{J. Algebraic Combin.} \textbf{16} (2002), no.~1, 43--69,
+\href{https://doi.org/10.1023/A:1020882414534}
+{doi:10.1023/A:1020882414534}.
+Corrected version, 3 March 2009,
+\href{https://arxiv.org/abs/math/0012192v2}{arXiv:math/0012192v2}.
+
+\bibitem{GAP}
+The GAP Group,
+\emph{GAP---Groups, Algorithms, and Programming},
+version 4.16.1, 2026,
+\url{https://www.gap-system.org/}.
+Reference manual:
+\url{https://docs.gap-system.org/doc/ref/}.
+Catalogue software:
+\url{https://gap-packages.github.io/transgrp/} and
+\url{https://gap-packages.github.io/primgrp/}.
+
+\bibitem{HoltRoyle2020}
+D. Holt and G. Royle,
+A census of small transitive groups and vertex-transitive graphs,
+\emph{J. Symbolic Comput.} \textbf{101} (2020), 51--60,
+\href{https://doi.org/10.1016/j.jsc.2019.06.006}
+{doi:10.1016/j.jsc.2019.06.006}.
+
+\bibitem{HoltRoyleTracey2022}
+D. Holt, G. Royle, and G. Tracey,
+The transitive groups of degree $48$ and some applications,
+\emph{J. Algebra} \textbf{607} (2022), part A, 372--386,
+\href{https://doi.org/10.1016/j.jalgebra.2021.06.018}
+{doi:10.1016/j.jalgebra.2021.06.018}.
+
+\bibitem{Hulpke2005}
+A. Hulpke,
+Constructing transitive permutation groups,
+\emph{J. Symbolic Comput.} \textbf{39} (2005), no.~1, 1--30,
+\href{https://doi.org/10.1016/j.jsc.2004.08.002}
+{doi:10.1016/j.jsc.2004.08.002}.
+Author's version: \url{https://www.math.colostate.edu/~hulpke/paper/ctg.pdf}.
+
+\end{thebibliography}
+\end{document}
+

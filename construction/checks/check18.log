@@ -1,0 +1,276 @@
+binary-fast n=9 H=1 submodules=8 orbits=8 classes=7 ms=62
+binary-fast n=9 H=2 submodules=32 orbits=10 classes=9 ms=84
+binary-fast n=9 H=3 submodules=8 orbits=8 classes=11 ms=128
+binary-fast n=9 H=4 submodules=16 orbits=16 classes=23 ms=228
+binary-fast n=9 H=5 submodules=32 orbits=10 classes=14 ms=170
+binary-fast n=9 H=6 submodules=8 orbits=8 classes=7 ms=69
+binary-fast n=9 H=7 submodules=8 orbits=8 classes=7 ms=61
+binary-fast n=9 H=8 submodules=16 orbits=12 classes=25 ms=310
+binary-fast n=9 H=9 submodules=8 orbits=6 classes=8 ms=88
+binary-fast n=9 H=10 submodules=8 orbits=8 classes=11 ms=137
+binary-fast n=9 H=11 submodules=8 orbits=8 classes=11 ms=159
+binary-fast n=9 H=12 submodules=8 orbits=8 classes=11 ms=168
+binary-fast n=9 H=13 submodules=8 orbits=8 classes=11 ms=159
+binary-fast n=9 H=14 submodules=4 orbits=4 classes=5 ms=126
+binary-fast n=9 H=15 submodules=4 orbits=4 classes=5 ms=64
+binary-fast n=9 H=16 submodules=8 orbits=6 classes=12 ms=174
+binary-fast n=9 H=17 submodules=8 orbits=8 classes=7 ms=69
+binary-fast n=9 H=18 submodules=8 orbits=8 classes=19 ms=263
+binary-fast n=9 H=19 submodules=4 orbits=4 classes=9 ms=134
+binary-fast n=9 H=20 submodules=8 orbits=8 classes=11 ms=174
+binary-fast n=9 H=21 submodules=8 orbits=8 classes=11 ms=173
+binary-fast n=9 H=22 submodules=8 orbits=8 classes=11 ms=185
+binary-fast n=9 H=23 submodules=4 orbits=4 classes=3 ms=42
+binary-fast n=9 H=24 submodules=8 orbits=8 classes=19 ms=302
+binary-fast n=9 H=25 submodules=8 orbits=8 classes=15 ms=463
+binary-fast n=9 H=26 submodules=4 orbits=4 classes=5 ms=93
+binary-fast n=9 H=27 submodules=4 orbits=4 classes=3 ms=1359
+binary-fast n=9 H=28 submodules=8 orbits=8 classes=23 ms=562
+binary-fast n=9 H=29 submodules=8 orbits=8 classes=17 ms=367
+binary-fast n=9 H=30 submodules=8 orbits=8 classes=17 ms=361
+binary-fast n=9 H=31 submodules=8 orbits=8 classes=29 ms=766
+binary-fast n=9 H=32 submodules=4 orbits=4 classes=3 ms=543
+binary-fast n=9 H=33 submodules=4 orbits=4 classes=3 ms=606
+binary-fast n=9 H=34 submodules=4 orbits=4 classes=5 ms=880
+two-block n=9 L=1 raw kernels=3
+two-block n=9 L=1 kernels=3 pairs=5 ms=120
+two-block n=9 L=2 raw kernels=3
+two-block n=9 L=2 kernels=3 pairs=6 ms=146
+two-block n=9 L=3 raw kernels=4
+two-block n=9 L=3 kernels=4 pairs=5 ms=231
+two-block n=9 L=4 raw kernels=6
+two-block n=9 L=4 kernels=6 pairs=12 ms=259
+two-block n=9 L=5 raw kernels=4
+two-block n=9 L=5 kernels=4 pairs=7 ms=252
+two-block n=9 L=6 raw kernels=8
+two-block n=9 L=6 kernels=8 pairs=12 ms=446
+two-block n=9 L=7 raw kernels=7
+two-block n=9 L=7 kernels=7 pairs=15 ms=311
+two-block n=9 L=8 raw kernels=9
+two-block n=9 L=8 kernels=9 pairs=17 ms=355
+two-block n=9 L=9 raw kernels=4
+two-block n=9 L=9 kernels=4 pairs=11 ms=200
+two-block n=9 L=10 raw kernels=10
+two-block n=9 L=10 kernels=10 pairs=13 ms=475
+two-block n=9 L=11 raw kernels=7
+two-block n=9 L=11 kernels=7 pairs=14 ms=539
+two-block n=9 L=12 raw kernels=8
+two-block n=9 L=12 kernels=8 pairs=13 ms=534
+two-block n=9 L=13 raw kernels=7
+two-block n=9 L=13 kernels=7 pairs=14 ms=414
+two-block n=9 L=14 raw kernels=5
+two-block n=9 L=14 kernels=5 pairs=12 ms=556
+two-block n=9 L=15 raw kernels=6
+two-block n=9 L=15 kernels=6 pairs=15 ms=294
+two-block n=9 L=16 raw kernels=7
+two-block n=9 L=16 kernels=7 pairs=16 ms=313
+two-block n=9 L=17 raw kernels=15
+two-block n=9 L=17 kernels=15 pairs=29 ms=658
+two-block n=9 L=18 raw kernels=18
+two-block n=9 L=18 kernels=18 pairs=28 ms=1003
+two-block n=9 L=19 raw kernels=13
+two-block n=9 L=19 kernels=13 pairs=23 ms=521
+two-block n=9 L=20 raw kernels=8
+two-block n=9 L=20 kernels=8 pairs=16 ms=1023
+two-block n=9 L=21 raw kernels=16
+two-block n=9 L=21 kernels=16 pairs=22 ms=1074
+two-block n=9 L=22 raw kernels=8
+two-block n=9 L=22 kernels=8 pairs=16 ms=748
+two-block n=9 L=23 raw kernels=5
+two-block n=9 L=23 kernels=5 pairs=11 ms=748
+two-block n=9 L=24 raw kernels=19
+two-block n=9 L=24 kernels=19 pairs=29 ms=1507
+two-block n=9 L=25 raw kernels=4
+two-block n=9 L=25 kernels=4 pairs=9 ms=436
+two-block n=9 L=26 raw kernels=7
+two-block n=9 L=26 kernels=7 pairs=10 ms=837
+two-block n=9 L=27 raw kernels=2
+two-block n=9 L=27 kernels=2 pairs=2 ms=146
+two-block n=9 L=28 raw kernels=7
+two-block n=9 L=28 kernels=7 pairs=17 ms=991
+two-block n=9 L=29 raw kernels=5
+two-block n=9 L=29 kernels=5 pairs=7 ms=631
+two-block n=9 L=30 raw kernels=5
+two-block n=9 L=30 kernels=5 pairs=7 ms=640
+two-block n=9 L=31 raw kernels=15
+two-block n=9 L=31 kernels=15 pairs=25 ms=1498
+two-block n=9 L=32 raw kernels=4
+two-block n=9 L=32 kernels=4 pairs=4 ms=288
+two-block n=9 L=33 raw kernels=2
+two-block n=9 L=33 kernels=2 pairs=3 ms=132
+two-block n=9 L=34 raw kernels=3
+two-block n=9 L=34 kernels=3 pairs=4 ms=635
+tops of degree 6 without blocks of size 3: [ 4, 6, 7, 8, 11, 12, 14, 15, 16 ]
+affine quotient start p=3 n=6 H=4
+affine kernels p=3 n=6 H=4 number=9
+affine quotients p=3 n=6 H=4 classes=16
+affine p=3 n=6 H=4 R=1/16 modules=6 orbits=6 classes=5 ms=562
+affine p=3 n=6 H=4 R=2/16 modules=4 orbits=2 classes=2 ms=581
+affine p=3 n=6 H=4 R=3/16 modules=0 orbits=0 classes=1 ms=586
+affine p=3 n=6 H=4 R=4/16 modules=0 orbits=0 classes=1 ms=590
+affine p=3 n=6 H=4 R=5/16 modules=0 orbits=0 classes=1 ms=594
+affine p=3 n=6 H=4 R=6/16 modules=0 orbits=0 classes=1 ms=597
+affine p=3 n=6 H=4 R=7/16 modules=0 orbits=0 classes=1 ms=601
+affine p=3 n=6 H=4 R=8/16 modules=0 orbits=0 classes=1 ms=604
+affine p=3 n=6 H=4 R=9/16 modules=0 orbits=0 classes=1 ms=608
+affine p=3 n=6 H=4 R=10/16 modules=2 orbits=1 classes=1 ms=620
+affine p=3 n=6 H=4 R=11/16 modules=0 orbits=0 classes=1 ms=635
+affine p=3 n=6 H=4 R=12/16 modules=0 orbits=0 classes=1 ms=638
+affine p=3 n=6 H=4 R=13/16 modules=2 orbits=1 classes=1 ms=653
+affine p=3 n=6 H=4 R=14/16 modules=0 orbits=0 classes=1 ms=657
+affine p=3 n=6 H=4 R=15/16 modules=6 orbits=6 classes=3 ms=685
+affine p=3 n=6 H=4 R=16/16 modules=4 orbits=2 classes=2 ms=700
+AFFINE DONE p=3 n=6 H=4 classes=24 ms=702
+affine quotient start p=3 n=6 H=6
+affine kernels p=3 n=6 H=6 number=7
+affine quotients p=3 n=6 H=6 classes=19
+affine p=3 n=6 H=6 R=1/19 modules=6 orbits=6 classes=5 ms=340
+affine p=3 n=6 H=6 R=2/19 modules=2 orbits=2 classes=1 ms=356
+affine p=3 n=6 H=6 R=3/19 modules=6 orbits=6 classes=3 ms=386
+affine p=3 n=6 H=6 R=4/19 modules=0 orbits=0 classes=1 ms=390
+affine p=3 n=6 H=6 R=5/19 modules=0 orbits=0 classes=1 ms=395
+affine p=3 n=6 H=6 R=6/19 modules=0 orbits=0 classes=1 ms=400
+affine p=3 n=6 H=6 R=7/19 modules=0 orbits=0 classes=1 ms=416
+affine p=3 n=6 H=6 R=8/19 modules=0 orbits=0 classes=1 ms=420
+affine p=3 n=6 H=6 R=9/19 modules=0 orbits=0 classes=1 ms=424
+affine p=3 n=6 H=6 R=10/19 modules=2 orbits=1 classes=1 ms=442
+affine p=3 n=6 H=6 R=11/19 modules=0 orbits=0 classes=1 ms=447
+affine p=3 n=6 H=6 R=12/19 modules=0 orbits=0 classes=1 ms=452
+affine p=3 n=6 H=6 R=13/19 modules=0 orbits=0 classes=1 ms=455
+affine p=3 n=6 H=6 R=14/19 modules=0 orbits=0 classes=1 ms=458
+affine p=3 n=6 H=6 R=15/19 modules=0 orbits=0 classes=1 ms=461
+affine p=3 n=6 H=6 R=16/19 modules=2 orbits=2 classes=1 ms=479
+affine p=3 n=6 H=6 R=17/19 modules=0 orbits=0 classes=1 ms=481
+affine p=3 n=6 H=6 R=18/19 modules=6 orbits=6 classes=3 ms=507
+affine p=3 n=6 H=6 R=19/19 modules=2 orbits=1 classes=1 ms=526
+AFFINE DONE p=3 n=6 H=6 classes=27 ms=528
+affine quotient start p=3 n=6 H=7
+affine kernels p=3 n=6 H=7 number=9
+affine quotients p=3 n=6 H=7 classes=24
+affine p=3 n=6 H=7 R=1/24 modules=6 orbits=6 classes=3 ms=272
+affine p=3 n=6 H=7 R=2/24 modules=6 orbits=6 classes=5 ms=444
+affine p=3 n=6 H=7 R=3/24 modules=2 orbits=2 classes=3 ms=464
+affine p=3 n=6 H=7 R=4/24 modules=0 orbits=0 classes=1 ms=467
+affine p=3 n=6 H=7 R=5/24 modules=0 orbits=0 classes=1 ms=472
+affine p=3 n=6 H=7 R=6/24 modules=0 orbits=0 classes=1 ms=477
+affine p=3 n=6 H=7 R=7/24 modules=0 orbits=0 classes=1 ms=480
+affine p=3 n=6 H=7 R=8/24 modules=0 orbits=0 classes=1 ms=484
+affine p=3 n=6 H=7 R=9/24 modules=0 orbits=0 classes=1 ms=489
+affine p=3 n=6 H=7 R=10/24 modules=0 orbits=0 classes=1 ms=492
+affine p=3 n=6 H=7 R=11/24 modules=0 orbits=0 classes=1 ms=495
+affine p=3 n=6 H=7 R=12/24 modules=0 orbits=0 classes=1 ms=512
+affine p=3 n=6 H=7 R=13/24 modules=2 orbits=1 classes=1 ms=525
+affine p=3 n=6 H=7 R=14/24 modules=0 orbits=0 classes=1 ms=529
+affine p=3 n=6 H=7 R=15/24 modules=0 orbits=0 classes=1 ms=533
+affine p=3 n=6 H=7 R=16/24 modules=0 orbits=0 classes=1 ms=536
+affine p=3 n=6 H=7 R=17/24 modules=2 orbits=1 classes=1 ms=551
+affine p=3 n=6 H=7 R=18/24 modules=0 orbits=0 classes=1 ms=554
+affine p=3 n=6 H=7 R=19/24 modules=2 orbits=1 classes=1 ms=569
+affine p=3 n=6 H=7 R=20/24 modules=0 orbits=0 classes=1 ms=573
+affine p=3 n=6 H=7 R=21/24 modules=0 orbits=0 classes=1 ms=576
+affine p=3 n=6 H=7 R=22/24 modules=0 orbits=0 classes=1 ms=580
+affine p=3 n=6 H=7 R=23/24 modules=6 orbits=6 classes=3 ms=622
+affine p=3 n=6 H=7 R=24/24 modules=2 orbits=1 classes=2 ms=636
+AFFINE DONE p=3 n=6 H=7 classes=35 ms=639
+affine quotient start p=3 n=6 H=8
+affine kernels p=3 n=6 H=8 number=7
+affine quotients p=3 n=6 H=8 classes=15
+affine p=3 n=6 H=8 R=1/15 modules=6 orbits=6 classes=3 ms=238
+affine p=3 n=6 H=8 R=2/15 modules=6 orbits=6 classes=5 ms=404
+affine p=3 n=6 H=8 R=3/15 modules=0 orbits=0 classes=1 ms=409
+affine p=3 n=6 H=8 R=4/15 modules=0 orbits=0 classes=1 ms=413
+affine p=3 n=6 H=8 R=5/15 modules=0 orbits=0 classes=1 ms=418
+affine p=3 n=6 H=8 R=6/15 modules=0 orbits=0 classes=1 ms=436
+affine p=3 n=6 H=8 R=7/15 modules=0 orbits=0 classes=1 ms=440
+affine p=3 n=6 H=8 R=8/15 modules=2 orbits=1 classes=1 ms=459
+affine p=3 n=6 H=8 R=9/15 modules=0 orbits=0 classes=1 ms=462
+affine p=3 n=6 H=8 R=10/15 modules=0 orbits=0 classes=1 ms=466
+affine p=3 n=6 H=8 R=11/15 modules=0 orbits=0 classes=1 ms=469
+affine p=3 n=6 H=8 R=12/15 modules=2 orbits=2 classes=1 ms=487
+affine p=3 n=6 H=8 R=13/15 modules=0 orbits=0 classes=1 ms=489
+affine p=3 n=6 H=8 R=14/15 modules=6 orbits=6 classes=3 ms=529
+affine p=3 n=6 H=8 R=15/15 modules=0 orbits=0 classes=1 ms=532
+AFFINE DONE p=3 n=6 H=8 classes=23 ms=534
+affine quotient start p=3 n=6 H=11
+affine kernels p=3 n=6 H=11 number=7
+affine quotients p=3 n=6 H=11 classes=25
+affine p=3 n=6 H=11 R=1/25 modules=6 orbits=6 classes=3 ms=282
+affine p=3 n=6 H=11 R=2/25 modules=6 orbits=6 classes=5 ms=491
+affine p=3 n=6 H=11 R=3/25 modules=6 orbits=6 classes=3 ms=533
+affine p=3 n=6 H=11 R=4/25 modules=6 orbits=6 classes=3 ms=568
+affine p=3 n=6 H=11 R=5/25 modules=0 orbits=0 classes=1 ms=573
+affine p=3 n=6 H=11 R=6/25 modules=0 orbits=0 classes=1 ms=577
+affine p=3 n=6 H=11 R=7/25 modules=0 orbits=0 classes=1 ms=582
+affine p=3 n=6 H=11 R=8/25 modules=0 orbits=0 classes=1 ms=587
+affine p=3 n=6 H=11 R=9/25 modules=0 orbits=0 classes=1 ms=592
+affine p=3 n=6 H=11 R=10/25 modules=0 orbits=0 classes=1 ms=604
+affine p=3 n=6 H=11 R=11/25 modules=0 orbits=0 classes=1 ms=609
+affine p=3 n=6 H=11 R=12/25 modules=2 orbits=1 classes=1 ms=627
+affine p=3 n=6 H=11 R=13/25 modules=0 orbits=0 classes=1 ms=630
+affine p=3 n=6 H=11 R=14/25 modules=0 orbits=0 classes=1 ms=634
+affine p=3 n=6 H=11 R=15/25 modules=0 orbits=0 classes=1 ms=637
+affine p=3 n=6 H=11 R=16/25 modules=0 orbits=0 classes=1 ms=641
+affine p=3 n=6 H=11 R=17/25 modules=0 orbits=0 classes=1 ms=644
+affine p=3 n=6 H=11 R=18/25 modules=0 orbits=0 classes=1 ms=648
+affine p=3 n=6 H=11 R=19/25 modules=0 orbits=0 classes=1 ms=651
+affine p=3 n=6 H=11 R=20/25 modules=2 orbits=2 classes=1 ms=677
+affine p=3 n=6 H=11 R=21/25 modules=2 orbits=2 classes=1 ms=694
+affine p=3 n=6 H=11 R=22/25 modules=0 orbits=0 classes=1 ms=697
+affine p=3 n=6 H=11 R=23/25 modules=0 orbits=0 classes=1 ms=700
+affine p=3 n=6 H=11 R=24/25 modules=6 orbits=6 classes=3 ms=733
+affine p=3 n=6 H=11 R=25/25 modules=0 orbits=0 classes=1 ms=736
+AFFINE DONE p=3 n=6 H=11 classes=37 ms=739
+affine quotient start p=3 n=6 H=12
+affine kernels p=3 n=6 H=12 number=4
+affine quotients p=3 n=6 H=12 classes=6
+affine p=3 n=6 H=12 R=1/6 modules=2 orbits=2 classes=3 ms=525
+affine p=3 n=6 H=12 R=2/6 modules=0 orbits=0 classes=1 ms=528
+affine p=3 n=6 H=12 R=3/6 modules=0 orbits=0 classes=1 ms=531
+affine p=3 n=6 H=12 R=4/6 modules=0 orbits=0 classes=1 ms=535
+affine p=3 n=6 H=12 R=5/6 modules=2 orbits=2 classes=3 ms=559
+affine p=3 n=6 H=12 R=6/6 modules=0 orbits=0 classes=1 ms=562
+AFFINE DONE p=3 n=6 H=12 classes=10 ms=562
+affine quotient start p=3 n=6 H=14
+affine kernels p=3 n=6 H=14 number=4
+affine quotients p=3 n=6 H=14 classes=7
+affine p=3 n=6 H=14 R=1/7 modules=2 orbits=2 classes=3 ms=464
+affine p=3 n=6 H=14 R=2/7 modules=2 orbits=2 classes=3 ms=1128
+affine p=3 n=6 H=14 R=3/7 modules=0 orbits=0 classes=1 ms=1132
+affine p=3 n=6 H=14 R=4/7 modules=0 orbits=0 classes=1 ms=1132
+affine p=3 n=6 H=14 R=5/7 modules=0 orbits=0 classes=1 ms=1137
+affine p=3 n=6 H=14 R=6/7 modules=2 orbits=2 classes=3 ms=1174
+affine p=3 n=6 H=14 R=7/7 modules=0 orbits=0 classes=1 ms=1178
+AFFINE DONE p=3 n=6 H=14 classes=13 ms=1179
+affine quotient start p=3 n=6 H=15
+affine kernels p=3 n=6 H=15 number=4
+affine quotients p=3 n=6 H=15 classes=4
+affine p=3 n=6 H=15 R=1/4 modules=2 orbits=2 classes=4 ms=565
+affine p=3 n=6 H=15 R=2/4 modules=0 orbits=0 classes=1 ms=569
+affine p=3 n=6 H=15 R=3/4 modules=0 orbits=0 classes=1 ms=573
+affine p=3 n=6 H=15 R=4/4 modules=2 orbits=2 classes=3 ms=610
+AFFINE DONE p=3 n=6 H=15 classes=9 ms=610
+affine quotient start p=3 n=6 H=16
+affine kernels p=3 n=6 H=16 number=4
+affine quotients p=3 n=6 H=16 classes=6
+affine p=3 n=6 H=16 R=1/6 modules=2 orbits=2 classes=3 ms=720
+affine p=3 n=6 H=16 R=2/6 modules=2 orbits=2 classes=4 ms=1266
+affine p=3 n=6 H=16 R=3/6 modules=0 orbits=0 classes=1 ms=1270
+affine p=3 n=6 H=16 R=4/6 modules=0 orbits=0 classes=1 ms=1286
+affine p=3 n=6 H=16 R=5/6 modules=0 orbits=0 classes=1 ms=1291
+affine p=3 n=6 H=16 R=6/6 modules=2 orbits=2 classes=3 ms=1309
+AFFINE DONE p=3 n=6 H=16 classes=13 ms=1309
+simple m=6 n=3 S=1 H=1 classes=4 stats=[ [ 3, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] 
+ ] ms=76
+simple m=6 n=3 S=1 H=2 classes=6 stats=[ [ 3, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] 
+ ] ms=113
+simple m=6 n=3 S=3 H=1 classes=4 stats=[ [ 3, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] 
+ ] ms=76
+simple m=6 n=3 S=3 H=2 classes=6 stats=[ [ 3, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] 
+ ] ms=106
+affine3 191
+binary 387
+primitive 4
+simple6 20
+two9 381
+DEGREE 18 total 983 library 983 bijection true ms=65524
+EXIT 0

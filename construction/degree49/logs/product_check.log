@@ -1,0 +1,8 @@
+PRODUCT CHECK H=1 binary=6 ternary=4 mixed=24 bijective=true
+PRODUCT CHECK H=2 binary=6 ternary=4 mixed=24 bijective=true
+PRODUCT CHECK H=3 binary=6 ternary=8 mixed=48 bijective=true
+PRODUCT CHECK H=4 binary=6 ternary=8 mixed=48 bijective=true
+PRODUCT CHECK H=5 binary=10 ternary=4 mixed=40 bijective=true
+PRODUCT CHECK H=6 binary=4 ternary=4 mixed=16 bijective=true
+PRODUCT CHECK H=7 binary=6 ternary=4 mixed=24 bijective=true
+PRODUCT CHECK total=224
