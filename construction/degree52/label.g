@@ -118,15 +118,6 @@ local n,m,pairs,Hc,hi,d,tau,img,j,pi,g1,v,k,a,g2,md,raw,o,pos,s,cand,M,st,ns;
   o:=d.mdata[k];
   s:=T52AffineOrbit(o,o.lam(g2));
   return [hi,First(o.cand,x->x[2] in s)[1]];
-  pos:=Position(o.codes,o.code(g2));
-  if pos=fail then
-    Print("DIAG top ",hi," k ",k," dim ",Length(d.reps[k])," in w ",IsSubgroup(ClosureGroup(d.b,d.t),g2),
-      " kernel ok ",Intersection(g2,d.b)=T50VectorGroup(d.reps[k],d.z)," |codes| ",Length(o.codes),
-      " recomputed ",Position(T52CohOrbits(d.b,d.t,Group(()),T50VectorGroup(d.reps[k],d.z),
-        T52LinearComplements(m,d.pres,d.reps[k],d.z),2).codes,o.code(g2)),"\n");
-  fi;
-  s:=First(o.orbs,x->pos in x);
-  return [hi,First(o.cand,x->x[2] in s)[1]];
 end;;
 
 # all labels of g: one for every fixed-point-free involution in the centralizer
