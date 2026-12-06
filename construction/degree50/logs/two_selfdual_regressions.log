@@ -1,0 +1,100 @@
+two-block n=3 L=1 raw kernels=2
+two-block n=3 L=1 kernels=2 pairs=3 ms=50
+two-block n=3 L=2 raw kernels=3
+two-block n=3 L=2 kernels=3 pairs=4 ms=26
+VERIFIED two-block degree=6 catalogue bijection=7
+two-block n=5 L=1 raw kernels=2
+two-block n=5 L=1 kernels=2 pairs=3 ms=22
+two-block n=5 L=2 raw kernels=3
+two-block n=5 L=2 kernels=3 pairs=5 ms=32
+two-block n=5 L=3 raw kernels=5
+two-block n=5 L=3 kernels=5 pairs=8 ms=48
+two-block n=5 L=4 raw kernels=2
+two-block n=5 L=4 kernels=2 pairs=3 ms=25
+two-block n=5 L=5 raw kernels=3
+two-block n=5 L=5 kernels=3 pairs=4 ms=40
+VERIFIED two-block degree=10 catalogue bijection=23
+two-block n=7 L=1 raw kernels=2
+two-block n=7 L=1 kernels=2 pairs=3 ms=21
+two-block n=7 L=2 raw kernels=3
+two-block n=7 L=2 kernels=3 pairs=4 ms=37
+two-block n=7 L=3 raw kernels=4
+two-block n=7 L=3 kernels=4 pairs=5 ms=47
+two-block n=7 L=4 raw kernels=7
+two-block n=7 L=4 kernels=7 pairs=10 ms=68
+two-block n=7 L=5 raw kernels=3
+two-block n=7 L=5 kernels=3 pairs=3 ms=43
+two-block n=7 L=6 raw kernels=2
+two-block n=7 L=6 kernels=2 pairs=3 ms=28
+two-block n=7 L=7 raw kernels=3
+two-block n=7 L=7 kernels=3 pairs=4 ms=77
+VERIFIED two-block degree=14 catalogue bijection=32
+two-block n=9 L=1 raw kernels=3
+two-block n=9 L=1 kernels=3 pairs=5 ms=45
+two-block n=9 L=2 raw kernels=3
+two-block n=9 L=2 kernels=3 pairs=6 ms=59
+two-block n=9 L=3 raw kernels=4
+two-block n=9 L=3 kernels=4 pairs=5 ms=96
+two-block n=9 L=4 raw kernels=6
+two-block n=9 L=4 kernels=6 pairs=12 ms=133
+two-block n=9 L=5 raw kernels=4
+two-block n=9 L=5 kernels=4 pairs=7 ms=93
+two-block n=9 L=6 raw kernels=8
+two-block n=9 L=6 kernels=8 pairs=12 ms=110
+two-block n=9 L=7 raw kernels=7
+two-block n=9 L=7 kernels=7 pairs=15 ms=131
+two-block n=9 L=8 raw kernels=9
+two-block n=9 L=8 kernels=9 pairs=17 ms=191
+two-block n=9 L=9 raw kernels=4
+two-block n=9 L=9 kernels=4 pairs=11 ms=87
+two-block n=9 L=10 raw kernels=10
+two-block n=9 L=10 kernels=10 pairs=13 ms=179
+two-block n=9 L=11 raw kernels=7
+two-block n=9 L=11 kernels=7 pairs=14 ms=226
+two-block n=9 L=12 raw kernels=8
+two-block n=9 L=12 kernels=8 pairs=13 ms=238
+two-block n=9 L=13 raw kernels=7
+two-block n=9 L=13 kernels=7 pairs=14 ms=169
+two-block n=9 L=14 raw kernels=5
+two-block n=9 L=14 kernels=5 pairs=12 ms=166
+two-block n=9 L=15 raw kernels=6
+two-block n=9 L=15 kernels=6 pairs=15 ms=108
+two-block n=9 L=16 raw kernels=7
+two-block n=9 L=16 kernels=7 pairs=16 ms=131
+two-block n=9 L=17 raw kernels=15
+two-block n=9 L=17 kernels=15 pairs=29 ms=294
+two-block n=9 L=18 raw kernels=18
+two-block n=9 L=18 kernels=18 pairs=28 ms=299
+two-block n=9 L=19 raw kernels=13
+two-block n=9 L=19 kernels=13 pairs=23 ms=243
+two-block n=9 L=20 raw kernels=8
+two-block n=9 L=20 kernels=8 pairs=16 ms=285
+two-block n=9 L=21 raw kernels=16
+two-block n=9 L=21 kernels=16 pairs=22 ms=474
+two-block n=9 L=22 raw kernels=8
+two-block n=9 L=22 kernels=8 pairs=16 ms=263
+two-block n=9 L=23 raw kernels=5
+two-block n=9 L=23 kernels=5 pairs=11 ms=274
+two-block n=9 L=24 raw kernels=19
+two-block n=9 L=24 kernels=19 pairs=29 ms=506
+two-block n=9 L=25 raw kernels=4
+two-block n=9 L=25 kernels=4 pairs=9 ms=229
+two-block n=9 L=26 raw kernels=7
+two-block n=9 L=26 kernels=7 pairs=10 ms=324
+two-block n=9 L=27 raw kernels=2
+two-block n=9 L=27 kernels=2 pairs=2 ms=61
+two-block n=9 L=28 raw kernels=7
+two-block n=9 L=28 kernels=7 pairs=17 ms=398
+two-block n=9 L=29 raw kernels=5
+two-block n=9 L=29 kernels=5 pairs=7 ms=243
+two-block n=9 L=30 raw kernels=5
+two-block n=9 L=30 kernels=5 pairs=7 ms=293
+two-block n=9 L=31 raw kernels=15
+two-block n=9 L=31 kernels=15 pairs=25 ms=500
+two-block n=9 L=32 raw kernels=4
+two-block n=9 L=32 kernels=4 pairs=4 ms=103
+two-block n=9 L=33 raw kernels=2
+two-block n=9 L=33 kernels=2 pairs=3 ms=47
+two-block n=9 L=34 raw kernels=3
+two-block n=9 L=34 kernels=3 pairs=4 ms=306
+VERIFIED two-block degree=18 catalogue bijection=449

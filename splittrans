@@ -1,5 +1,10 @@
 # functions to build database 
 COPYRIGHT:="2014, Derek Holt, University of Warwick\n#Y  Converted by Alexander Hulpke\n";
+# no copyright line if COPYRIGHT is empty
+CopyrightLine:=function()
+  if COPYRIGHT="" then return "";fi;
+  return Concatenation("#Y  Copyright (C) ",COPYRIGHT);
+end;
 
 SetInfoLevel(InfoHomClass,1);
 
@@ -102,10 +107,10 @@ local nr,sel,i,fnam,header,Make,Mapro,ss,pr,j,k,hexstr,pairs,dom,sz,unit,start,
   "##\n","#A  ",fnam,
   "                 GAP group library           Alexander Hulpke\n",
   "##\n","#A  @(#)$Id:$\n","##\n",
-  "#Y  Copyright (C) ",COPYRIGHT,
+  CopyrightLine(),
     "##\n","##  This file contains part of the transitive groups of degree ",
     String(deg),"\n","##\n",
-    "Revision.",ReplacedString(fnam,".","_"),":=\n  \"@(#)$Id: $\";\n\n",
+    "\n",
 	    "TRANSGRP[",deg,"]:=[];\n",
 	    "TRANSPROPERTIES[",deg,"]:=[];\n",
 	    "TRANSSELECT[",deg,"]:=[];\n",
@@ -127,10 +132,10 @@ Print("Doing:",sel,"\n");
   "##\n","#A  ",fnam,
   "                 GAP group library           Alexander Hulpke\n",
   "##\n","#A  @(#)$Id:$\n","##\n",
-  "#Y  Copyright (C) ",COPYRIGHT,
+  CopyrightLine(),
     "##\n","##  This file contains part of the transitive groups of degree ",
     String(deg),"\n","##\n",
-    "Revision.",ReplacedString(fnam,".","_"),":=\n  \"@(#)$Id: $\";\n\n",
+    "\n",
 	      "TRANSGRP[",deg,"]{",sel,"}:=\n",Make(sel),
 	      ";\n");
       SizeScreen([80,24]);

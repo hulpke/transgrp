@@ -1,0 +1,10 @@
+two-block n=25 L=168 raw kernels=9
+two-block n=25 L=168 kernels=9 pairs=13 ms=38569
+two-block n=25 L=169 raw kernels=49
+two-block n=25 L=169 kernels=49 pairs=100 ms=43983
+two-block n=25 L=170 raw kernels=9
+two-block n=25 L=170 kernels=9 pairs=13 ms=35417
+two-block n=25 L=171 raw kernels=33
+two-block n=25 L=171 kernels=33 pairs=65 ms=18954
+two-block n=25 L=172 raw kernels=31
+two-block n=25 L=172 kernels=31 pairs=60 ms=91334

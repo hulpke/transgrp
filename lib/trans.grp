@@ -270,10 +270,10 @@ if IsHPCGAP then
   od;
 fi;
 
-TRANSAVAILABLE:=BlistList([1..50],[2..7]);
+TRANSAVAILABLE:=BlistList([1..53],[2..7]);
 CallFuncList(function()
   local dir,fnam,tradeg;
-  for tradeg in [8..48] do
+  for tradeg in [8..53] do
     fnam:=Concatenation("trans",String(tradeg),".grp");
     if tradeg=32 then
       dir:= DirectoriesPackageLibrary( "transgrp", "dat32" );
@@ -292,6 +292,19 @@ end,[]);
 MakeImmutable(TRANSAVAILABLE);
 MakeReadOnlyGlobal("TRANSAVAILABLE");
 
+
+# Error for a degree without stored transitive groups. For a prime degree
+# the transitive groups are the primitive ones, so point to PrimGrp.
+BindGlobal("TransGrpUnavailableError",function(deg)
+  if IsPrimeInt(deg) and IsBoundGlobal("PrimitiveGroupsAvailable")
+      and ValueGlobal("PrimitiveGroupsAvailable")(deg) then
+    Error("transitive groups of degree ",deg," are not stored in TransGrp.\n",
+      "Since ",deg," is prime, they are the primitive groups of degree ",deg,
+      ":\nuse NrPrimitiveGroups(",deg,"), PrimitiveGroup(",deg,
+      ",i) and PrimitiveIdentification");
+  fi;
+  Error("Transitive Groups of degree ",deg," are not available");
+end);
 
 BindGlobal("TransGrpLoad",function(deg,nr)
 local Tbak,Fbak,flg,sel,i,fname,block,transdir;
@@ -314,7 +327,7 @@ local Tbak,Fbak,flg,sel,i,fname,block,transdir;
   od;
   atomic TRANSREGION do
     if not IsBound(TRANSAVAILABLE[deg]) or TRANSAVAILABLE[deg]=false then
-      Error("transitive groups of degree ",deg," are unavailable");
+      TransGrpUnavailableError(deg);
     else
       fname:=Concatenation("trans",String(deg));
       if (deg>15 and not IsPrime(deg)) or deg>30  then
@@ -399,7 +412,7 @@ end);
 
 BindGlobal("TRANSGrp",function(deg,nr)
   if not TransitiveGroupsAvailable(deg) then 
-    Error("Transitive Groups of degree ",deg," are not available");
+    TransGrpUnavailableError(deg);
   fi;
   atomic TRANSREGION do
     if not IsBound(TRANSGRP[deg]) or not IsBound(TRANSGRP[deg][nr]) then
@@ -418,7 +431,7 @@ BindGlobal("TRANSGrp",function(deg,nr)
 BindGlobal("TRANSProperties",function(deg,nr)
 local l;
   if not TransitiveGroupsAvailable(deg) then 
-    Error("Transitive Groups of degree ",deg," are not available");
+    TransGrpUnavailableError(deg);
   fi;
   atomic TRANSREGION do
     if not IsBound(TRANSPROPERTIES[deg]) or
@@ -490,7 +503,7 @@ InstallGlobalFunction( TransitiveGroup, function(deg,num)
   if deg=1 then
     return fail;
   elif not TransitiveGroupsAvailable(deg) then
-    Error("Transitive Groups of degree ",deg," are not available");
+    TransGrpUnavailableError(deg);
   fi;
   if deg=48 then
     return TransitiveGroup48(num);
@@ -547,7 +560,7 @@ local l;
     return fail;
   fi;
   if not TransitiveGroupsAvailable(deg) then
-    Error("Transitive Groups of degree ",deg," are not available");
+    TransGrpUnavailableError(deg);
   fi;
   TransGrpLoad(deg,1);
   atomic TRANSREGION do

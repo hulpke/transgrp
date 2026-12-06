@@ -1,0 +1,19 @@
+Syntax warning: Unbound global variable in lincompl.g:16
+  return T52LinComplGen(n,List(pres.gens,g->PermutationMat(g,n,GF(2))),
+         ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:57
+  d:=rec(h:=h,nh:=T52NormalizerSym(h,m),z:=T50Cycles(m,2));
+                  ^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:113
+    o:=T52AffineCoh(d.b,d.t,st,M,raw);
+       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:119
+  s:=T52AffineOrbit(o,o.lam(g2));
+     ^^^^^^^^^^^^^^
+  counted 200/236 multi 1
+  1 groups with several systems of size 4
+dedupe size 4: 235 unique, 1 with several systems -> 1
+  counted 200/231 multi 0
+  0 groups with several systems of size 13
+dedupe size 13: 231 unique, 0 with several systems -> 0
+COUNTS 52: P 3751 T 2298 F 236 Q 231 prim 3 total 6519

@@ -1,0 +1,210 @@
+Syntax warning: Unbound global variable in lincompl.g:16
+  return T52LinComplGen(n,List(pres.gens,g->PermutationMat(g,n,GF(2))),
+         ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:57
+  d:=rec(h:=h,nh:=T52NormalizerSym(h,m),z:=T50Cycles(m,2));
+                  ^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:113
+    o:=T52AffineCoh(d.b,d.t,st,M,raw);
+       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:119
+  s:=T52AffineOrbit(o,o.lam(g2));
+     ^^^^^^^^^^^^^^
+  socle reduction: true
+  submodule dim 0 complements 4 classes 3 ms=1435
+  submodule dim 1 complements 4 classes 4 ms=2582
+  submodule dim 24 complements 4 classes 4 ms=6299
+  submodule dim 2 complements 1 classes 1 ms=6397
+  submodule dim 25 complements 4 classes 4 ms=10354
+  submodule dim 26 complements 1 classes 1 ms=10393
+binary-fast n=26 H=94 submodules=6 orbits=6 classes=17 ms=10398
+  socle reduction: false
+  submodule dim 0 complements 4 classes 3 ms=7580
+  submodule dim 1 complements 1 classes 1 ms=8347
+  submodule dim 12 complements 4 classes 4 ms=13677
+  submodule dim 13 complements 8 classes 8 ms=21170
+  submodule dim 14 complements 2 classes 2 ms=25377
+  submodule dim 25 complements 4 classes 4 ms=35889
+  submodule dim 26 complements 1 classes 1 ms=35943
+binary-fast n=26 H=90 submodules=7 orbits=7 classes=23 ms=35951
+  socle reduction: false
+  submodule dim 0 complements 1 classes 0 ms=1259
+  submodule dim 1 complements 1 classes 1 ms=1785
+  submodule dim 12 complements 2 classes 2 ms=4178
+  submodule dim 13 complements 2 classes 2 ms=6558
+  submodule dim 13 complements 2 classes 2 ms=8823
+  submodule dim 14 complements 2 classes 2 ms=11564
+  submodule dim 25 complements 1 classes 1 ms=11997
+  submodule dim 26 complements 1 classes 1 ms=12052
+binary-fast n=26 H=86 submodules=9 orbits=8 classes=11 ms=12056
+  socle reduction: false
+  submodule dim 0 complements 2 classes 1 ms=2965
+  submodule dim 1 complements 4 classes 4 ms=3255
+  submodule dim 24 complements 1 classes 1 ms=3606
+  submodule dim 2 complements 2 classes 2 ms=3856
+  submodule dim 25 complements 2 classes 2 ms=4751
+  submodule dim 26 complements 1 classes 1 ms=4761
+binary-fast n=26 H=82 submodules=6 orbits=6 classes=11 ms=4764
+  socle reduction: false
+  submodule dim 0 complements 6 classes 5 ms=1891
+  submodule dim 1 complements 3 classes 3 ms=3258
+  submodule dim 12 complements 6 classes 6 ms=6631
+  submodule dim 13 complements 12 classes 12 ms=11250
+  submodule dim 14 complements 3 classes 3 ms=14160
+  submodule dim 25 complements 4 classes 4 ms=20287
+  submodule dim 26 complements 1 classes 1 ms=20299
+binary-fast n=26 H=78 submodules=7 orbits=7 classes=34 ms=20310
+  socle reduction: false
+  submodule dim 0 complements 6 classes 5 ms=1933
+  submodule dim 1 complements 4 classes 4 ms=3416
+  submodule dim 12 complements 3 classes 3 ms=5923
+  submodule dim 13 complements 12 classes 12 ms=11307
+  submodule dim 14 complements 6 classes 6 ms=16023
+  submodule dim 25 complements 2 classes 2 ms=19907
+  submodule dim 26 complements 1 classes 1 ms=19912
+binary-fast n=26 H=74 submodules=7 orbits=7 classes=33 ms=19921
+  socle reduction: false
+  submodule dim 0 complements 28 classes 27 ms=2725
+  submodule dim 1 complements 14 classes 14 ms=5151
+  submodule dim 12 complements 28 classes 28 ms=12311
+  submodule dim 13 complements 56 classes 56 ms=22064
+  submodule dim 14 complements 14 classes 14 ms=28902
+  submodule dim 25 complements 4 classes 4 ms=35258
+  submodule dim 26 complements 1 classes 1 ms=35262
+binary-fast n=26 H=70 submodules=7 orbits=7 classes=144 ms=35282
+  socle reduction: false
+  submodule dim 0 complements 14 classes 13 ms=3443
+  submodule dim 1 complements 14 classes 14 ms=5618
+  submodule dim 12 complements 14 classes 14 ms=10830
+  submodule dim 13 complements 28 classes 28 ms=18178
+  submodule dim 14 complements 14 classes 14 ms=24545
+  submodule dim 25 complements 2 classes 2 ms=28247
+  submodule dim 26 complements 1 classes 1 ms=28251
+binary-fast n=26 H=66 submodules=7 orbits=7 classes=86 ms=28273
+  socle reduction: false
+  submodule dim 0 complements 4 classes 3 ms=483
+  submodule dim 1 complements 2 classes 2 ms=615
+  submodule dim 25 complements 4 classes 4 ms=2068
+  submodule dim 26 complements 1 classes 1 ms=2072
+binary-fast n=26 H=62 submodules=4 orbits=4 classes=10 ms=2075
+  submodule dim 0 complements 4 classes 3 ms=204
+  submodule dim 1 complements 4 classes 4 ms=421
+  submodule dim 24 complements 4 classes 4 ms=3234
+  submodule dim 2 complements 1 classes 1 ms=3241
+  submodule dim 25 complements 4 classes 4 ms=5961
+  submodule dim 26 complements 1 classes 1 ms=5964
+binary-fast n=26 H=58 submodules=6 orbits=6 classes=17 ms=5965
+  submodule dim 0 complements 2 classes 1 ms=81
+  submodule dim 1 complements 2 classes 2 ms=387
+  submodule dim 24 complements 2 classes 2 ms=1691
+  submodule dim 2 complements 1 classes 1 ms=1698
+  submodule dim 25 complements 2 classes 2 ms=2942
+  submodule dim 26 complements 1 classes 1 ms=2944
+binary-fast n=26 H=54 submodules=6 orbits=6 classes=9 ms=2944
+  submodule dim 0 complements 2 classes 1 ms=82
+  submodule dim 1 complements 4 classes 3 ms=289
+  submodule dim 24 complements 2 classes 2 ms=1686
+  submodule dim 2 complements 1 classes 1 ms=1692
+  submodule dim 25 complements 4 classes 3 ms=4452
+  submodule dim 26 complements 1 classes 1 ms=4455
+binary-fast n=26 H=50 submodules=6 orbits=6 classes=11 ms=4459
+  submodule dim 0 complements 4 classes 3 ms=220
+  submodule dim 1 complements 8 classes 6 ms=641
+  submodule dim 24 complements 4 classes 4 ms=3611
+  submodule dim 2 complements 1 classes 1 ms=3619
+  submodule dim 25 complements 8 classes 6 ms=8826
+  submodule dim 26 complements 1 classes 1 ms=8829
+binary-fast n=26 H=46 submodules=6 orbits=6 classes=21 ms=8832
+  socle reduction: false
+  submodule dim 0 complements 2 classes 1 ms=353
+  submodule dim 1 complements 2 classes 2 ms=445
+  submodule dim 13 complements 1 classes 1 ms=526
+  submodule dim 25 complements 1 classes 1 ms=705
+  submodule dim 26 complements 1 classes 1 ms=708
+binary-fast n=26 H=42 submodules=6 orbits=5 classes=6 ms=710
+  submodule dim 0 complements 4 classes 3 ms=220
+  submodule dim 1 complements 4 classes 4 ms=605
+  submodule dim 24 complements 4 classes 4 ms=3120
+  submodule dim 2 complements 1 classes 1 ms=3129
+  submodule dim 25 complements 4 classes 4 ms=5448
+  submodule dim 26 complements 1 classes 1 ms=5451
+binary-fast n=26 H=38 submodules=6 orbits=6 classes=17 ms=5456
+  submodule dim 0 complements 2 classes 1 ms=76
+  submodule dim 1 complements 4 classes 3 ms=252
+  submodule dim 24 complements 2 classes 2 ms=1584
+  submodule dim 2 complements 1 classes 1 ms=1590
+  submodule dim 25 complements 4 classes 3 ms=3766
+  submodule dim 26 complements 1 classes 1 ms=3770
+binary-fast n=26 H=34 submodules=6 orbits=6 classes=11 ms=3770
+  submodule dim 0 complements 2 classes 1 ms=71
+  submodule dim 1 complements 4 classes 4 ms=255
+  submodule dim 24 complements 2 classes 2 ms=1483
+  submodule dim 2 complements 1 classes 1 ms=1489
+  submodule dim 25 complements 4 classes 4 ms=3823
+  submodule dim 26 complements 1 classes 1 ms=3828
+binary-fast n=26 H=30 submodules=6 orbits=6 classes=13 ms=3832
+  submodule dim 0 complements 4 classes 3 ms=329
+  submodule dim 1 complements 4 classes 3 ms=513
+  submodule dim 24 complements 4 classes 4 ms=2999
+  submodule dim 2 complements 1 classes 1 ms=3007
+  submodule dim 25 complements 4 classes 3 ms=5395
+  submodule dim 26 complements 1 classes 1 ms=5398
+binary-fast n=26 H=26 submodules=6 orbits=6 classes=15 ms=5403
+  submodule dim 0 complements 2 classes 1 ms=65
+  submodule dim 1 complements 4 classes 3 ms=215
+  submodule dim 24 complements 2 classes 2 ms=1343
+  submodule dim 2 complements 1 classes 1 ms=1352
+  submodule dim 25 complements 4 classes 3 ms=3303
+  submodule dim 26 complements 1 classes 1 ms=3306
+binary-fast n=26 H=22 submodules=6 orbits=6 classes=11 ms=3310
+  submodule dim 0 complements 2 classes 1 ms=69
+  submodule dim 1 complements 4 classes 4 ms=227
+  submodule dim 24 complements 2 classes 2 ms=1467
+  submodule dim 2 complements 1 classes 1 ms=1471
+  submodule dim 25 complements 4 classes 4 ms=3453
+  submodule dim 26 complements 1 classes 1 ms=3457
+binary-fast n=26 H=18 submodules=6 orbits=6 classes=13 ms=3461
+  submodule dim 0 complements 1 classes 0 ms=61
+  submodule dim 1 complements 2 classes 2 ms=145
+  submodule dim 24 complements 1 classes 1 ms=227
+  submodule dim 2 complements 1 classes 1 ms=233
+  submodule dim 25 complements 2 classes 2 ms=1263
+  submodule dim 26 complements 1 classes 1 ms=1266
+binary-fast n=26 H=14 submodules=6 orbits=6 classes=7 ms=1269
+  submodule dim 0 complements 2 classes 1 ms=76
+  submodule dim 1 complements 4 classes 4 ms=189
+  submodule dim 12 complements 2 classes 2 ms=429
+  submodule dim 2 complements 1 classes 1 ms=435
+  submodule dim 13 complements 4 classes 4 ms=1083
+  submodule dim 24 complements 2 classes 2 ms=1880
+  submodule dim 14 complements 1 classes 1 ms=1910
+  submodule dim 25 complements 4 classes 4 ms=3442
+  submodule dim 26 complements 1 classes 1 ms=3444
+binary-fast n=26 H=10 submodules=9 orbits=9 classes=20 ms=3450
+  submodule dim 0 complements 1 classes 0 ms=67
+  submodule dim 1 complements 2 classes 2 ms=116
+  submodule dim 12 complements 1 classes 1 ms=144
+  submodule dim 12 complements 1 classes 1 ms=170
+  submodule dim 2 complements 1 classes 1 ms=176
+  submodule dim 13 complements 2 classes 2 ms=513
+  submodule dim 13 complements 2 classes 2 ms=726
+  submodule dim 24 complements 1 classes 1 ms=798
+  submodule dim 14 complements 1 classes 1 ms=827
+  submodule dim 14 complements 1 classes 1 ms=849
+  submodule dim 25 complements 2 classes 2 ms=1615
+  submodule dim 26 complements 1 classes 1 ms=1618
+binary-fast n=26 H=6 submodules=21 orbits=12 classes=15 ms=1618
+  submodule dim 0 complements 1 classes 0 ms=232
+  submodule dim 1 complements 2 classes 2 ms=278
+  submodule dim 12 complements 1 classes 1 ms=306
+  submodule dim 12 complements 1 classes 1 ms=327
+  submodule dim 2 complements 1 classes 1 ms=331
+  submodule dim 13 complements 2 classes 2 ms=504
+  submodule dim 13 complements 2 classes 2 ms=648
+  submodule dim 24 complements 1 classes 1 ms=716
+  submodule dim 14 complements 1 classes 1 ms=736
+  submodule dim 14 complements 1 classes 1 ms=761
+  submodule dim 25 complements 2 classes 2 ms=1521
+  submodule dim 26 complements 1 classes 1 ms=1523
+binary-fast n=26 H=2 submodules=201 orbits=12 classes=15 ms=1524
+P DONE

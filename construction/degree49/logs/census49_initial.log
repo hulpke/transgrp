@@ -1,0 +1,37 @@
+normal Sylow p=7 classes=144 stats=[ [ "C1", 42, 4 ], [ "C2", 42, 4 ], 
+  [ "E2", 252, 30 ], [ "C3", 42, 4 ], [ "E3", 252, 30 ], [ "C4", 42, 4 ], 
+  [ "E4", 252, 30 ], [ "C5", 42, 4 ], [ "E5", 252, 30 ], [ "C6", 42, 4 ] ]
+grid p=7 raw=42 classes=42
+exceptional p=7 classes=44 stats=[ [ 1, 4 ], [ 2, 6 ], [ 3, 8 ], [ 4, 12 ], 
+  [ 5, 4 ], [ 6, 4 ], [ 7, 6 ] ]
+quotient p=7 m=6 H=1 kernels=32 raw=32 classes=24 ms=203
+quotient p=7 m=2 H=1 kernels=8 raw=8 classes=6 ms=23
+quotient p=7 m=6 H=2 kernels=16 raw=24 classes=24 ms=164
+quotient p=7 m=2 H=2 kernels=4 raw=6 classes=6 ms=18
+quotient p=7 m=6 H=3 kernels=32 raw=64 classes=48 ms=382
+quotient p=7 m=2 H=3 kernels=8 raw=8 classes=6 ms=25
+quotient p=7 m=6 H=4 kernels=16 raw=48 classes=48 ms=256
+quotient p=7 m=2 H=4 kernels=4 raw=6 classes=6 ms=21
+quotient p=7 m=6 H=5 kernels=24 raw=40 classes=40 ms=1593
+quotient p=7 m=2 H=5 kernels=6 raw=10 classes=10 ms=197
+quotient p=7 m=6 H=6 kernels=16 raw=16 classes=16 ms=1092
+quotient p=7 m=2 H=6 kernels=4 raw=4 classes=4 ms=76
+quotient p=7 m=6 H=7 kernels=16 raw=24 classes=24 ms=1192
+quotient p=7 m=2 H=7 kernels=4 raw=6 classes=6 ms=108
+full Sylow p=7 classes before final filtering=275 stats=
+[ [ 1, [ [ "affine", 24 ], [ 5, 1 ], [ 6, 6 ] ] ], 
+  [ 2, [ [ "affine", 24 ], [ 5, 1 ], [ 6, 6 ] ] ], 
+  [ 3, [ [ "affine", 48 ], [ 5, 1 ], [ 6, 6 ] ] ], 
+  [ 4, [ [ "affine", 48 ], [ 5, 1 ], [ 6, 6 ] ] ], 
+  [ 5, [ [ "affine", 40 ], [ 5, 1 ], [ 6, 10 ] ] ], 
+  [ 6, [ [ "affine", 16 ], [ 5, 1 ], [ 6, 4 ] ] ], 
+  [ 7, [ [ "affine", 24 ], [ 5, 1 ], [ 6, 6 ] ] ] ]
+VERIFY block partitions all groups passed
+VERIFY normal Sylow conjugacy in ten normalizer quotients passed
+VERIFY 42 array groups pairwise nonconjugate in S49 passed
+VERIFY 44 exceptional groups through scalar product quotient passed
+VERIFY full Sylow quotient bijections passed 
+[ [ 1, 24, 6, 1 ], [ 2, 24, 6, 1 ], [ 3, 48, 6, 1 ], [ 4, 48, 6, 1 ], 
+  [ 5, 40, 10, 1 ], [ 6, 16, 4, 1 ], [ 7, 24, 6, 1 ] ]
+VERIFIED CENSUS degree=49 total=545 counts=[ 40, 144, 42, 44, 275 ]
+CPU MS DEGREE49 INCLUDING VERIFICATION 11202

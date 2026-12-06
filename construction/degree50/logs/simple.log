@@ -1,0 +1,85 @@
+simple m=5 n=4 S=4 H=1 classes=16 stats=
+[ [ 4, 5, 5, 8, 8 ], [ 1, 2, 2, 3, 3 ], [ 2, 3, 3, 5, 5 ] ] ms=98
+simple m=5 n=4 S=4 H=2 classes=19 stats=
+[ [ 4, 7, 5, 10, 10 ], [ 2, 3, 3, 6, 6 ], [ 1, 2, 2, 3, 3 ] ] ms=98
+simple m=5 n=4 S=4 H=3 classes=29 stats=
+[ [ 4, 5, 5, 15, 15 ], [ 1, 2, 2, 5, 5 ], [ 2, 3, 3, 9, 9 ] ] ms=106
+simple m=5 n=4 S=4 H=4 classes=7 stats=[ [ 4, 4, 4, 5, 5 ], [ 1, 2, 2, 2, 2 ] 
+ ] ms=33
+simple m=5 n=4 S=4 H=5 classes=10 stats=
+[ [ 4, 4, 4, 7, 7 ], [ 1, 2, 2, 3, 3 ] ] ms=42
+VERIFIED simple degree20 catalogue bijection 81
+simple m=5 n=10 S=4 H=7 classes=14 stats=
+[ [ 10, 8, 8, 12, 12 ], [ 1, 2, 2, 2, 2 ] ] ms=1883
+simple m=5 n=10 S=4 H=8 classes=28 stats=
+[ [ 10, 9, 8, 28, 28 ], [ 1, 2, 2, 2, 0 ], [ 5, 4, 4, 14, 0 ] ] ms=2057
+simple m=5 n=10 S=4 H=13 classes=21 stats=
+[ [ 10, 8, 8, 18, 18 ], [ 1, 2, 2, 3, 3 ] ] ms=1754
+simple m=5 n=10 S=4 H=14 classes=34 stats=
+[ [ 10, 7, 7, 34, 34 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 21, 0 ] ] ms=4174
+simple m=5 n=10 S=4 H=15 classes=35 stats=
+[ [ 10, 9, 8, 35, 35 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 12, 0 ] ] ms=2197
+simple m=5 n=10 S=4 H=16 classes=21 stats=
+[ [ 10, 7, 7, 21, 21 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 12, 0 ] ] ms=1001
+simple m=5 n=10 S=4 H=23 classes=35 stats=
+[ [ 10, 7, 7, 35, 35 ], [ 1, 2, 2, 5, 0 ], [ 5, 4, 4, 20, 0 ] ] ms=2282
+simple m=5 n=10 S=4 H=24 classes=24 stats=
+[ [ 10, 9, 8, 24, 24 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 9, 0 ] ] ms=1224
+simple m=5 n=10 S=4 H=25 classes=18 stats=
+[ [ 10, 7, 7, 18, 18 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 9, 0 ] ] ms=831
+simple m=5 n=10 S=4 H=26 classes=9 stats=
+[ [ 10, 6, 5, 7, 7 ], [ 1, 2, 2, 2, 2 ] ] ms=979
+simple m=5 n=10 S=4 H=29 classes=25 stats=
+[ [ 10, 7, 7, 25, 25 ], [ 1, 2, 2, 5, 0 ], [ 5, 4, 4, 15, 0 ] ] ms=1395
+simple m=5 n=10 S=4 H=30 classes=10 stats=
+[ [ 10, 4, 4, 7, 7 ], [ 1, 2, 2, 3, 3 ] ] ms=721
+simple m=5 n=10 S=4 H=31 classes=11 stats=
+[ [ 10, 4, 4, 8, 8 ], [ 1, 2, 2, 3, 3 ] ] ms=916
+simple m=5 n=10 S=4 H=32 classes=12 stats=
+[ [ 10, 6, 5, 9, 9 ], [ 1, 2, 2, 3, 3 ] ] ms=1234
+simple m=5 n=10 S=4 H=34 classes=12 stats=
+[ [ 10, 9, 8, 12, 12 ], [ 1, 2, 2, 2, 0 ], [ 5, 4, 4, 6, 0 ] ] ms=17624
+simple m=5 n=10 S=4 H=35 classes=16 stats=
+[ [ 10, 4, 4, 11, 11 ], [ 1, 2, 2, 5, 5 ] ] ms=787
+simple m=5 n=10 S=4 H=36 classes=14 stats=
+[ [ 10, 7, 7, 14, 14 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 9, 0 ] ] ms=16772
+simple m=5 n=10 S=4 H=37 classes=22 stats=
+[ [ 10, 9, 8, 22, 22 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 9, 0 ] ] ms=18271
+simple m=5 n=10 S=4 H=38 classes=14 stats=
+[ [ 10, 7, 7, 14, 14 ], [ 1, 2, 2, 3, 0 ], [ 5, 4, 4, 9, 0 ] ] ms=17681
+simple m=5 n=10 S=4 H=39 classes=24 stats=
+[ [ 10, 7, 7, 24, 24 ], [ 1, 2, 2, 5, 0 ], [ 5, 4, 4, 15, 0 ] ] ms=18295
+simple m=5 n=10 S=4 H=44 classes=6 stats=
+[ [ 10, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 2 ] ] ms=1019
+simple m=5 n=10 S=4 H=45 classes=9 stats=
+[ [ 10, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 3 ] ] ms=1819
+simple m=10 n=5 S=1 H=1 classes=4 stats=
+[ [ 5, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=55
+simple m=10 n=5 S=1 H=2 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=70
+simple m=10 n=5 S=1 H=3 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=74
+simple m=10 n=5 S=1 H=4 classes=4 stats=
+[ [ 5, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=152
+simple m=10 n=5 S=1 H=5 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=210
+simple m=10 n=5 S=3 H=1 classes=45 stats=
+[ [ 5, 95, 45, 45, 45 ], [ 1, 5, 5, 5, 0 ] ] ms=819
+simple m=10 n=5 S=3 H=2 classes=66 stats=
+[ [ 5, 35, 30, 66, 66 ], [ 1, 5, 5, 11, 0 ] ] ms=1036
+simple m=10 n=5 S=3 H=3 classes=55 stats=
+[ [ 5, 25, 25, 55, 55 ], [ 1, 5, 5, 11, 0 ] ] ms=771
+simple m=10 n=5 S=3 H=4 classes=25 stats=
+[ [ 5, 25, 25, 25, 25 ], [ 1, 5, 5, 5, 0 ] ] ms=4680
+simple m=10 n=5 S=3 H=5 classes=55 stats=
+[ [ 5, 25, 25, 55, 55 ], [ 1, 5, 5, 11, 0 ] ] ms=5044
+simple m=10 n=5 S=8 H=1 classes=4 stats=
+[ [ 5, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=308
+simple m=10 n=5 S=8 H=2 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=391
+simple m=10 n=5 S=8 H=3 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=427
+simple m=10 n=5 S=8 H=4 classes=4 stats=
+[ [ 5, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 0 ] ] ms=367
+simple m=10 n=5 S=8 H=5 classes=6 stats=
+[ [ 5, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 0 ] ] ms=502

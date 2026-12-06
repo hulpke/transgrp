@@ -1,0 +1,52 @@
+Syntax warning: Unbound global variable in check49.g:52
+    if Size(g) mod 2520^7=0 then return [W2,T49CompressSign(g,7)];
+                                            ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in check49.g:57
+      return [W6,T49CompressAffine(g,7,6)];
+                 ^^^^^^^^^^^^^^^^^
+affine quotients p=7 n=7 H=1 classes=24
+AFFINE DONE p=7 n=7 H=1 classes=54 ms=16
+affine top 1: 54
+simple m=7 n=7 S=6 H=1 classes=8 stats=[ [ 7, 8, 6, 6, 6 ], [ 1, 2, 2, 2, 2 ] 
+ ] ms=467
+A7 top 1: 8
+affine quotients p=7 n=7 H=2 classes=24
+AFFINE DONE p=7 n=7 H=2 classes=66 ms=24
+affine top 2: 66
+simple m=7 n=7 S=6 H=2 classes=9 stats=[ [ 7, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 3 ] 
+ ] ms=423
+A7 top 2: 9
+affine quotients p=7 n=7 H=3 classes=48
+AFFINE DONE p=7 n=7 H=3 classes=102 ms=35
+affine top 3: 102
+simple m=7 n=7 S=6 H=3 classes=8 stats=[ [ 7, 8, 6, 6, 6 ], [ 1, 2, 2, 2, 2 ] 
+ ] ms=430
+A7 top 3: 8
+affine quotients p=7 n=7 H=4 classes=48
+AFFINE DONE p=7 n=7 H=4 classes=126 ms=36
+affine top 4: 126
+simple m=7 n=7 S=6 H=4 classes=9 stats=[ [ 7, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 3 ] 
+ ] ms=445
+A7 top 4: 9
+affine quotients p=7 n=7 H=5 classes=40
+AFFINE DONE p=7 n=7 H=5 classes=48 ms=16
+affine top 5: 48
+simple m=7 n=7 S=6 H=5 classes=12 stats=
+[ [ 7, 6, 6, 10, 10 ], [ 1, 2, 2, 2, 2 ] ] ms=1794
+A7 top 5: 12
+affine quotients p=7 n=7 H=6 classes=16
+AFFINE DONE p=7 n=7 H=6 classes=24 ms=14
+affine top 6: 24
+simple m=7 n=7 S=6 H=6 classes=6 stats=[ [ 7, 4, 4, 4, 4 ], [ 1, 2, 2, 2, 2 ] 
+ ] ms=855
+A7 top 6: 6
+affine quotients p=7 n=7 H=7 classes=24
+AFFINE DONE p=7 n=7 H=7 classes=36 ms=19
+affine top 7: 36
+simple m=7 n=7 S=6 H=7 classes=9 stats=[ [ 7, 4, 4, 6, 6 ], [ 1, 2, 2, 3, 3 ] 
+ ] ms=1054
+A7 top 7: 9
+raw imprimitive: 531 ms=5631
+one block system: 463, several: 68
+several, up to conjugacy: 42
+DEGREE 49 TOTAL 545 ms=7405

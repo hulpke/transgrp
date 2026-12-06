@@ -1,0 +1,30 @@
+  p-blocks affine, top 3T1: 35
+  p-blocks simple, top 3T1: 18
+  p-blocks affine, top 3T2: 63
+  p-blocks simple, top 3T2: 29
+  3-blocks, top 17T1: raw 12, reduced 10
+    without p-blocks: 8
+  3-blocks, top 17T2: raw 18, reduced 15
+    without p-blocks: 12
+  3-blocks, top 17T3: raw 18, reduced 15
+    without p-blocks: 12
+  3-blocks, top 17T4: raw 18, reduced 15
+    without p-blocks: 12
+  3-blocks, top 17T5: raw 12, reduced 12
+    without p-blocks: 9
+  3-blocks, top 17T6: raw 12, reduced 10
+    without p-blocks: 8
+  3-blocks, top 17T7: raw 16, reduced 14
+    without p-blocks: 11
+  3-blocks, top 17T8: raw 16, reduced 14
+    without p-blocks: 11
+  3-blocks, top 17T9: raw 8, reduced 8
+    without p-blocks: 6
+  3-blocks, top 17T10: raw 12, reduced 12
+    without p-blocks: 9
+3blocks 98
+pblocks-affine 98
+pblocks-simple 47
+primitive 2
+degree 51: constructed 245 ms=11251
+DONE
