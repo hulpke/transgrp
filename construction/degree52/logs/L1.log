@@ -1,0 +1,13 @@
+Syntax warning: Unbound global variable in lincompl.g:16
+  return T52LinComplGen(n,List(pres.gens,g->PermutationMat(g,n,GF(2))),
+         ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:57
+  d:=rec(h:=h,nh:=T52NormalizerSym(h,m),z:=T50Cycles(m,2));
+                  ^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:113
+    o:=T52AffineCoh(d.b,d.t,st,M,raw);
+       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:119
+  s:=T52AffineOrbit(o,o.lam(g2));
+     ^^^^^^^^^^^^^^
+LABELS DONE

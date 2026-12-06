@@ -1,15 +1,16 @@
 # Construction of the transitive groups of degrees 49 to 53
 
 This directory documents how the groups of degrees 49 to 53 in
-`data/trans49*.grp` to `data/trans53*.grp` were obtained. It is not needed to use the library. The groups were computed
-with GPT-6 Luna and Claude Opus 5.5 on the initiative of Stefanos Aivazidis.
+`data/trans49*.grp` to `data/trans53*.grp` were obtained. It is not needed
+to use the library. The groups were computed with GPT-6 Luna and Claude
+Opus 5.5 on the initiative of Stefanos Aivazidis.
 
 | Degree | Imprimitive | Primitive | Total |
 | --- | ---: | ---: | ---: |
 | 49 | 505 | 40 | 545 |
 | 50 | 15518 | 9 | 15527 |
 | 51 | 243 | 2 | 245 |
-| 52 | 6516 | 3 | 6519 |
+| 52 | 6517 | 3 | 6520 |
 | 53 | 0 | 8 | 8 |
 
 All computations used GAP 4.16.1 with TransGrp 3.6.5 and PrimGrp 4.0.3.
@@ -47,20 +48,23 @@ nonabelian simple socle. With blocks of size 3 and no blocks of size p,
 the group lies in `S_3 wr H` for a transitive group `H` of degree p.
 `run51.g` builds the 245 groups in about 15 seconds.
 
+`degree51/distinct51.g` shows that the 245 groups `TransitiveGroup(51,i)`
+are pairwise not conjugate in S_51: invariants of the action separate all
+but six pairs, and `IsConjugate` decides these (log in `degree51/logs/`).
 `degree51/test15_39.g` applies the same code to p = 5, 7, 11, 13 and
 compares the results with the library: degrees 15, 21, 33 and 39 give
 104, 164, 162 and 306 groups, each in bijection with the library.
 
 ## Degree 52
 
-See `degree52/README.md`. `degree52/run52.sh` constructs the groups in
-about 21 minutes on six cores.
+See `degree52/README.md`.
 
 ## Degree 53
 
 Since 53 is prime, the transitive groups are the primitive groups.
-`TransitiveGroup(53,i)` is `PrimitiveGroup(53,i)` with the generators of
-PrimGrp; both are ordered by size, and the eight orders are distinct.
+`TransitiveGroup(53,i)` is the group `PrimitiveGroup(53,i)` (with a smaller
+generating set); both lists are ordered by size, and the eight orders are
+distinct.
 
 ## Further checks
 
@@ -82,7 +86,7 @@ only after checking all classes of maximal subgroups. Groups of order
 above 10^8 without a witness from the fast tests are left "open". For
 degrees 52 and 53, `conversion/prep52.g` writes the input files.
 
-`conversion/open_cases.g` decides these open groups: 73 for degrees 49 to
+`conversion/open_cases.g` decides these open groups: 71 for degrees 49 to
 51 (69 of degree 50, 2 of degree 51) and 368 of degree 52. It first looks
 for a witness: for a block system with kernel K, the normalizer of a Sylow
 p-subgroup of K if the block size p is prime, and K together with Sylow
@@ -100,4 +104,6 @@ the minimally transitive groups, which were appended to
 463 of degree 52 and 1 of degree 53. `conversion/index49.csv` to
 `index53.csv` give the correspondence between library indices and
 construction indices (for degree 52 the position in `all_n52.g` of the
-run of `run52.sh`, for degree 53 the index in PrimGrp).
+run of `run52.sh` described in `degree52/README.md`, and 6520 for the group
+written by `degree52/new52.g`, whose properties `conversion/add52.g`
+computes; for degree 53 the index in PrimGrp).

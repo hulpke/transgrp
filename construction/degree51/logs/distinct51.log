@@ -1,0 +1,8 @@
+groups 245, invariant values 239, groups not separated 12 in 6 sets, ms=12441
+  [ 68, 69 ] size 471648 conjugate false ms=40
+  [ 82, 83 ] size 1886592 conjugate false ms=46
+  [ 96, 97 ] size 7546368 conjugate false ms=42
+  [ 147, 148 ] size 407503872000 conjugate false ms=48
+  [ 167, 168 ] size 1630015488000 conjugate false ms=301
+  [ 185, 186 ] size 6520061952000 conjugate false ms=124
+DEGREE 51 PAIRWISE NONCONJUGATE: true

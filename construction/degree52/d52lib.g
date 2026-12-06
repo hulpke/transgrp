@@ -32,26 +32,85 @@ local n,c,q,N;
   return Number(AllBlocks(g),b->Length(b)=size);
 end;;
 
-# Nonabelian simple local socle with trivial outer normalizer (PSL(3,3) in
-# degree 13): above H the normalizer quotient is H itself, so every strip
-# partition gives exactly one group N.H.
+# Nonabelian simple local socle s with N_{S_m}(s)=s (PSL(3,3) in degree 13).
+# The kernel is a product N of strips; on a strip S of blocks it is the
+# subgroup {(beta_i(t))_{i in S} : t in s} for automorphisms beta_i of s,
+# normalized by beta_{first}=id. Since N_{S_m}(s)=s, only the classes of the
+# beta_i in Out(s) matter and different classes are not conjugate by a
+# relabelling of the blocks (the twist exchanges for PSL(3,3) the actions on
+# points and on lines). Above H the group is determined: N_W(N) meets the base
+# s^n exactly in N (s has trivial centre), so G is the preimage of H.
+# Returns, for every H-invariant strip partition up to N(H) and every twist
+# pattern compatible with H, the group G (if transitive and without blocks of
+# the sizes in exclude); conjugate patterns are identified afterwards.
 T52Simple:=function(m,n,si,hi,outdir,exclude)
-local s,nl,h,nh,parts,orbs,p,all,ngens,i,N,t,g,a;
+local s,nl,h,nh,parts,orbs,p,all,gs,A,inn,auts,cls,nout,mul,inv,Make,pats,pat,
+      strips,tuples,c,np,key,keys,g,a,x;
   s:=Socle(PrimitiveGroup(m,si));nl:=Normalizer(SymmetricGroup(m),s);
   if Size(nl)>Size(s) then return T50SimpleCase(m,n,si,hi,outdir,exclude);fi;
-  h:=TransitiveGroup(n,hi);nh:=T50FullNormalizer(h,n);
+  h:=TransitiveGroup(n,hi);nh:=T50FullNormalizer(h,n);gs:=GeneratorsOfGroup(s);
+  A:=AutomorphismGroup(s);inn:=InnerAutomorphismsAutomorphismGroup(A);
+  auts:=Concatenation([IdentityMapping(s)],
+    Filtered(List(RightTransversal(A,inn),x->x),x->not x in inn));
+  nout:=Length(auts);
+  cls:=function(f) # class of an automorphism in Out(s), as index into auts
+    return First([1..nout],k->f*InverseGeneralMapping(auts[k]) in inn);end;
+  mul:=List([1..nout],k->List([1..nout],l->cls(auts[k]*auts[l])));
+  inv:=List([1..nout],k->cls(InverseGeneralMapping(auts[k])));
+  # G for the partition p and classes pat[i] on the blocks, or fail if the
+  # pattern is not invariant under H
+  Make:=function(p,pat)
+  local beta,ngens,lifts,pi,b,S,i0,phi,i,gam,r,G,N;
+    beta:=List(pat,k->auts[k]);ngens:=[];
+    for S in p do
+      Append(ngens,List(gs,t->Product(S,i->T50SingleLocal(n,m,i,Image(beta[i],t)))));
+    od;
+    N:=Group(ngens);lifts:=[];
+    for pi in GeneratorsOfGroup(h) do
+      b:=List([1..n],i->());
+      for S in p do
+        i0:=S[1];phi:=beta[i0]*InverseGeneralMapping(beta[i0^pi]);
+        for i in S do
+          gam:=InverseGeneralMapping(beta[i])*phi*beta[i^pi];
+          r:=RepresentativeAction(s,gs,List(gs,t->Image(gam,t)),OnTuples);
+          if r=fail then return fail;fi;
+          b[i^pi]:=r;
+        od;
+      od;
+      Add(lifts,T50Lift(n,m,pi)*Product([1..n],j->T50SingleLocal(n,m,j,b[j])));
+    od;
+    G:=ClosureGroup(N,lifts);
+    Assert(0,ForAll(lifts,x->N^x=N) and Size(G)=Size(N)*Size(h));
+    return G;
+  end;
   parts:=[List([1..n],i->[i]),[[1..n]]];
   for a in AllBlocks(h) do Add(parts,Set(Orbit(h,a,OnSets)));od;
   parts:=Set(parts);orbs:=OrbitsDomain(nh,parts,T50OnPartition);all:=[];
-  t:=List(GeneratorsOfGroup(h),a->T50Lift(n,m,a));
   for p in List(orbs,o->o[1]) do
-    ngens:=[];
-    for i in [1..Length(p)] do
-      Append(ngens,List(GeneratorsOfGroup(s),a->T50StripLocal(n,m,p[i],a)));
+    np:=Stabilizer(nh,p,T50OnPartition);
+    # twist patterns with class 1 (identity) on the first block of each strip
+    tuples:=Tuples([1..nout],n-Length(p));pats:=[];
+    for c in tuples do
+      pat:=ListWithIdenticalEntries(n,1);x:=0;
+      for strips in p do for a in strips{[2..Length(strips)]} do x:=x+1;pat[a]:=c[x];od;od;
+      Add(pats,pat);
     od;
-    N:=Group(ngens);g:=ClosureGroup(N,t);
-    Assert(1,IsNormal(g,N) and Size(g)=Size(N)*Size(h));
-    if IsTransitive(g,[1..m*n]) and not T52HasBlocks(g,exclude) then Add(all,g);fi;
+    # identify patterns that differ by an element of N(H) fixing p
+    key:=function(pat,y) # pattern moved by y, renormalized on every strip
+      local q,S,f;
+      q:=[];for a in [1..n] do q[a^y]:=pat[a];od;
+      for S in p do f:=inv[q[S[1]]];for a in S do q[a]:=mul[f][q[a]];od;od;
+      return q;
+    end;
+    keys:=[];
+    for pat in pats do
+      if not ForAny(np,y->key(pat,y) in keys) then
+        Add(keys,pat);g:=Make(p,pat);
+        if g<>fail and IsTransitive(g,[1..m*n]) and not T52HasBlocks(g,exclude) then
+          Add(all,g);
+        fi;
+      fi;
+    od;
   od;
   Print("simple-trivial m=",m," n=",n," S=",si," H=",hi," classes=",Length(all),"\n");
   return all;

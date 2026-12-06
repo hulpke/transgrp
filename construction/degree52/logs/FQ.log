@@ -1,0 +1,1614 @@
+Syntax warning: Unbound global variable in lincompl.g:16
+  return T52LinComplGen(n,List(pres.gens,g->PermutationMat(g,n,GF(2))),
+         ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:57
+  d:=rec(h:=h,nh:=T52NormalizerSym(h,m),z:=T50Cycles(m,2));
+                  ^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:113
+    o:=T52AffineCoh(d.b,d.t,st,M,raw);
+       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:119
+  s:=T52AffineOrbit(o,o.lam(g2));
+     ^^^^^^^^^^^^^^
+  R 1 size 39 ms=11
+    system: modules 8 orbits 6 ms=367
+  R 2 size 39 ms=378
+    system: modules 38 orbits 10 ms=1253
+  R 3 size 78 ms=1257
+    system: modules 4 orbits 4 ms=1403
+  R 4 size 78 ms=1405
+    system: modules 4 orbits 4 ms=1608
+  R 5 size 78 ms=1611
+    system: modules 8 orbits 6 ms=1815
+  R 6 size 78 ms=1818
+    system: modules 14 orbits 8 ms=2131
+  R 7 size 117 ms=2135
+    system: modules 8 orbits 6 ms=2390
+  R 8 size 156 ms=2392
+    system: modules 4 orbits 4 ms=2619
+  R 9 size 156 ms=2621
+    system: modules 8 orbits 6 ms=2973
+  R 10 size 156 ms=2976
+    system: modules 4 orbits 4 ms=3173
+  R 11 size 156 ms=3176
+    system: modules 10 orbits 6 ms=3408
+  R 12 size 234 ms=3410
+    system: modules 4 orbits 4 ms=3626
+  R 13 size 234 ms=3628
+    system: modules 8 orbits 6 ms=3885
+  R 14 size 234 ms=3888
+    system: modules 4 orbits 4 ms=4073
+  R 15 size 312 ms=4078
+    system: modules 4 orbits 4 ms=4425
+  R 16 size 351 ms=4428
+    system: modules 2 orbits 2 ms=4524
+  R 17 size 468 ms=4526
+    system: modules 4 orbits 4 ms=4749
+  R 18 size 468 ms=4752
+    system: modules 8 orbits 6 ms=4937
+  R 19 size 468 ms=4943
+    system: modules 4 orbits 4 ms=5093
+  R 20 size 507 ms=5095
+  R 21 size 507 ms=5097
+  R 22 size 702 ms=5099
+    system: modules 2 orbits 2 ms=5202
+  R 23 size 936 ms=5205
+    system: modules 4 orbits 4 ms=5371
+  R 24 size 1014 ms=5374
+  R 25 size 1014 ms=5376
+  R 26 size 1014 ms=5491
+  R 27 size 1014 ms=5493
+  R 28 size 1053 ms=5494
+    system: modules 2 orbits 2 ms=5595
+  R 29 size 1053 ms=5597
+    system: modules 2 orbits 2 ms=5734
+  R 30 size 1053 ms=5736
+    system: modules 2 orbits 2 ms=5838
+  R 31 size 1521 ms=5840
+  R 32 size 2028 ms=5841
+  R 33 size 2028 ms=5842
+  R 34 size 2028 ms=5843
+  R 35 size 2028 ms=5845
+  R 36 size 2106 ms=5846
+    system: modules 2 orbits 2 ms=5955
+  R 37 size 2106 ms=5957
+    system: modules 2 orbits 2 ms=6067
+  R 38 size 3042 ms=6069
+  R 39 size 3042 ms=6070
+  R 40 size 3042 ms=6072
+  R 41 size 3159 ms=6073
+    system: modules 2 orbits 2 ms=6182
+  R 42 size 4056 ms=6187
+  R 43 size 5616 ms=6189
+    system: modules 2 orbits 2 ms=7424
+  R 44 size 6084 ms=7424
+  R 45 size 6084 ms=7424
+  R 46 size 6084 ms=7425
+  R 47 size 6318 ms=7436
+    system: modules 2 orbits 2 ms=7542
+  R 48 size 6591 ms=7544
+  R 49 size 9477 ms=7545
+    system: modules 2 orbits 2 ms=7686
+  R 50 size 9477 ms=7688
+    system: modules 2 orbits 2 ms=7807
+  R 51 size 12168 ms=7809
+  R 52 size 13182 ms=7810
+  R 53 size 13182 ms=7816
+  R 54 size 13182 ms=7818
+  R 55 size 16848 ms=7820
+    system: modules 4 orbits 4 ms=8247
+  R 56 size 18954 ms=8250
+    system: modules 2 orbits 2 ms=8411
+  R 57 size 18954 ms=8415
+    system: modules 2 orbits 2 ms=8702
+  R 58 size 18954 ms=8704
+    system: modules 2 orbits 2 ms=8873
+  R 59 size 18954 ms=8875
+    system: modules 2 orbits 2 ms=8992
+  R 60 size 19773 ms=8993
+  R 61 size 19773 ms=9000
+  R 62 size 26364 ms=9001
+  R 63 size 26364 ms=9002
+  R 64 size 26364 ms=9003
+  R 65 size 26364 ms=9005
+  R 66 size 28431 ms=9006
+    system: modules 2 orbits 2 ms=9123
+  R 67 size 28431 ms=9125
+    system: modules 2 orbits 2 ms=9236
+  R 68 size 28431 ms=9238
+    system: modules 2 orbits 2 ms=9347
+  R 69 size 28431 ms=9349
+    system: modules 2 orbits 2 ms=9463
+  R 70 size 28431 ms=9464
+    system: modules 2 orbits 2 ms=9597
+  R 71 size 28431 ms=9598
+    system: modules 2 orbits 2 ms=9859
+  R 72 size 33696 ms=9859
+    system: modules 4 orbits 4 ms=10496
+  R 73 size 37908 ms=10498
+    system: modules 2 orbits 2 ms=10679
+  R 74 size 39546 ms=10681
+  R 75 size 39546 ms=10682
+  R 76 size 39546 ms=10683
+  R 77 size 39546 ms=10685
+  R 78 size 52728 ms=10686
+  R 79 size 52728 ms=10687
+  R 80 size 52728 ms=10691
+  R 81 size 52728 ms=10693
+  R 82 size 56862 ms=10694
+    system: modules 2 orbits 2 ms=10839
+  R 83 size 56862 ms=10841
+    system: modules 2 orbits 2 ms=10989
+  R 84 size 56862 ms=10991
+    system: modules 2 orbits 2 ms=11333
+  R 85 size 56862 ms=11335
+    system: modules 2 orbits 2 ms=11456
+  R 86 size 56862 ms=11458
+    system: modules 2 orbits 2 ms=11637
+  R 87 size 56862 ms=11640
+    system: modules 2 orbits 2 ms=11785
+  R 88 size 56862 ms=11786
+    system: modules 2 orbits 2 ms=11961
+  R 89 size 56862 ms=11963
+    system: modules 2 orbits 2 ms=12139
+  R 90 size 56862 ms=12141
+    system: modules 2 orbits 2 ms=12352
+  R 91 size 59319 ms=12354
+  R 92 size 59319 ms=12355
+  R 93 size 79092 ms=12360
+  R 94 size 79092 ms=12361
+  R 95 size 79092 ms=12363
+  R 96 size 79092 ms=12364
+  R 97 size 79092 ms=12365
+  R 98 size 79092 ms=12367
+  R 99 size 85293 ms=12370
+    system: modules 2 orbits 2 ms=12497
+  R 100 size 85293 ms=12499
+    system: modules 2 orbits 2 ms=12639
+  R 101 size 105456 ms=12641
+  R 102 size 105456 ms=12643
+  R 103 size 105456 ms=12645
+  R 104 size 105456 ms=12647
+  R 105 size 113724 ms=12790
+    system: modules 2 orbits 2 ms=13011
+  R 106 size 113724 ms=13013
+    system: modules 2 orbits 2 ms=13181
+  R 107 size 118638 ms=13183
+  R 108 size 118638 ms=13185
+  R 109 size 118638 ms=13186
+  R 110 size 118638 ms=13188
+  R 111 size 151632 ms=13189
+    system: modules 2 orbits 2 ms=13484
+  R 112 size 151632 ms=13486
+    system: modules 2 orbits 2 ms=13970
+  R 113 size 158184 ms=13972
+  R 114 size 158184 ms=13974
+  R 115 size 158184 ms=13974
+  R 116 size 158184 ms=13974
+  R 117 size 158184 ms=13974
+  R 118 size 170586 ms=13974
+    system: modules 2 orbits 2 ms=14113
+  R 119 size 170586 ms=14115
+    system: modules 2 orbits 2 ms=14405
+  R 120 size 170586 ms=14407
+    system: modules 2 orbits 2 ms=14575
+  R 121 size 170586 ms=14577
+    system: modules 2 orbits 2 ms=14767
+  R 122 size 177957 ms=14768
+  R 123 size 210912 ms=14770
+  R 124 size 210912 ms=14772
+  R 125 size 210912 ms=14774
+  R 126 size 210912 ms=14776
+  R 127 size 237276 ms=14778
+  R 128 size 237276 ms=14779
+  R 129 size 237276 ms=14780
+  R 130 size 237276 ms=14782
+  R 131 size 237276 ms=14788
+  R 132 size 237276 ms=14790
+  R 133 size 255879 ms=14791
+    system: modules 2 orbits 2 ms=14937
+  R 134 size 303264 ms=14941
+    system: modules 2 orbits 2 ms=15495
+  R 135 size 316368 ms=15497
+  R 136 size 316368 ms=15497
+  R 137 size 316368 ms=15500
+  R 138 size 316368 ms=15502
+  R 139 size 316368 ms=15503
+  R 140 size 316368 ms=15505
+  R 141 size 341172 ms=15509
+    system: modules 2 orbits 2 ms=15708
+  R 142 size 355914 ms=15712
+  R 143 size 355914 ms=15714
+  R 144 size 355914 ms=15716
+  R 145 size 421824 ms=15718
+  R 146 size 421824 ms=15720
+  R 147 size 421824 ms=15869
+  R 148 size 474552 ms=15872
+  R 149 size 474552 ms=15873
+  R 150 size 474552 ms=15874
+  R 151 size 474552 ms=15876
+  R 152 size 474552 ms=15877
+  R 153 size 511758 ms=15878
+    system: modules 2 orbits 2 ms=16036
+  R 154 size 632736 ms=16038
+  R 155 size 632736 ms=16039
+  R 156 size 632736 ms=16041
+  R 157 size 632736 ms=16042
+  R 158 size 632736 ms=16051
+  R 159 size 711828 ms=16053
+  R 160 size 711828 ms=16054
+  R 161 size 711828 ms=16056
+  R 162 size 711828 ms=16057
+  R 163 size 767637 ms=16058
+    system: modules 2 orbits 2 ms=16198
+  R 164 size 767637 ms=16200
+    system: modules 2 orbits 2 ms=16347
+  R 165 size 767637 ms=16350
+    system: modules 2 orbits 2 ms=16525
+  R 166 size 843648 ms=16532
+  R 167 size 949104 ms=16535
+  R 168 size 949104 ms=16539
+  R 169 size 949104 ms=16541
+  R 170 size 949104 ms=16543
+  R 171 size 949104 ms=16545
+  R 172 size 949104 ms=16552
+  R 173 size 1265472 ms=16554
+  R 174 size 1265472 ms=16556
+  R 175 size 1265472 ms=16558
+  R 176 size 1265472 ms=16560
+  R 177 size 1423656 ms=16565
+  R 178 size 1423656 ms=16567
+  R 179 size 1423656 ms=16569
+  R 180 size 1423656 ms=16570
+  R 181 size 1535274 ms=16573
+    system: modules 2 orbits 2 ms=16761
+  R 182 size 1535274 ms=16764
+    system: modules 2 orbits 2 ms=17134
+  R 183 size 1898208 ms=17136
+  R 184 size 1898208 ms=17137
+  R 185 size 1898208 ms=17139
+  R 186 size 1898208 ms=17140
+  R 187 size 1898208 ms=17149
+  R 188 size 2302911 ms=17150
+    system: modules 2 orbits 2 ms=17289
+  R 189 size 2530944 ms=17291
+  R 190 size 2847312 ms=17292
+  R 191 size 2847312 ms=17293
+  R 192 size 2847312 ms=17296
+  R 193 size 2847312 ms=17297
+  R 194 size 3796416 ms=17298
+  R 195 size 3796416 ms=17300
+  R 196 size 3796416 ms=17301
+  R 197 size 3796416 ms=17303
+  R 198 size 4094064 ms=17305
+    system: modules 2 orbits 2 ms=17653
+  R 199 size 4605822 ms=17660
+    system: modules 2 orbits 2 ms=17883
+  R 200 size 5694624 ms=17883
+  R 201 size 5694624 ms=17883
+  R 202 size 5694624 ms=17890
+  R 203 size 5694624 ms=17891
+  R 204 size 6908733 ms=17891
+    system: modules 2 orbits 2 ms=18064
+  R 205 size 7592832 ms=18070
+  R 206 size 8188128 ms=18072
+    system: modules 2 orbits 2 ms=19075
+  R 207 size 11389248 ms=19076
+  R 208 size 11389248 ms=19078
+  R 209 size 11389248 ms=19079
+  R 210 size 12282192 ms=19081
+    system: modules 2 orbits 2 ms=21044
+  R 211 size 13817466 ms=21047
+    system: modules 2 orbits 2 ms=21249
+  R 212 size 13817466 ms=21251
+    system: modules 2 orbits 2 ms=21431
+  R 213 size 13817466 ms=21433
+    system: modules 2 orbits 2 ms=21668
+  R 214 size 20726199 ms=21670
+    system: modules 2 orbits 2 ms=21841
+  R 215 size 20726199 ms=21843
+    system: modules 2 orbits 2 ms=22020
+  R 216 size 20726199 ms=22022
+    system: modules 2 orbits 2 ms=22191
+  R 217 size 22778496 ms=22194
+  R 218 size 24564384 ms=22194
+    system: modules 2 orbits 2 ms=24213
+  R 219 size 27634932 ms=24215
+    system: modules 2 orbits 2 ms=24429
+  R 220 size 27634932 ms=24431
+    system: modules 2 orbits 2 ms=24672
+  R 221 size 27634932 ms=24679
+    system: modules 2 orbits 2 ms=24916
+  R 222 size 41452398 ms=24918
+    system: modules 2 orbits 2 ms=25149
+  R 223 size 41452398 ms=25152
+    system: modules 2 orbits 2 ms=25411
+  R 224 size 41452398 ms=25414
+    system: modules 2 orbits 2 ms=25767
+  R 225 size 41452398 ms=25771
+    system: modules 2 orbits 2 ms=25990
+  R 226 size 41452398 ms=25990
+    system: modules 2 orbits 2 ms=26201
+  R 227 size 41452398 ms=26204
+    system: modules 2 orbits 2 ms=26422
+  R 228 size 41452398 ms=26424
+    system: modules 2 orbits 2 ms=26644
+  R 229 size 55269864 ms=26646
+    system: modules 2 orbits 2 ms=26907
+  R 230 size 62178597 ms=26909
+    system: modules 2 orbits 2 ms=27086
+  R 231 size 82904796 ms=27089
+    system: modules 2 orbits 2 ms=27322
+  R 232 size 82904796 ms=27324
+    system: modules 2 orbits 2 ms=27539
+  R 233 size 82904796 ms=27541
+    system: modules 2 orbits 2 ms=27773
+  R 234 size 82904796 ms=27777
+    system: modules 2 orbits 2 ms=28204
+  R 235 size 82904796 ms=28206
+    system: modules 2 orbits 2 ms=28394
+  R 236 size 82904796 ms=28396
+    system: modules 2 orbits 2 ms=28571
+  R 237 size 82904796 ms=28574
+    system: modules 2 orbits 2 ms=28761
+  R 238 size 124357194 ms=28772
+    system: modules 2 orbits 2 ms=29035
+  R 239 size 124357194 ms=29038
+    system: modules 2 orbits 2 ms=29264
+  R 240 size 124357194 ms=29267
+    system: modules 2 orbits 2 ms=29500
+  R 241 size 165809592 ms=29502
+    system: modules 2 orbits 2 ms=29810
+  R 242 size 165809592 ms=29810
+    system: modules 2 orbits 2 ms=30028
+  R 243 size 248714388 ms=30030
+    system: modules 2 orbits 2 ms=30628
+  R 244 size 248714388 ms=30631
+    system: modules 2 orbits 2 ms=30968
+  R 245 size 248714388 ms=30971
+    system: modules 2 orbits 2 ms=31371
+  R 246 size 331619184 ms=31374
+    system: modules 2 orbits 2 ms=33079
+  R 247 size 497428776 ms=33083
+    system: modules 2 orbits 2 ms=33626
+  R 248 size 663238368 ms=33645
+    system: modules 2 orbits 2 ms=35131
+  R 249 size 2984572656 ms=35134
+    system: modules 2 orbits 2 ms=35744
+  R 250 size 5969145312 ms=35747
+    system: modules 2 orbits 2 ms=38263
+  R 251 size 8953717968 ms=38267
+    system: modules 2 orbits 2 ms=42278
+  R 252 size 8953717968 ms=42284
+    system: modules 2 orbits 2 ms=62902
+  R 253 size 9340531200 ms=62902
+    system: modules 4 orbits 4 ms=65930
+  R 254 size 17907435936 ms=65934
+    system: modules 2 orbits 2 ms=69366
+  R 255 size 17907435936 ms=69371
+    system: modules 2 orbits 2 ms=133394
+  R 256 size 18681062400 ms=133398
+    system: modules 4 orbits 4 ms=138763
+  R 257 size 18681062400 ms=138766
+    system: modules 4 orbits 4 ms=146751
+  R 258 size 18681062400 ms=146757
+    system: modules 4 orbits 4 ms=162578
+  R 259 size 37362124800 ms=162581
+    system: modules 4 orbits 4 ms=180471
+  R 260 size 84894511104 ms=180471
+    system: modules 2 orbits 2 ms=181024
+  R 261 size 169789022208 ms=181027
+    system: modules 2 orbits 2 ms=181586
+  R 262 size 169789022208 ms=181591
+    system: modules 2 orbits 2 ms=182214
+  R 263 size 169789022208 ms=182218
+    system: modules 2 orbits 2 ms=183195
+  R 264 size 254683533312 ms=183199
+    system: modules 2 orbits 2 ms=183813
+  R 265 size 339578044416 ms=183817
+    system: modules 2 orbits 2 ms=184098
+  R 266 size 339578044416 ms=184102
+    system: modules 2 orbits 2 ms=184768
+  R 267 size 339578044416 ms=184772
+    system: modules 2 orbits 2 ms=185436
+  R 268 size 509367066624 ms=185443
+    system: modules 2 orbits 2 ms=186094
+  R 269 size 509367066624 ms=186098
+    system: modules 2 orbits 2 ms=186680
+  R 270 size 509367066624 ms=186684
+    system: modules 2 orbits 2 ms=187264
+  R 271 size 531376754688 ms=187268
+  R 272 size 679156088832 ms=187272
+    system: modules 2 orbits 2 ms=187612
+  R 273 size 1018734133248 ms=187624
+    system: modules 2 orbits 2 ms=187909
+  R 274 size 1018734133248 ms=187914
+    system: modules 2 orbits 2 ms=188542
+  R 275 size 1018734133248 ms=188551
+    system: modules 2 orbits 2 ms=189380
+  R 276 size 1062753509376 ms=189404
+  R 277 size 2037468266496 ms=189408
+    system: modules 2 orbits 2 ms=189641
+  R 278 size 36674428796928 ms=189646
+    system: modules 2 orbits 2 ms=209227
+  R 279 size 73348857593856 ms=209234
+    system: modules 2 orbits 2 ms=222265
+  R 280 size 1654647080486400 ms=222265
+    system: modules 2 orbits 2 ms=224997
+  R 281 size 3309294160972800 ms=225002
+    system: modules 2 orbits 2 ms=232600
+  R 282 size 3309294160972800 ms=232612
+    system: modules 2 orbits 2 ms=239368
+  R 283 size 3309294160972800 ms=239372
+    system: modules 2 orbits 2 ms=246800
+  R 284 size 4963941241459200 ms=246804
+    system: modules 2 orbits 2 ms=297475
+  R 285 size 6618588321945600 ms=297481
+    system: modules 2 orbits 2 ms=312081
+  R 286 size 9927882482918400 ms=312085
+    system: modules 2 orbits 2 ms=350904
+  R 287 size 9927882482918400 ms=350910
+    system: modules 2 orbits 2 ms=402806
+  R 288 size 9927882482918400 ms=402811
+    system: modules 2 orbits 2 ms=478661
+  R 289 size 19855764965836800 ms=478666
+    system: modules 2 orbits 2 ms=610035
+  R 290 size 20332303325016883200 ms=610048
+    system: modules 2 orbits 2 ms=638513
+  R 291 size 40664606650033766400 ms=638519
+    system: modules 2 orbits 2 ms=656054
+  R 292 size 40664606650033766400 ms=656061
+    system: modules 2 orbits 2 ms=667457
+  R 293 size 40664606650033766400 ms=667464
+    system: modules 2 orbits 2 ms=681799
+  R 294 size 81329213300067532800 ms=681806
+    system: modules 2 orbits 2 ms=715361
+  R 295 size 90546614506534408814592000000 ms=715368
+  R 296 size 181093229013068817629184000000 ms=715381
+  R 297 size 181093229013068817629184000000 ms=715387
+  R 298 size 181093229013068817629184000000 ms=715391
+  R 299 size 362186458026137635258368000000 ms=715396
+  R 300 size 362186458026137635258368000000 ms=715400
+  R 301 size 724372916052275270516736000000 ms=715410
+  R 302 size 724372916052275270516736000000 ms=715421
+  R 303 size 724372916052275270516736000000 ms=715428
+  R 304 size 1448745832104550541033472000000 ms=715431
+  R 305 size 10198941040598721679320140869951448678400000000 ms=715431
+  R 306 size 20397882081197443358640281739902897356800000000 ms=715432
+fours p=13 classes=236 ms=715509
+affine quotient start p=13 n=4 H=4
+affine kernels p=13 n=4 H=4 number=44
+affine quotients p=13 n=4 H=4 classes=90
+affine p=13 n=4 H=4 R=1/90 modules=2 orbits=2 classes=2 ms=843
+affine p=13 n=4 H=4 R=2/90 modules=2 orbits=2 classes=2 ms=862
+affine p=13 n=4 H=4 R=3/90 modules=0 orbits=0 classes=1 ms=867
+affine p=13 n=4 H=4 R=4/90 modules=0 orbits=0 classes=1 ms=872
+affine p=13 n=4 H=4 R=5/90 modules=0 orbits=0 classes=1 ms=877
+affine p=13 n=4 H=4 R=6/90 modules=0 orbits=0 classes=1 ms=882
+affine p=13 n=4 H=4 R=7/90 modules=0 orbits=0 classes=1 ms=887
+affine p=13 n=4 H=4 R=8/90 modules=0 orbits=0 classes=1 ms=892
+affine p=13 n=4 H=4 R=9/90 modules=0 orbits=0 classes=1 ms=904
+affine p=13 n=4 H=4 R=10/90 modules=0 orbits=0 classes=1 ms=909
+affine p=13 n=4 H=4 R=11/90 modules=0 orbits=0 classes=1 ms=913
+affine p=13 n=4 H=4 R=12/90 modules=0 orbits=0 classes=1 ms=918
+affine p=13 n=4 H=4 R=13/90 modules=0 orbits=0 classes=1 ms=924
+affine p=13 n=4 H=4 R=14/90 modules=0 orbits=0 classes=1 ms=928
+affine p=13 n=4 H=4 R=15/90 modules=0 orbits=0 classes=1 ms=933
+affine p=13 n=4 H=4 R=16/90 modules=0 orbits=0 classes=1 ms=938
+affine p=13 n=4 H=4 R=17/90 modules=0 orbits=0 classes=1 ms=943
+affine p=13 n=4 H=4 R=18/90 modules=0 orbits=0 classes=1 ms=947
+affine p=13 n=4 H=4 R=19/90 modules=0 orbits=0 classes=1 ms=951
+affine p=13 n=4 H=4 R=20/90 modules=0 orbits=0 classes=1 ms=956
+affine p=13 n=4 H=4 R=21/90 modules=0 orbits=0 classes=1 ms=966
+affine p=13 n=4 H=4 R=22/90 modules=0 orbits=0 classes=1 ms=971
+affine p=13 n=4 H=4 R=23/90 modules=0 orbits=0 classes=1 ms=976
+affine p=13 n=4 H=4 R=24/90 modules=0 orbits=0 classes=1 ms=982
+affine p=13 n=4 H=4 R=25/90 modules=0 orbits=0 classes=1 ms=987
+affine p=13 n=4 H=4 R=26/90 modules=0 orbits=0 classes=1 ms=991
+affine p=13 n=4 H=4 R=27/90 modules=0 orbits=0 classes=1 ms=996
+affine p=13 n=4 H=4 R=28/90 modules=0 orbits=0 classes=1 ms=1001
+affine p=13 n=4 H=4 R=29/90 modules=0 orbits=0 classes=1 ms=1006
+affine p=13 n=4 H=4 R=30/90 modules=0 orbits=0 classes=1 ms=1011
+affine p=13 n=4 H=4 R=31/90 modules=0 orbits=0 classes=1 ms=1015
+affine p=13 n=4 H=4 R=32/90 modules=0 orbits=0 classes=1 ms=1020
+affine p=13 n=4 H=4 R=33/90 modules=0 orbits=0 classes=1 ms=1031
+affine p=13 n=4 H=4 R=34/90 modules=0 orbits=0 classes=1 ms=1035
+affine p=13 n=4 H=4 R=35/90 modules=0 orbits=0 classes=1 ms=1040
+affine p=13 n=4 H=4 R=36/90 modules=0 orbits=0 classes=1 ms=1044
+affine p=13 n=4 H=4 R=37/90 modules=0 orbits=0 classes=1 ms=1049
+affine p=13 n=4 H=4 R=38/90 modules=0 orbits=0 classes=1 ms=1053
+affine p=13 n=4 H=4 R=39/90 modules=0 orbits=0 classes=1 ms=1057
+affine p=13 n=4 H=4 R=40/90 modules=0 orbits=0 classes=1 ms=1058
+affine p=13 n=4 H=4 R=41/90 modules=0 orbits=0 classes=1 ms=1063
+affine p=13 n=4 H=4 R=42/90 modules=0 orbits=0 classes=1 ms=1068
+affine p=13 n=4 H=4 R=43/90 modules=0 orbits=0 classes=1 ms=1073
+affine p=13 n=4 H=4 R=44/90 modules=0 orbits=0 classes=1 ms=1077
+affine p=13 n=4 H=4 R=45/90 modules=0 orbits=0 classes=1 ms=1081
+affine p=13 n=4 H=4 R=46/90 modules=0 orbits=0 classes=1 ms=1085
+affine p=13 n=4 H=4 R=47/90 modules=0 orbits=0 classes=1 ms=1095
+affine p=13 n=4 H=4 R=48/90 modules=0 orbits=0 classes=1 ms=1099
+affine p=13 n=4 H=4 R=49/90 modules=0 orbits=0 classes=1 ms=1103
+affine p=13 n=4 H=4 R=50/90 modules=0 orbits=0 classes=1 ms=1107
+affine p=13 n=4 H=4 R=51/90 modules=0 orbits=0 classes=1 ms=1111
+affine p=13 n=4 H=4 R=52/90 modules=0 orbits=0 classes=1 ms=1115
+affine p=13 n=4 H=4 R=53/90 modules=0 orbits=0 classes=1 ms=1119
+affine p=13 n=4 H=4 R=54/90 modules=0 orbits=0 classes=1 ms=1123
+affine p=13 n=4 H=4 R=55/90 modules=0 orbits=0 classes=1 ms=1127
+affine p=13 n=4 H=4 R=56/90 modules=0 orbits=0 classes=1 ms=1131
+affine p=13 n=4 H=4 R=57/90 modules=0 orbits=0 classes=1 ms=1134
+affine p=13 n=4 H=4 R=58/90 modules=0 orbits=0 classes=1 ms=1138
+affine p=13 n=4 H=4 R=59/90 modules=0 orbits=0 classes=1 ms=1142
+affine p=13 n=4 H=4 R=60/90 modules=0 orbits=0 classes=1 ms=1145
+affine p=13 n=4 H=4 R=61/90 modules=0 orbits=0 classes=1 ms=1148
+affine p=13 n=4 H=4 R=62/90 modules=0 orbits=0 classes=1 ms=1158
+affine p=13 n=4 H=4 R=63/90 modules=0 orbits=0 classes=1 ms=1161
+affine p=13 n=4 H=4 R=64/90 modules=0 orbits=0 classes=1 ms=1162
+affine p=13 n=4 H=4 R=65/90 modules=0 orbits=0 classes=1 ms=1165
+affine p=13 n=4 H=4 R=66/90 modules=0 orbits=0 classes=1 ms=1169
+affine p=13 n=4 H=4 R=67/90 modules=0 orbits=0 classes=1 ms=1173
+affine p=13 n=4 H=4 R=68/90 modules=0 orbits=0 classes=1 ms=1177
+affine p=13 n=4 H=4 R=69/90 modules=0 orbits=0 classes=1 ms=1181
+affine p=13 n=4 H=4 R=70/90 modules=0 orbits=0 classes=1 ms=1184
+affine p=13 n=4 H=4 R=71/90 modules=0 orbits=0 classes=1 ms=1188
+affine p=13 n=4 H=4 R=72/90 modules=0 orbits=0 classes=1 ms=1192
+affine p=13 n=4 H=4 R=73/90 modules=0 orbits=0 classes=1 ms=1195
+affine p=13 n=4 H=4 R=74/90 modules=0 orbits=0 classes=1 ms=1199
+affine p=13 n=4 H=4 R=75/90 modules=0 orbits=0 classes=1 ms=1203
+affine p=13 n=4 H=4 R=76/90 modules=0 orbits=0 classes=1 ms=1206
+affine p=13 n=4 H=4 R=77/90 modules=0 orbits=0 classes=1 ms=1210
+affine p=13 n=4 H=4 R=78/90 modules=2 orbits=2 classes=2 ms=1229
+affine p=13 n=4 H=4 R=79/90 modules=2 orbits=1 classes=2 ms=1240
+affine p=13 n=4 H=4 R=80/90 modules=2 orbits=2 classes=2 ms=1253
+affine p=13 n=4 H=4 R=81/90 modules=2 orbits=1 classes=2 ms=1264
+affine p=13 n=4 H=4 R=82/90 modules=2 orbits=2 classes=2 ms=1276
+affine p=13 n=4 H=4 R=83/90 modules=2 orbits=1 classes=2 ms=1286
+affine p=13 n=4 H=4 R=84/90 modules=2 orbits=2 classes=3 ms=1298
+affine p=13 n=4 H=4 R=85/90 modules=2 orbits=2 classes=2 ms=1316
+affine p=13 n=4 H=4 R=86/90 modules=2 orbits=2 classes=2 ms=1328
+affine p=13 n=4 H=4 R=87/90 modules=2 orbits=2 classes=2 ms=1340
+affine p=13 n=4 H=4 R=88/90 modules=2 orbits=1 classes=2 ms=1350
+affine p=13 n=4 H=4 R=89/90 modules=2 orbits=2 classes=3 ms=1361
+affine p=13 n=4 H=4 R=90/90 modules=2 orbits=2 classes=2 ms=1372
+AFFINE DONE p=13 n=4 H=4 classes=107 ms=1380
+simple-trivial m=13 n=4 S=7 H=4 classes=1
+simple m=13 n=4 S=8 H=4 classes=5 stats=
+[ [ 4, 4, 4, 5, 5 ], [ 1, 2, 2, 2, 0 ] ] ms=934
+affine quotient start p=13 n=4 H=5
+affine kernels p=13 n=4 H=5 number=44
+affine quotients p=13 n=4 H=5 classes=100
+affine p=13 n=4 H=5 R=1/100 modules=2 orbits=2 classes=2 ms=1124
+affine p=13 n=4 H=5 R=2/100 modules=2 orbits=2 classes=2 ms=1150
+affine p=13 n=4 H=5 R=3/100 modules=0 orbits=0 classes=1 ms=1155
+affine p=13 n=4 H=5 R=4/100 modules=0 orbits=0 classes=1 ms=1160
+affine p=13 n=4 H=5 R=5/100 modules=0 orbits=0 classes=1 ms=1166
+affine p=13 n=4 H=5 R=6/100 modules=0 orbits=0 classes=1 ms=1171
+affine p=13 n=4 H=5 R=7/100 modules=0 orbits=0 classes=1 ms=1176
+affine p=13 n=4 H=5 R=8/100 modules=0 orbits=0 classes=1 ms=1181
+affine p=13 n=4 H=5 R=9/100 modules=0 orbits=0 classes=1 ms=1191
+affine p=13 n=4 H=5 R=10/100 modules=0 orbits=0 classes=1 ms=1196
+affine p=13 n=4 H=5 R=11/100 modules=0 orbits=0 classes=1 ms=1201
+affine p=13 n=4 H=5 R=12/100 modules=0 orbits=0 classes=1 ms=1206
+affine p=13 n=4 H=5 R=13/100 modules=0 orbits=0 classes=1 ms=1211
+affine p=13 n=4 H=5 R=14/100 modules=0 orbits=0 classes=1 ms=1217
+affine p=13 n=4 H=5 R=15/100 modules=0 orbits=0 classes=1 ms=1221
+affine p=13 n=4 H=5 R=16/100 modules=0 orbits=0 classes=1 ms=1231
+affine p=13 n=4 H=5 R=17/100 modules=0 orbits=0 classes=1 ms=1236
+affine p=13 n=4 H=5 R=18/100 modules=0 orbits=0 classes=1 ms=1241
+affine p=13 n=4 H=5 R=19/100 modules=0 orbits=0 classes=1 ms=1246
+affine p=13 n=4 H=5 R=20/100 modules=0 orbits=0 classes=1 ms=1251
+affine p=13 n=4 H=5 R=21/100 modules=0 orbits=0 classes=1 ms=1257
+affine p=13 n=4 H=5 R=22/100 modules=0 orbits=0 classes=1 ms=1261
+affine p=13 n=4 H=5 R=23/100 modules=0 orbits=0 classes=1 ms=1267
+affine p=13 n=4 H=5 R=24/100 modules=0 orbits=0 classes=1 ms=1272
+affine p=13 n=4 H=5 R=25/100 modules=0 orbits=0 classes=1 ms=1277
+affine p=13 n=4 H=5 R=26/100 modules=0 orbits=0 classes=1 ms=1282
+affine p=13 n=4 H=5 R=27/100 modules=0 orbits=0 classes=1 ms=1287
+affine p=13 n=4 H=5 R=28/100 modules=0 orbits=0 classes=1 ms=1292
+affine p=13 n=4 H=5 R=29/100 modules=0 orbits=0 classes=1 ms=1296
+affine p=13 n=4 H=5 R=30/100 modules=0 orbits=0 classes=1 ms=1301
+affine p=13 n=4 H=5 R=31/100 modules=0 orbits=0 classes=1 ms=1311
+affine p=13 n=4 H=5 R=32/100 modules=0 orbits=0 classes=1 ms=1316
+affine p=13 n=4 H=5 R=33/100 modules=0 orbits=0 classes=1 ms=1322
+affine p=13 n=4 H=5 R=34/100 modules=0 orbits=0 classes=1 ms=1327
+affine p=13 n=4 H=5 R=35/100 modules=0 orbits=0 classes=1 ms=1332
+affine p=13 n=4 H=5 R=36/100 modules=0 orbits=0 classes=1 ms=1337
+affine p=13 n=4 H=5 R=37/100 modules=0 orbits=0 classes=1 ms=1342
+affine p=13 n=4 H=5 R=38/100 modules=0 orbits=0 classes=1 ms=1351
+affine p=13 n=4 H=5 R=39/100 modules=0 orbits=0 classes=1 ms=1356
+affine p=13 n=4 H=5 R=40/100 modules=0 orbits=0 classes=1 ms=1361
+affine p=13 n=4 H=5 R=41/100 modules=0 orbits=0 classes=1 ms=1365
+affine p=13 n=4 H=5 R=42/100 modules=0 orbits=0 classes=1 ms=1369
+affine p=13 n=4 H=5 R=43/100 modules=0 orbits=0 classes=1 ms=1374
+affine p=13 n=4 H=5 R=44/100 modules=0 orbits=0 classes=1 ms=1379
+affine p=13 n=4 H=5 R=45/100 modules=0 orbits=0 classes=1 ms=1383
+affine p=13 n=4 H=5 R=46/100 modules=0 orbits=0 classes=1 ms=1392
+affine p=13 n=4 H=5 R=47/100 modules=0 orbits=0 classes=1 ms=1397
+affine p=13 n=4 H=5 R=48/100 modules=0 orbits=0 classes=1 ms=1401
+affine p=13 n=4 H=5 R=49/100 modules=0 orbits=0 classes=1 ms=1402
+affine p=13 n=4 H=5 R=50/100 modules=0 orbits=0 classes=1 ms=1406
+affine p=13 n=4 H=5 R=51/100 modules=0 orbits=0 classes=1 ms=1411
+affine p=13 n=4 H=5 R=52/100 modules=0 orbits=0 classes=1 ms=1416
+affine p=13 n=4 H=5 R=53/100 modules=0 orbits=0 classes=1 ms=1420
+affine p=13 n=4 H=5 R=54/100 modules=0 orbits=0 classes=1 ms=1428
+affine p=13 n=4 H=5 R=55/100 modules=0 orbits=0 classes=1 ms=1432
+affine p=13 n=4 H=5 R=56/100 modules=0 orbits=0 classes=1 ms=1436
+affine p=13 n=4 H=5 R=57/100 modules=0 orbits=0 classes=1 ms=1441
+affine p=13 n=4 H=5 R=58/100 modules=0 orbits=0 classes=1 ms=1445
+affine p=13 n=4 H=5 R=59/100 modules=0 orbits=0 classes=1 ms=1449
+affine p=13 n=4 H=5 R=60/100 modules=0 orbits=0 classes=1 ms=1453
+affine p=13 n=4 H=5 R=61/100 modules=0 orbits=0 classes=1 ms=1457
+affine p=13 n=4 H=5 R=62/100 modules=0 orbits=0 classes=1 ms=1465
+affine p=13 n=4 H=5 R=63/100 modules=0 orbits=0 classes=1 ms=1469
+affine p=13 n=4 H=5 R=64/100 modules=0 orbits=0 classes=1 ms=1473
+affine p=13 n=4 H=5 R=65/100 modules=0 orbits=0 classes=1 ms=1477
+affine p=13 n=4 H=5 R=66/100 modules=0 orbits=0 classes=1 ms=1481
+affine p=13 n=4 H=5 R=67/100 modules=0 orbits=0 classes=1 ms=1485
+affine p=13 n=4 H=5 R=68/100 modules=0 orbits=0 classes=1 ms=1489
+affine p=13 n=4 H=5 R=69/100 modules=0 orbits=0 classes=1 ms=1493
+affine p=13 n=4 H=5 R=70/100 modules=0 orbits=0 classes=1 ms=1497
+affine p=13 n=4 H=5 R=71/100 modules=0 orbits=0 classes=1 ms=1505
+affine p=13 n=4 H=5 R=72/100 modules=0 orbits=0 classes=1 ms=1509
+affine p=13 n=4 H=5 R=73/100 modules=0 orbits=0 classes=1 ms=1513
+affine p=13 n=4 H=5 R=74/100 modules=0 orbits=0 classes=1 ms=1517
+affine p=13 n=4 H=5 R=75/100 modules=0 orbits=0 classes=1 ms=1521
+affine p=13 n=4 H=5 R=76/100 modules=0 orbits=0 classes=1 ms=1525
+affine p=13 n=4 H=5 R=77/100 modules=0 orbits=0 classes=1 ms=1529
+affine p=13 n=4 H=5 R=78/100 modules=0 orbits=0 classes=1 ms=1533
+affine p=13 n=4 H=5 R=79/100 modules=0 orbits=0 classes=1 ms=1537
+affine p=13 n=4 H=5 R=80/100 modules=0 orbits=0 classes=1 ms=1541
+affine p=13 n=4 H=5 R=81/100 modules=0 orbits=0 classes=1 ms=1549
+affine p=13 n=4 H=5 R=82/100 modules=0 orbits=0 classes=1 ms=1553
+affine p=13 n=4 H=5 R=83/100 modules=0 orbits=0 classes=1 ms=1557
+affine p=13 n=4 H=5 R=84/100 modules=0 orbits=0 classes=1 ms=1561
+affine p=13 n=4 H=5 R=85/100 modules=0 orbits=0 classes=1 ms=1565
+affine p=13 n=4 H=5 R=86/100 modules=0 orbits=0 classes=1 ms=1569
+affine p=13 n=4 H=5 R=87/100 modules=2 orbits=2 classes=2 ms=1582
+affine p=13 n=4 H=5 R=88/100 modules=0 orbits=0 classes=1 ms=1586
+affine p=13 n=4 H=5 R=89/100 modules=2 orbits=2 classes=2 ms=1604
+affine p=13 n=4 H=5 R=90/100 modules=2 orbits=2 classes=2 ms=1616
+affine p=13 n=4 H=5 R=91/100 modules=0 orbits=0 classes=1 ms=1620
+affine p=13 n=4 H=5 R=92/100 modules=0 orbits=0 classes=1 ms=1623
+affine p=13 n=4 H=5 R=93/100 modules=2 orbits=2 classes=2 ms=1640
+affine p=13 n=4 H=5 R=94/100 modules=0 orbits=0 classes=1 ms=1643
+affine p=13 n=4 H=5 R=95/100 modules=2 orbits=2 classes=2 ms=1656
+affine p=13 n=4 H=5 R=96/100 modules=2 orbits=2 classes=2 ms=1668
+affine p=13 n=4 H=5 R=97/100 modules=2 orbits=2 classes=2 ms=1681
+affine p=13 n=4 H=5 R=98/100 modules=2 orbits=2 classes=2 ms=1697
+affine p=13 n=4 H=5 R=99/100 modules=0 orbits=0 classes=1 ms=1700
+affine p=13 n=4 H=5 R=100/100 modules=0 orbits=0 classes=1 ms=1703
+AFFINE DONE p=13 n=4 H=5 classes=110 ms=1715
+simple-trivial m=13 n=4 S=7 H=5 classes=1
+simple m=13 n=4 S=8 H=5 classes=7 stats=
+[ [ 4, 4, 4, 7, 7 ], [ 1, 2, 2, 3, 0 ] ] ms=1253
+affine quotient start p=13 n=4 H=2
+affine kernels p=13 n=4 H=2 number=752
+affine quotients p=13 n=4 H=2 classes=924
+affine p=13 n=4 H=2 R=1/924 modules=14 orbits=6 classes=3 ms=8760
+affine p=13 n=4 H=2 R=2/924 modules=0 orbits=0 classes=1 ms=8765
+affine p=13 n=4 H=2 R=3/924 modules=0 orbits=0 classes=1 ms=8770
+affine p=13 n=4 H=2 R=4/924 modules=0 orbits=0 classes=1 ms=8775
+affine p=13 n=4 H=2 R=5/924 modules=0 orbits=0 classes=1 ms=8780
+affine p=13 n=4 H=2 R=6/924 modules=0 orbits=0 classes=1 ms=8785
+affine p=13 n=4 H=2 R=7/924 modules=0 orbits=0 classes=1 ms=8790
+affine p=13 n=4 H=2 R=8/924 modules=0 orbits=0 classes=1 ms=8794
+affine p=13 n=4 H=2 R=9/924 modules=0 orbits=0 classes=1 ms=8799
+affine p=13 n=4 H=2 R=10/924 modules=0 orbits=0 classes=1 ms=8804
+affine p=13 n=4 H=2 R=11/924 modules=0 orbits=0 classes=1 ms=8809
+affine p=13 n=4 H=2 R=12/924 modules=0 orbits=0 classes=1 ms=8813
+affine p=13 n=4 H=2 R=13/924 modules=0 orbits=0 classes=1 ms=8826
+affine p=13 n=4 H=2 R=14/924 modules=0 orbits=0 classes=1 ms=8831
+affine p=13 n=4 H=2 R=15/924 modules=0 orbits=0 classes=1 ms=8836
+affine p=13 n=4 H=2 R=16/924 modules=0 orbits=0 classes=1 ms=8840
+affine p=13 n=4 H=2 R=17/924 modules=0 orbits=0 classes=1 ms=8846
+affine p=13 n=4 H=2 R=18/924 modules=0 orbits=0 classes=1 ms=8850
+affine p=13 n=4 H=2 R=19/924 modules=0 orbits=0 classes=1 ms=8856
+affine p=13 n=4 H=2 R=20/924 modules=0 orbits=0 classes=1 ms=8861
+affine p=13 n=4 H=2 R=21/924 modules=0 orbits=0 classes=1 ms=8866
+affine p=13 n=4 H=2 R=22/924 modules=0 orbits=0 classes=1 ms=8871
+affine p=13 n=4 H=2 R=23/924 modules=0 orbits=0 classes=1 ms=8876
+affine p=13 n=4 H=2 R=24/924 modules=0 orbits=0 classes=1 ms=8881
+affine p=13 n=4 H=2 R=25/924 modules=0 orbits=0 classes=1 ms=8886
+affine p=13 n=4 H=2 R=26/924 modules=0 orbits=0 classes=1 ms=8891
+affine p=13 n=4 H=2 R=27/924 modules=0 orbits=0 classes=1 ms=8896
+affine p=13 n=4 H=2 R=28/924 modules=0 orbits=0 classes=1 ms=8908
+affine p=13 n=4 H=2 R=29/924 modules=0 orbits=0 classes=1 ms=8913
+affine p=13 n=4 H=2 R=30/924 modules=0 orbits=0 classes=1 ms=8918
+affine p=13 n=4 H=2 R=31/924 modules=0 orbits=0 classes=1 ms=8923
+affine p=13 n=4 H=2 R=32/924 modules=0 orbits=0 classes=1 ms=8928
+affine p=13 n=4 H=2 R=33/924 modules=0 orbits=0 classes=1 ms=8933
+affine p=13 n=4 H=2 R=34/924 modules=0 orbits=0 classes=1 ms=8938
+affine p=13 n=4 H=2 R=35/924 modules=0 orbits=0 classes=1 ms=8943
+affine p=13 n=4 H=2 R=36/924 modules=0 orbits=0 classes=1 ms=8948
+affine p=13 n=4 H=2 R=37/924 modules=0 orbits=0 classes=1 ms=8953
+affine p=13 n=4 H=2 R=38/924 modules=0 orbits=0 classes=1 ms=8958
+affine p=13 n=4 H=2 R=39/924 modules=0 orbits=0 classes=1 ms=8963
+affine p=13 n=4 H=2 R=40/924 modules=0 orbits=0 classes=1 ms=8964
+affine p=13 n=4 H=2 R=41/924 modules=0 orbits=0 classes=1 ms=8969
+affine p=13 n=4 H=2 R=42/924 modules=0 orbits=0 classes=1 ms=8980
+affine p=13 n=4 H=2 R=43/924 modules=0 orbits=0 classes=1 ms=8985
+affine p=13 n=4 H=2 R=44/924 modules=0 orbits=0 classes=1 ms=8990
+affine p=13 n=4 H=2 R=45/924 modules=0 orbits=0 classes=1 ms=8995
+affine p=13 n=4 H=2 R=46/924 modules=0 orbits=0 classes=1 ms=8999
+affine p=13 n=4 H=2 R=47/924 modules=0 orbits=0 classes=1 ms=9004
+affine p=13 n=4 H=2 R=48/924 modules=0 orbits=0 classes=1 ms=9009
+affine p=13 n=4 H=2 R=49/924 modules=0 orbits=0 classes=1 ms=9014
+affine p=13 n=4 H=2 R=50/924 modules=0 orbits=0 classes=1 ms=9019
+affine p=13 n=4 H=2 R=51/924 modules=0 orbits=0 classes=1 ms=9024
+affine p=13 n=4 H=2 R=52/924 modules=0 orbits=0 classes=1 ms=9028
+affine p=13 n=4 H=2 R=53/924 modules=0 orbits=0 classes=1 ms=9034
+affine p=13 n=4 H=2 R=54/924 modules=0 orbits=0 classes=1 ms=9039
+affine p=13 n=4 H=2 R=55/924 modules=0 orbits=0 classes=1 ms=9043
+affine p=13 n=4 H=2 R=56/924 modules=0 orbits=0 classes=1 ms=9048
+affine p=13 n=4 H=2 R=57/924 modules=0 orbits=0 classes=1 ms=9060
+affine p=13 n=4 H=2 R=58/924 modules=0 orbits=0 classes=1 ms=9065
+affine p=13 n=4 H=2 R=59/924 modules=0 orbits=0 classes=1 ms=9070
+affine p=13 n=4 H=2 R=60/924 modules=0 orbits=0 classes=1 ms=9075
+affine p=13 n=4 H=2 R=61/924 modules=0 orbits=0 classes=1 ms=9080
+affine p=13 n=4 H=2 R=62/924 modules=0 orbits=0 classes=1 ms=9085
+affine p=13 n=4 H=2 R=63/924 modules=0 orbits=0 classes=1 ms=9090
+affine p=13 n=4 H=2 R=64/924 modules=0 orbits=0 classes=1 ms=9095
+affine p=13 n=4 H=2 R=65/924 modules=0 orbits=0 classes=1 ms=9099
+affine p=13 n=4 H=2 R=66/924 modules=0 orbits=0 classes=1 ms=9104
+affine p=13 n=4 H=2 R=67/924 modules=0 orbits=0 classes=1 ms=9109
+affine p=13 n=4 H=2 R=68/924 modules=0 orbits=0 classes=1 ms=9113
+affine p=13 n=4 H=2 R=69/924 modules=0 orbits=0 classes=1 ms=9118
+affine p=13 n=4 H=2 R=70/924 modules=0 orbits=0 classes=1 ms=9122
+affine p=13 n=4 H=2 R=71/924 modules=0 orbits=0 classes=1 ms=9127
+affine p=13 n=4 H=2 R=72/924 modules=0 orbits=0 classes=1 ms=9132
+affine p=13 n=4 H=2 R=73/924 modules=0 orbits=0 classes=1 ms=9143
+affine p=13 n=4 H=2 R=74/924 modules=0 orbits=0 classes=1 ms=9148
+affine p=13 n=4 H=2 R=75/924 modules=0 orbits=0 classes=1 ms=9153
+affine p=13 n=4 H=2 R=76/924 modules=0 orbits=0 classes=1 ms=9157
+affine p=13 n=4 H=2 R=77/924 modules=0 orbits=0 classes=1 ms=9162
+affine p=13 n=4 H=2 R=78/924 modules=0 orbits=0 classes=1 ms=9166
+affine p=13 n=4 H=2 R=79/924 modules=0 orbits=0 classes=1 ms=9170
+affine p=13 n=4 H=2 R=80/924 modules=0 orbits=0 classes=1 ms=9172
+affine p=13 n=4 H=2 R=81/924 modules=0 orbits=0 classes=1 ms=9176
+affine p=13 n=4 H=2 R=82/924 modules=0 orbits=0 classes=1 ms=9180
+affine p=13 n=4 H=2 R=83/924 modules=0 orbits=0 classes=1 ms=9185
+affine p=13 n=4 H=2 R=84/924 modules=0 orbits=0 classes=1 ms=9189
+affine p=13 n=4 H=2 R=85/924 modules=0 orbits=0 classes=1 ms=9194
+affine p=13 n=4 H=2 R=86/924 modules=0 orbits=0 classes=1 ms=9199
+affine p=13 n=4 H=2 R=87/924 modules=0 orbits=0 classes=1 ms=9204
+affine p=13 n=4 H=2 R=88/924 modules=0 orbits=0 classes=1 ms=9209
+affine p=13 n=4 H=2 R=89/924 modules=0 orbits=0 classes=1 ms=9221
+affine p=13 n=4 H=2 R=90/924 modules=0 orbits=0 classes=1 ms=9225
+affine p=13 n=4 H=2 R=91/924 modules=0 orbits=0 classes=1 ms=9230
+affine p=13 n=4 H=2 R=92/924 modules=0 orbits=0 classes=1 ms=9236
+affine p=13 n=4 H=2 R=93/924 modules=0 orbits=0 classes=1 ms=9242
+affine p=13 n=4 H=2 R=94/924 modules=0 orbits=0 classes=1 ms=9247
+affine p=13 n=4 H=2 R=95/924 modules=0 orbits=0 classes=1 ms=9252
+affine p=13 n=4 H=2 R=96/924 modules=0 orbits=0 classes=1 ms=9257
+affine p=13 n=4 H=2 R=97/924 modules=0 orbits=0 classes=1 ms=9263
+affine p=13 n=4 H=2 R=98/924 modules=0 orbits=0 classes=1 ms=9267
+affine p=13 n=4 H=2 R=99/924 modules=0 orbits=0 classes=1 ms=9272
+affine p=13 n=4 H=2 R=100/924 modules=0 orbits=0 classes=1 ms=9277
+affine p=13 n=4 H=2 R=101/924 modules=0 orbits=0 classes=1 ms=9282
+affine p=13 n=4 H=2 R=102/924 modules=0 orbits=0 classes=1 ms=9287
+affine p=13 n=4 H=2 R=103/924 modules=0 orbits=0 classes=1 ms=9298
+affine p=13 n=4 H=2 R=104/924 modules=0 orbits=0 classes=1 ms=9303
+affine p=13 n=4 H=2 R=105/924 modules=0 orbits=0 classes=1 ms=9308
+affine p=13 n=4 H=2 R=106/924 modules=0 orbits=0 classes=1 ms=9312
+affine p=13 n=4 H=2 R=107/924 modules=0 orbits=0 classes=1 ms=9317
+affine p=13 n=4 H=2 R=108/924 modules=0 orbits=0 classes=1 ms=9322
+affine p=13 n=4 H=2 R=109/924 modules=0 orbits=0 classes=1 ms=9327
+affine p=13 n=4 H=2 R=110/924 modules=0 orbits=0 classes=1 ms=9332
+affine p=13 n=4 H=2 R=111/924 modules=0 orbits=0 classes=1 ms=9336
+affine p=13 n=4 H=2 R=112/924 modules=0 orbits=0 classes=1 ms=9341
+affine p=13 n=4 H=2 R=113/924 modules=0 orbits=0 classes=1 ms=9346
+affine p=13 n=4 H=2 R=114/924 modules=0 orbits=0 classes=1 ms=9351
+affine p=13 n=4 H=2 R=115/924 modules=0 orbits=0 classes=1 ms=9356
+affine p=13 n=4 H=2 R=116/924 modules=0 orbits=0 classes=1 ms=9362
+affine p=13 n=4 H=2 R=117/924 modules=0 orbits=0 classes=1 ms=9373
+affine p=13 n=4 H=2 R=118/924 modules=0 orbits=0 classes=1 ms=9379
+affine p=13 n=4 H=2 R=119/924 modules=0 orbits=0 classes=1 ms=9384
+affine p=13 n=4 H=2 R=120/924 modules=0 orbits=0 classes=1 ms=9390
+affine p=13 n=4 H=2 R=121/924 modules=0 orbits=0 classes=1 ms=9395
+affine p=13 n=4 H=2 R=122/924 modules=0 orbits=0 classes=1 ms=9400
+affine p=13 n=4 H=2 R=123/924 modules=0 orbits=0 classes=1 ms=9405
+affine p=13 n=4 H=2 R=124/924 modules=0 orbits=0 classes=1 ms=9410
+affine p=13 n=4 H=2 R=125/924 modules=0 orbits=0 classes=1 ms=9415
+affine p=13 n=4 H=2 R=126/924 modules=0 orbits=0 classes=1 ms=9419
+affine p=13 n=4 H=2 R=127/924 modules=0 orbits=0 classes=1 ms=9424
+affine p=13 n=4 H=2 R=128/924 modules=0 orbits=0 classes=1 ms=9429
+affine p=13 n=4 H=2 R=129/924 modules=0 orbits=0 classes=1 ms=9433
+affine p=13 n=4 H=2 R=130/924 modules=0 orbits=0 classes=1 ms=9438
+affine p=13 n=4 H=2 R=131/924 modules=0 orbits=0 classes=1 ms=9442
+affine p=13 n=4 H=2 R=132/924 modules=0 orbits=0 classes=1 ms=9454
+affine p=13 n=4 H=2 R=133/924 modules=0 orbits=0 classes=1 ms=9459
+affine p=13 n=4 H=2 R=134/924 modules=0 orbits=0 classes=1 ms=9463
+affine p=13 n=4 H=2 R=135/924 modules=0 orbits=0 classes=1 ms=9468
+affine p=13 n=4 H=2 R=136/924 modules=0 orbits=0 classes=1 ms=9473
+affine p=13 n=4 H=2 R=137/924 modules=0 orbits=0 classes=1 ms=9477
+affine p=13 n=4 H=2 R=138/924 modules=0 orbits=0 classes=1 ms=9482
+affine p=13 n=4 H=2 R=139/924 modules=0 orbits=0 classes=1 ms=9487
+affine p=13 n=4 H=2 R=140/924 modules=0 orbits=0 classes=1 ms=9491
+affine p=13 n=4 H=2 R=141/924 modules=0 orbits=0 classes=1 ms=9496
+affine p=13 n=4 H=2 R=142/924 modules=0 orbits=0 classes=1 ms=9502
+affine p=13 n=4 H=2 R=143/924 modules=0 orbits=0 classes=1 ms=9507
+affine p=13 n=4 H=2 R=144/924 modules=0 orbits=0 classes=1 ms=9512
+affine p=13 n=4 H=2 R=145/924 modules=0 orbits=0 classes=1 ms=9517
+affine p=13 n=4 H=2 R=146/924 modules=0 orbits=0 classes=1 ms=9522
+affine p=13 n=4 H=2 R=147/924 modules=0 orbits=0 classes=1 ms=9533
+affine p=13 n=4 H=2 R=148/924 modules=0 orbits=0 classes=1 ms=9538
+affine p=13 n=4 H=2 R=149/924 modules=0 orbits=0 classes=1 ms=9543
+affine p=13 n=4 H=2 R=150/924 modules=0 orbits=0 classes=1 ms=9548
+affine p=13 n=4 H=2 R=151/924 modules=0 orbits=0 classes=1 ms=9553
+affine p=13 n=4 H=2 R=152/924 modules=0 orbits=0 classes=1 ms=9558
+affine p=13 n=4 H=2 R=153/924 modules=0 orbits=0 classes=1 ms=9562
+affine p=13 n=4 H=2 R=154/924 modules=0 orbits=0 classes=1 ms=9567
+affine p=13 n=4 H=2 R=155/924 modules=0 orbits=0 classes=1 ms=9572
+affine p=13 n=4 H=2 R=156/924 modules=0 orbits=0 classes=1 ms=9577
+affine p=13 n=4 H=2 R=157/924 modules=0 orbits=0 classes=1 ms=9581
+affine p=13 n=4 H=2 R=158/924 modules=0 orbits=0 classes=1 ms=9586
+affine p=13 n=4 H=2 R=159/924 modules=0 orbits=0 classes=1 ms=9591
+affine p=13 n=4 H=2 R=160/924 modules=0 orbits=0 classes=1 ms=9595
+affine p=13 n=4 H=2 R=161/924 modules=0 orbits=0 classes=1 ms=9600
+affine p=13 n=4 H=2 R=162/924 modules=0 orbits=0 classes=1 ms=9611
+affine p=13 n=4 H=2 R=163/924 modules=0 orbits=0 classes=1 ms=9616
+affine p=13 n=4 H=2 R=164/924 modules=0 orbits=0 classes=1 ms=9620
+affine p=13 n=4 H=2 R=165/924 modules=0 orbits=0 classes=1 ms=9625
+affine p=13 n=4 H=2 R=166/924 modules=0 orbits=0 classes=1 ms=9629
+affine p=13 n=4 H=2 R=167/924 modules=0 orbits=0 classes=1 ms=9634
+affine p=13 n=4 H=2 R=168/924 modules=0 orbits=0 classes=1 ms=9639
+affine p=13 n=4 H=2 R=169/924 modules=0 orbits=0 classes=1 ms=9643
+affine p=13 n=4 H=2 R=170/924 modules=0 orbits=0 classes=1 ms=9647
+affine p=13 n=4 H=2 R=171/924 modules=0 orbits=0 classes=1 ms=9650
+affine p=13 n=4 H=2 R=172/924 modules=0 orbits=0 classes=1 ms=9651
+affine p=13 n=4 H=2 R=173/924 modules=0 orbits=0 classes=1 ms=9656
+affine p=13 n=4 H=2 R=174/924 modules=0 orbits=0 classes=1 ms=9660
+affine p=13 n=4 H=2 R=175/924 modules=0 orbits=0 classes=1 ms=9665
+affine p=13 n=4 H=2 R=176/924 modules=0 orbits=0 classes=1 ms=9669
+affine p=13 n=4 H=2 R=177/924 modules=0 orbits=0 classes=1 ms=9674
+affine p=13 n=4 H=2 R=178/924 modules=0 orbits=0 classes=1 ms=9684
+affine p=13 n=4 H=2 R=179/924 modules=0 orbits=0 classes=1 ms=9688
+affine p=13 n=4 H=2 R=180/924 modules=0 orbits=0 classes=1 ms=9692
+affine p=13 n=4 H=2 R=181/924 modules=0 orbits=0 classes=1 ms=9697
+affine p=13 n=4 H=2 R=182/924 modules=0 orbits=0 classes=1 ms=9701
+affine p=13 n=4 H=2 R=183/924 modules=0 orbits=0 classes=1 ms=9705
+affine p=13 n=4 H=2 R=184/924 modules=0 orbits=0 classes=1 ms=9709
+affine p=13 n=4 H=2 R=185/924 modules=0 orbits=0 classes=1 ms=9713
+affine p=13 n=4 H=2 R=186/924 modules=0 orbits=0 classes=1 ms=9717
+affine p=13 n=4 H=2 R=187/924 modules=0 orbits=0 classes=1 ms=9722
+affine p=13 n=4 H=2 R=188/924 modules=0 orbits=0 classes=1 ms=9726
+affine p=13 n=4 H=2 R=189/924 modules=0 orbits=0 classes=1 ms=9730
+affine p=13 n=4 H=2 R=190/924 modules=0 orbits=0 classes=1 ms=9733
+affine p=13 n=4 H=2 R=191/924 modules=0 orbits=0 classes=1 ms=9737
+affine p=13 n=4 H=2 R=192/924 modules=0 orbits=0 classes=1 ms=9741
+affine p=13 n=4 H=2 R=193/924 modules=0 orbits=0 classes=1 ms=9745
+affine p=13 n=4 H=2 R=194/924 modules=0 orbits=0 classes=1 ms=9749
+affine p=13 n=4 H=2 R=195/924 modules=0 orbits=0 classes=1 ms=9753
+affine p=13 n=4 H=2 R=196/924 modules=0 orbits=0 classes=1 ms=9757
+affine p=13 n=4 H=2 R=197/924 modules=0 orbits=0 classes=1 ms=9767
+affine p=13 n=4 H=2 R=198/924 modules=2 orbits=1 classes=1 ms=9782
+affine p=13 n=4 H=2 R=199/924 modules=0 orbits=0 classes=1 ms=9785
+affine p=13 n=4 H=2 R=200/924 modules=0 orbits=0 classes=1 ms=9789
+affine p=13 n=4 H=2 R=201/924 modules=0 orbits=0 classes=1 ms=9793
+affine p=13 n=4 H=2 R=202/924 modules=0 orbits=0 classes=1 ms=9797
+affine p=13 n=4 H=2 R=203/924 modules=0 orbits=0 classes=1 ms=9802
+affine p=13 n=4 H=2 R=204/924 modules=0 orbits=0 classes=1 ms=9806
+affine p=13 n=4 H=2 R=205/924 modules=0 orbits=0 classes=1 ms=9810
+affine p=13 n=4 H=2 R=206/924 modules=0 orbits=0 classes=1 ms=9814
+affine p=13 n=4 H=2 R=207/924 modules=0 orbits=0 classes=1 ms=9818
+affine p=13 n=4 H=2 R=208/924 modules=0 orbits=0 classes=1 ms=9823
+affine p=13 n=4 H=2 R=209/924 modules=0 orbits=0 classes=1 ms=9828
+affine p=13 n=4 H=2 R=210/924 modules=0 orbits=0 classes=1 ms=9832
+affine p=13 n=4 H=2 R=211/924 modules=0 orbits=0 classes=1 ms=9843
+affine p=13 n=4 H=2 R=212/924 modules=0 orbits=0 classes=1 ms=9847
+affine p=13 n=4 H=2 R=213/924 modules=0 orbits=0 classes=1 ms=9852
+affine p=13 n=4 H=2 R=214/924 modules=0 orbits=0 classes=1 ms=9856
+affine p=13 n=4 H=2 R=215/924 modules=0 orbits=0 classes=1 ms=9860
+affine p=13 n=4 H=2 R=216/924 modules=0 orbits=0 classes=1 ms=9864
+affine p=13 n=4 H=2 R=217/924 modules=0 orbits=0 classes=1 ms=9868
+affine p=13 n=4 H=2 R=218/924 modules=0 orbits=0 classes=1 ms=9872
+affine p=13 n=4 H=2 R=219/924 modules=0 orbits=0 classes=1 ms=9877
+affine p=13 n=4 H=2 R=220/924 modules=0 orbits=0 classes=1 ms=9880
+affine p=13 n=4 H=2 R=221/924 modules=0 orbits=0 classes=1 ms=9884
+affine p=13 n=4 H=2 R=222/924 modules=0 orbits=0 classes=1 ms=9888
+affine p=13 n=4 H=2 R=223/924 modules=0 orbits=0 classes=1 ms=9892
+affine p=13 n=4 H=2 R=224/924 modules=0 orbits=0 classes=1 ms=9895
+affine p=13 n=4 H=2 R=225/924 modules=0 orbits=0 classes=1 ms=9899
+affine p=13 n=4 H=2 R=226/924 modules=0 orbits=0 classes=1 ms=9903
+affine p=13 n=4 H=2 R=227/924 modules=0 orbits=0 classes=1 ms=9907
+affine p=13 n=4 H=2 R=228/924 modules=0 orbits=0 classes=1 ms=9918
+affine p=13 n=4 H=2 R=229/924 modules=0 orbits=0 classes=1 ms=9922
+affine p=13 n=4 H=2 R=230/924 modules=0 orbits=0 classes=1 ms=9925
+affine p=13 n=4 H=2 R=231/924 modules=0 orbits=0 classes=1 ms=9928
+affine p=13 n=4 H=2 R=232/924 modules=0 orbits=0 classes=1 ms=9932
+affine p=13 n=4 H=2 R=233/924 modules=0 orbits=0 classes=1 ms=9937
+affine p=13 n=4 H=2 R=234/924 modules=0 orbits=0 classes=1 ms=9941
+affine p=13 n=4 H=2 R=235/924 modules=0 orbits=0 classes=1 ms=9945
+affine p=13 n=4 H=2 R=236/924 modules=0 orbits=0 classes=1 ms=9949
+affine p=13 n=4 H=2 R=237/924 modules=0 orbits=0 classes=1 ms=9953
+affine p=13 n=4 H=2 R=238/924 modules=0 orbits=0 classes=1 ms=9958
+affine p=13 n=4 H=2 R=239/924 modules=0 orbits=0 classes=1 ms=9962
+affine p=13 n=4 H=2 R=240/924 modules=0 orbits=0 classes=1 ms=9966
+affine p=13 n=4 H=2 R=241/924 modules=0 orbits=0 classes=1 ms=9971
+affine p=13 n=4 H=2 R=242/924 modules=0 orbits=0 classes=1 ms=9975
+affine p=13 n=4 H=2 R=243/924 modules=0 orbits=0 classes=1 ms=9980
+affine p=13 n=4 H=2 R=244/924 modules=0 orbits=0 classes=1 ms=9991
+affine p=13 n=4 H=2 R=245/924 modules=0 orbits=0 classes=1 ms=9996
+affine p=13 n=4 H=2 R=246/924 modules=0 orbits=0 classes=1 ms=10001
+affine p=13 n=4 H=2 R=247/924 modules=0 orbits=0 classes=1 ms=10005
+affine p=13 n=4 H=2 R=248/924 modules=0 orbits=0 classes=1 ms=10010
+affine p=13 n=4 H=2 R=249/924 modules=0 orbits=0 classes=1 ms=10014
+affine p=13 n=4 H=2 R=250/924 modules=0 orbits=0 classes=1 ms=10019
+affine p=13 n=4 H=2 R=251/924 modules=0 orbits=0 classes=1 ms=10023
+affine p=13 n=4 H=2 R=252/924 modules=0 orbits=0 classes=1 ms=10027
+affine p=13 n=4 H=2 R=253/924 modules=0 orbits=0 classes=1 ms=10032
+affine p=13 n=4 H=2 R=254/924 modules=0 orbits=0 classes=1 ms=10036
+affine p=13 n=4 H=2 R=255/924 modules=0 orbits=0 classes=1 ms=10040
+affine p=13 n=4 H=2 R=256/924 modules=0 orbits=0 classes=1 ms=10045
+affine p=13 n=4 H=2 R=257/924 modules=0 orbits=0 classes=1 ms=10049
+affine p=13 n=4 H=2 R=258/924 modules=0 orbits=0 classes=1 ms=10053
+affine p=13 n=4 H=2 R=259/924 modules=0 orbits=0 classes=1 ms=10057
+affine p=13 n=4 H=2 R=260/924 modules=0 orbits=0 classes=1 ms=10067
+affine p=13 n=4 H=2 R=261/924 modules=0 orbits=0 classes=1 ms=10071
+affine p=13 n=4 H=2 R=262/924 modules=0 orbits=0 classes=1 ms=10075
+affine p=13 n=4 H=2 R=263/924 modules=0 orbits=0 classes=1 ms=10080
+affine p=13 n=4 H=2 R=264/924 modules=0 orbits=0 classes=1 ms=10084
+affine p=13 n=4 H=2 R=265/924 modules=0 orbits=0 classes=1 ms=10088
+affine p=13 n=4 H=2 R=266/924 modules=0 orbits=0 classes=1 ms=10092
+affine p=13 n=4 H=2 R=267/924 modules=0 orbits=0 classes=1 ms=10097
+affine p=13 n=4 H=2 R=268/924 modules=0 orbits=0 classes=1 ms=10101
+affine p=13 n=4 H=2 R=269/924 modules=0 orbits=0 classes=1 ms=10105
+affine p=13 n=4 H=2 R=270/924 modules=0 orbits=0 classes=1 ms=10109
+affine p=13 n=4 H=2 R=271/924 modules=0 orbits=0 classes=1 ms=10113
+affine p=13 n=4 H=2 R=272/924 modules=0 orbits=0 classes=1 ms=10117
+affine p=13 n=4 H=2 R=273/924 modules=0 orbits=0 classes=1 ms=10121
+affine p=13 n=4 H=2 R=274/924 modules=0 orbits=0 classes=1 ms=10126
+affine p=13 n=4 H=2 R=275/924 modules=0 orbits=0 classes=1 ms=10130
+affine p=13 n=4 H=2 R=276/924 modules=0 orbits=0 classes=1 ms=10140
+affine p=13 n=4 H=2 R=277/924 modules=0 orbits=0 classes=1 ms=10144
+affine p=13 n=4 H=2 R=278/924 modules=0 orbits=0 classes=1 ms=10148
+affine p=13 n=4 H=2 R=279/924 modules=0 orbits=0 classes=1 ms=10153
+affine p=13 n=4 H=2 R=280/924 modules=0 orbits=0 classes=1 ms=10157
+affine p=13 n=4 H=2 R=281/924 modules=0 orbits=0 classes=1 ms=10160
+affine p=13 n=4 H=2 R=282/924 modules=0 orbits=0 classes=1 ms=10164
+affine p=13 n=4 H=2 R=283/924 modules=0 orbits=0 classes=1 ms=10168
+affine p=13 n=4 H=2 R=284/924 modules=0 orbits=0 classes=1 ms=10172
+affine p=13 n=4 H=2 R=285/924 modules=0 orbits=0 classes=1 ms=10176
+affine p=13 n=4 H=2 R=286/924 modules=0 orbits=0 classes=1 ms=10180
+affine p=13 n=4 H=2 R=287/924 modules=0 orbits=0 classes=1 ms=10184
+affine p=13 n=4 H=2 R=288/924 modules=0 orbits=0 classes=1 ms=10188
+affine p=13 n=4 H=2 R=289/924 modules=0 orbits=0 classes=1 ms=10191
+affine p=13 n=4 H=2 R=290/924 modules=0 orbits=0 classes=1 ms=10192
+affine p=13 n=4 H=2 R=291/924 modules=0 orbits=0 classes=1 ms=10195
+affine p=13 n=4 H=2 R=292/924 modules=0 orbits=0 classes=1 ms=10198
+affine p=13 n=4 H=2 R=293/924 modules=0 orbits=0 classes=1 ms=10203
+affine p=13 n=4 H=2 R=294/924 modules=0 orbits=0 classes=1 ms=10213
+affine p=13 n=4 H=2 R=295/924 modules=0 orbits=0 classes=1 ms=10217
+affine p=13 n=4 H=2 R=296/924 modules=0 orbits=0 classes=1 ms=10222
+affine p=13 n=4 H=2 R=297/924 modules=0 orbits=0 classes=1 ms=10226
+affine p=13 n=4 H=2 R=298/924 modules=0 orbits=0 classes=1 ms=10230
+affine p=13 n=4 H=2 R=299/924 modules=0 orbits=0 classes=1 ms=10235
+affine p=13 n=4 H=2 R=300/924 modules=0 orbits=0 classes=1 ms=10239
+affine p=13 n=4 H=2 R=301/924 modules=0 orbits=0 classes=1 ms=10244
+affine p=13 n=4 H=2 R=302/924 modules=0 orbits=0 classes=1 ms=10248
+affine p=13 n=4 H=2 R=303/924 modules=0 orbits=0 classes=1 ms=10252
+affine p=13 n=4 H=2 R=304/924 modules=0 orbits=0 classes=1 ms=10257
+affine p=13 n=4 H=2 R=305/924 modules=0 orbits=0 classes=1 ms=10261
+affine p=13 n=4 H=2 R=306/924 modules=0 orbits=0 classes=1 ms=10266
+affine p=13 n=4 H=2 R=307/924 modules=0 orbits=0 classes=1 ms=10270
+affine p=13 n=4 H=2 R=308/924 modules=0 orbits=0 classes=1 ms=10275
+affine p=13 n=4 H=2 R=309/924 modules=0 orbits=0 classes=1 ms=10285
+affine p=13 n=4 H=2 R=310/924 modules=0 orbits=0 classes=1 ms=10289
+affine p=13 n=4 H=2 R=311/924 modules=0 orbits=0 classes=1 ms=10294
+affine p=13 n=4 H=2 R=312/924 modules=0 orbits=0 classes=1 ms=10299
+affine p=13 n=4 H=2 R=313/924 modules=0 orbits=0 classes=1 ms=10302
+affine p=13 n=4 H=2 R=314/924 modules=0 orbits=0 classes=1 ms=10307
+affine p=13 n=4 H=2 R=315/924 modules=0 orbits=0 classes=1 ms=10311
+affine p=13 n=4 H=2 R=316/924 modules=0 orbits=0 classes=1 ms=10315
+affine p=13 n=4 H=2 R=317/924 modules=0 orbits=0 classes=1 ms=10319
+affine p=13 n=4 H=2 R=318/924 modules=0 orbits=0 classes=1 ms=10323
+affine p=13 n=4 H=2 R=319/924 modules=0 orbits=0 classes=1 ms=10327
+affine p=13 n=4 H=2 R=320/924 modules=0 orbits=0 classes=1 ms=10331
+affine p=13 n=4 H=2 R=321/924 modules=0 orbits=0 classes=1 ms=10334
+affine p=13 n=4 H=2 R=322/924 modules=0 orbits=0 classes=1 ms=10338
+affine p=13 n=4 H=2 R=323/924 modules=0 orbits=0 classes=1 ms=10342
+affine p=13 n=4 H=2 R=324/924 modules=0 orbits=0 classes=1 ms=10346
+affine p=13 n=4 H=2 R=325/924 modules=0 orbits=0 classes=1 ms=10350
+affine p=13 n=4 H=2 R=326/924 modules=0 orbits=0 classes=1 ms=10359
+affine p=13 n=4 H=2 R=327/924 modules=0 orbits=0 classes=1 ms=10360
+affine p=13 n=4 H=2 R=328/924 modules=0 orbits=0 classes=1 ms=10364
+affine p=13 n=4 H=2 R=329/924 modules=0 orbits=0 classes=1 ms=10368
+affine p=13 n=4 H=2 R=330/924 modules=0 orbits=0 classes=1 ms=10368
+affine p=13 n=4 H=2 R=331/924 modules=0 orbits=0 classes=1 ms=10372
+affine p=13 n=4 H=2 R=332/924 modules=0 orbits=0 classes=1 ms=10376
+affine p=13 n=4 H=2 R=333/924 modules=0 orbits=0 classes=1 ms=10381
+affine p=13 n=4 H=2 R=334/924 modules=0 orbits=0 classes=1 ms=10385
+affine p=13 n=4 H=2 R=335/924 modules=0 orbits=0 classes=1 ms=10389
+affine p=13 n=4 H=2 R=336/924 modules=0 orbits=0 classes=1 ms=10393
+affine p=13 n=4 H=2 R=337/924 modules=0 orbits=0 classes=1 ms=10398
+affine p=13 n=4 H=2 R=338/924 modules=0 orbits=0 classes=1 ms=10402
+affine p=13 n=4 H=2 R=339/924 modules=0 orbits=0 classes=1 ms=10406
+affine p=13 n=4 H=2 R=340/924 modules=0 orbits=0 classes=1 ms=10411
+affine p=13 n=4 H=2 R=341/924 modules=0 orbits=0 classes=1 ms=10415
+affine p=13 n=4 H=2 R=342/924 modules=0 orbits=0 classes=1 ms=10426
+affine p=13 n=4 H=2 R=343/924 modules=0 orbits=0 classes=1 ms=10430
+affine p=13 n=4 H=2 R=344/924 modules=0 orbits=0 classes=1 ms=10435
+affine p=13 n=4 H=2 R=345/924 modules=0 orbits=0 classes=1 ms=10439
+affine p=13 n=4 H=2 R=346/924 modules=0 orbits=0 classes=1 ms=10443
+affine p=13 n=4 H=2 R=347/924 modules=0 orbits=0 classes=1 ms=10447
+affine p=13 n=4 H=2 R=348/924 modules=0 orbits=0 classes=1 ms=10451
+affine p=13 n=4 H=2 R=349/924 modules=0 orbits=0 classes=1 ms=10455
+affine p=13 n=4 H=2 R=350/924 modules=0 orbits=0 classes=1 ms=10460
+affine p=13 n=4 H=2 R=351/924 modules=0 orbits=0 classes=1 ms=10464
+affine p=13 n=4 H=2 R=352/924 modules=0 orbits=0 classes=1 ms=10468
+affine p=13 n=4 H=2 R=353/924 modules=0 orbits=0 classes=1 ms=10472
+affine p=13 n=4 H=2 R=354/924 modules=0 orbits=0 classes=1 ms=10476
+affine p=13 n=4 H=2 R=355/924 modules=0 orbits=0 classes=1 ms=10480
+affine p=13 n=4 H=2 R=356/924 modules=0 orbits=0 classes=1 ms=10485
+affine p=13 n=4 H=2 R=357/924 modules=0 orbits=0 classes=1 ms=10496
+affine p=13 n=4 H=2 R=358/924 modules=0 orbits=0 classes=1 ms=10500
+affine p=13 n=4 H=2 R=359/924 modules=0 orbits=0 classes=1 ms=10504
+affine p=13 n=4 H=2 R=360/924 modules=0 orbits=0 classes=1 ms=10509
+affine p=13 n=4 H=2 R=361/924 modules=0 orbits=0 classes=1 ms=10513
+affine p=13 n=4 H=2 R=362/924 modules=0 orbits=0 classes=1 ms=10518
+affine p=13 n=4 H=2 R=363/924 modules=0 orbits=0 classes=1 ms=10523
+affine p=13 n=4 H=2 R=364/924 modules=0 orbits=0 classes=1 ms=10527
+affine p=13 n=4 H=2 R=365/924 modules=0 orbits=0 classes=1 ms=10531
+affine p=13 n=4 H=2 R=366/924 modules=0 orbits=0 classes=1 ms=10536
+affine p=13 n=4 H=2 R=367/924 modules=0 orbits=0 classes=1 ms=10540
+affine p=13 n=4 H=2 R=368/924 modules=0 orbits=0 classes=1 ms=10545
+affine p=13 n=4 H=2 R=369/924 modules=0 orbits=0 classes=1 ms=10549
+affine p=13 n=4 H=2 R=370/924 modules=0 orbits=0 classes=1 ms=10554
+affine p=13 n=4 H=2 R=371/924 modules=0 orbits=0 classes=1 ms=10558
+affine p=13 n=4 H=2 R=372/924 modules=0 orbits=0 classes=1 ms=10567
+affine p=13 n=4 H=2 R=373/924 modules=0 orbits=0 classes=1 ms=10570
+affine p=13 n=4 H=2 R=374/924 modules=0 orbits=0 classes=1 ms=10576
+affine p=13 n=4 H=2 R=375/924 modules=0 orbits=0 classes=1 ms=10579
+affine p=13 n=4 H=2 R=376/924 modules=0 orbits=0 classes=1 ms=10583
+affine p=13 n=4 H=2 R=377/924 modules=0 orbits=0 classes=1 ms=10588
+affine p=13 n=4 H=2 R=378/924 modules=0 orbits=0 classes=1 ms=10592
+affine p=13 n=4 H=2 R=379/924 modules=0 orbits=0 classes=1 ms=10596
+affine p=13 n=4 H=2 R=380/924 modules=0 orbits=0 classes=1 ms=10599
+affine p=13 n=4 H=2 R=381/924 modules=0 orbits=0 classes=1 ms=10603
+affine p=13 n=4 H=2 R=382/924 modules=0 orbits=0 classes=1 ms=10606
+affine p=13 n=4 H=2 R=383/924 modules=2 orbits=1 classes=1 ms=10621
+affine p=13 n=4 H=2 R=384/924 modules=2 orbits=1 classes=1 ms=10635
+affine p=13 n=4 H=2 R=385/924 modules=0 orbits=0 classes=1 ms=10645
+affine p=13 n=4 H=2 R=386/924 modules=0 orbits=0 classes=1 ms=10649
+affine p=13 n=4 H=2 R=387/924 modules=2 orbits=1 classes=1 ms=10664
+affine p=13 n=4 H=2 R=388/924 modules=0 orbits=0 classes=1 ms=10667
+affine p=13 n=4 H=2 R=389/924 modules=0 orbits=0 classes=1 ms=10671
+affine p=13 n=4 H=2 R=390/924 modules=0 orbits=0 classes=1 ms=10674
+affine p=13 n=4 H=2 R=391/924 modules=0 orbits=0 classes=1 ms=10678
+affine p=13 n=4 H=2 R=392/924 modules=0 orbits=0 classes=1 ms=10682
+affine p=13 n=4 H=2 R=393/924 modules=0 orbits=0 classes=1 ms=10685
+affine p=13 n=4 H=2 R=394/924 modules=0 orbits=0 classes=1 ms=10689
+affine p=13 n=4 H=2 R=395/924 modules=2 orbits=1 classes=1 ms=10705
+affine p=13 n=4 H=2 R=396/924 modules=2 orbits=1 classes=1 ms=10727
+affine p=13 n=4 H=2 R=397/924 modules=0 orbits=0 classes=1 ms=10732
+affine p=13 n=4 H=2 R=398/924 modules=0 orbits=0 classes=1 ms=10736
+affine p=13 n=4 H=2 R=399/924 modules=0 orbits=0 classes=1 ms=10740
+affine p=13 n=4 H=2 R=400/924 modules=0 orbits=0 classes=1 ms=10744
+affine p=13 n=4 H=2 R=401/924 modules=0 orbits=0 classes=1 ms=10748
+affine p=13 n=4 H=2 R=402/924 modules=0 orbits=0 classes=1 ms=10752
+affine p=13 n=4 H=2 R=403/924 modules=0 orbits=0 classes=1 ms=10756
+affine p=13 n=4 H=2 R=404/924 modules=0 orbits=0 classes=1 ms=10760
+affine p=13 n=4 H=2 R=405/924 modules=0 orbits=0 classes=1 ms=10764
+affine p=13 n=4 H=2 R=406/924 modules=0 orbits=0 classes=1 ms=10768
+affine p=13 n=4 H=2 R=407/924 modules=0 orbits=0 classes=1 ms=10772
+affine p=13 n=4 H=2 R=408/924 modules=0 orbits=0 classes=1 ms=10776
+affine p=13 n=4 H=2 R=409/924 modules=0 orbits=0 classes=1 ms=10780
+affine p=13 n=4 H=2 R=410/924 modules=0 orbits=0 classes=1 ms=10784
+affine p=13 n=4 H=2 R=411/924 modules=0 orbits=0 classes=1 ms=10793
+affine p=13 n=4 H=2 R=412/924 modules=0 orbits=0 classes=1 ms=10797
+affine p=13 n=4 H=2 R=413/924 modules=0 orbits=0 classes=1 ms=10801
+affine p=13 n=4 H=2 R=414/924 modules=0 orbits=0 classes=1 ms=10805
+affine p=13 n=4 H=2 R=415/924 modules=0 orbits=0 classes=1 ms=10809
+affine p=13 n=4 H=2 R=416/924 modules=0 orbits=0 classes=1 ms=10812
+affine p=13 n=4 H=2 R=417/924 modules=0 orbits=0 classes=1 ms=10812
+affine p=13 n=4 H=2 R=418/924 modules=0 orbits=0 classes=1 ms=10815
+affine p=13 n=4 H=2 R=419/924 modules=0 orbits=0 classes=1 ms=10817
+affine p=13 n=4 H=2 R=420/924 modules=0 orbits=0 classes=1 ms=10820
+affine p=13 n=4 H=2 R=421/924 modules=0 orbits=0 classes=1 ms=10824
+affine p=13 n=4 H=2 R=422/924 modules=0 orbits=0 classes=1 ms=10828
+affine p=13 n=4 H=2 R=423/924 modules=0 orbits=0 classes=1 ms=10832
+affine p=13 n=4 H=2 R=424/924 modules=0 orbits=0 classes=1 ms=10836
+affine p=13 n=4 H=2 R=425/924 modules=0 orbits=0 classes=1 ms=10841
+affine p=13 n=4 H=2 R=426/924 modules=0 orbits=0 classes=1 ms=10845
+affine p=13 n=4 H=2 R=427/924 modules=0 orbits=0 classes=1 ms=10854
+affine p=13 n=4 H=2 R=428/924 modules=0 orbits=0 classes=1 ms=10859
+affine p=13 n=4 H=2 R=429/924 modules=0 orbits=0 classes=1 ms=10863
+affine p=13 n=4 H=2 R=430/924 modules=0 orbits=0 classes=1 ms=10867
+affine p=13 n=4 H=2 R=431/924 modules=0 orbits=0 classes=1 ms=10871
+affine p=13 n=4 H=2 R=432/924 modules=0 orbits=0 classes=1 ms=10876
+affine p=13 n=4 H=2 R=433/924 modules=0 orbits=0 classes=1 ms=10879
+affine p=13 n=4 H=2 R=434/924 modules=0 orbits=0 classes=1 ms=10880
+affine p=13 n=4 H=2 R=435/924 modules=0 orbits=0 classes=1 ms=10884
+affine p=13 n=4 H=2 R=436/924 modules=0 orbits=0 classes=1 ms=10888
+affine p=13 n=4 H=2 R=437/924 modules=0 orbits=0 classes=1 ms=10892
+affine p=13 n=4 H=2 R=438/924 modules=0 orbits=0 classes=1 ms=10896
+affine p=13 n=4 H=2 R=439/924 modules=0 orbits=0 classes=1 ms=10900
+affine p=13 n=4 H=2 R=440/924 modules=0 orbits=0 classes=1 ms=10904
+affine p=13 n=4 H=2 R=441/924 modules=0 orbits=0 classes=1 ms=10908
+affine p=13 n=4 H=2 R=442/924 modules=0 orbits=0 classes=1 ms=10912
+affine p=13 n=4 H=2 R=443/924 modules=0 orbits=0 classes=1 ms=10921
+affine p=13 n=4 H=2 R=444/924 modules=0 orbits=0 classes=1 ms=10925
+affine p=13 n=4 H=2 R=445/924 modules=0 orbits=0 classes=1 ms=10930
+affine p=13 n=4 H=2 R=446/924 modules=0 orbits=0 classes=1 ms=10934
+affine p=13 n=4 H=2 R=447/924 modules=0 orbits=0 classes=1 ms=10937
+affine p=13 n=4 H=2 R=448/924 modules=0 orbits=0 classes=1 ms=10941
+affine p=13 n=4 H=2 R=449/924 modules=0 orbits=0 classes=1 ms=10945
+affine p=13 n=4 H=2 R=450/924 modules=0 orbits=0 classes=1 ms=10949
+affine p=13 n=4 H=2 R=451/924 modules=0 orbits=0 classes=1 ms=10953
+affine p=13 n=4 H=2 R=452/924 modules=0 orbits=0 classes=1 ms=10957
+affine p=13 n=4 H=2 R=453/924 modules=0 orbits=0 classes=1 ms=10961
+affine p=13 n=4 H=2 R=454/924 modules=0 orbits=0 classes=1 ms=10964
+affine p=13 n=4 H=2 R=455/924 modules=0 orbits=0 classes=1 ms=10968
+affine p=13 n=4 H=2 R=456/924 modules=0 orbits=0 classes=1 ms=10972
+affine p=13 n=4 H=2 R=457/924 modules=0 orbits=0 classes=1 ms=10976
+affine p=13 n=4 H=2 R=458/924 modules=0 orbits=0 classes=1 ms=10980
+affine p=13 n=4 H=2 R=459/924 modules=0 orbits=0 classes=1 ms=10990
+affine p=13 n=4 H=2 R=460/924 modules=0 orbits=0 classes=1 ms=10994
+affine p=13 n=4 H=2 R=461/924 modules=0 orbits=0 classes=1 ms=10998
+affine p=13 n=4 H=2 R=462/924 modules=0 orbits=0 classes=1 ms=11002
+affine p=13 n=4 H=2 R=463/924 modules=0 orbits=0 classes=1 ms=11006
+affine p=13 n=4 H=2 R=464/924 modules=0 orbits=0 classes=1 ms=11010
+affine p=13 n=4 H=2 R=465/924 modules=0 orbits=0 classes=1 ms=11014
+affine p=13 n=4 H=2 R=466/924 modules=0 orbits=0 classes=1 ms=11018
+affine p=13 n=4 H=2 R=467/924 modules=0 orbits=0 classes=1 ms=11022
+affine p=13 n=4 H=2 R=468/924 modules=0 orbits=0 classes=1 ms=11026
+affine p=13 n=4 H=2 R=469/924 modules=0 orbits=0 classes=1 ms=11030
+affine p=13 n=4 H=2 R=470/924 modules=0 orbits=0 classes=1 ms=11034
+affine p=13 n=4 H=2 R=471/924 modules=0 orbits=0 classes=1 ms=11038
+affine p=13 n=4 H=2 R=472/924 modules=0 orbits=0 classes=1 ms=11042
+affine p=13 n=4 H=2 R=473/924 modules=0 orbits=0 classes=1 ms=11045
+affine p=13 n=4 H=2 R=474/924 modules=0 orbits=0 classes=1 ms=11049
+affine p=13 n=4 H=2 R=475/924 modules=0 orbits=0 classes=1 ms=11059
+affine p=13 n=4 H=2 R=476/924 modules=0 orbits=0 classes=1 ms=11063
+affine p=13 n=4 H=2 R=477/924 modules=0 orbits=0 classes=1 ms=11067
+affine p=13 n=4 H=2 R=478/924 modules=0 orbits=0 classes=1 ms=11071
+affine p=13 n=4 H=2 R=479/924 modules=0 orbits=0 classes=1 ms=11075
+affine p=13 n=4 H=2 R=480/924 modules=0 orbits=0 classes=1 ms=11079
+affine p=13 n=4 H=2 R=481/924 modules=0 orbits=0 classes=1 ms=11082
+affine p=13 n=4 H=2 R=482/924 modules=0 orbits=0 classes=1 ms=11086
+affine p=13 n=4 H=2 R=483/924 modules=0 orbits=0 classes=1 ms=11090
+affine p=13 n=4 H=2 R=484/924 modules=0 orbits=0 classes=1 ms=11093
+affine p=13 n=4 H=2 R=485/924 modules=0 orbits=0 classes=1 ms=11097
+affine p=13 n=4 H=2 R=486/924 modules=0 orbits=0 classes=1 ms=11101
+affine p=13 n=4 H=2 R=487/924 modules=0 orbits=0 classes=1 ms=11104
+affine p=13 n=4 H=2 R=488/924 modules=0 orbits=0 classes=1 ms=11108
+affine p=13 n=4 H=2 R=489/924 modules=0 orbits=0 classes=1 ms=11112
+affine p=13 n=4 H=2 R=490/924 modules=0 orbits=0 classes=1 ms=11115
+affine p=13 n=4 H=2 R=491/924 modules=0 orbits=0 classes=1 ms=11118
+affine p=13 n=4 H=2 R=492/924 modules=0 orbits=0 classes=1 ms=11127
+affine p=13 n=4 H=2 R=493/924 modules=0 orbits=0 classes=1 ms=11130
+affine p=13 n=4 H=2 R=494/924 modules=0 orbits=0 classes=1 ms=11133
+affine p=13 n=4 H=2 R=495/924 modules=0 orbits=0 classes=1 ms=11137
+affine p=13 n=4 H=2 R=496/924 modules=0 orbits=0 classes=1 ms=11140
+affine p=13 n=4 H=2 R=497/924 modules=0 orbits=0 classes=1 ms=11143
+affine p=13 n=4 H=2 R=498/924 modules=0 orbits=0 classes=1 ms=11147
+affine p=13 n=4 H=2 R=499/924 modules=0 orbits=0 classes=1 ms=11150
+affine p=13 n=4 H=2 R=500/924 modules=0 orbits=0 classes=1 ms=11153
+affine p=13 n=4 H=2 R=501/924 modules=0 orbits=0 classes=1 ms=11156
+affine p=13 n=4 H=2 R=502/924 modules=0 orbits=0 classes=1 ms=11159
+affine p=13 n=4 H=2 R=503/924 modules=0 orbits=0 classes=1 ms=11162
+affine p=13 n=4 H=2 R=504/924 modules=0 orbits=0 classes=1 ms=11167
+affine p=13 n=4 H=2 R=505/924 modules=0 orbits=0 classes=1 ms=11171
+affine p=13 n=4 H=2 R=506/924 modules=0 orbits=0 classes=1 ms=11175
+affine p=13 n=4 H=2 R=507/924 modules=0 orbits=0 classes=1 ms=11179
+affine p=13 n=4 H=2 R=508/924 modules=0 orbits=0 classes=1 ms=11183
+affine p=13 n=4 H=2 R=509/924 modules=0 orbits=0 classes=1 ms=11187
+affine p=13 n=4 H=2 R=510/924 modules=0 orbits=0 classes=1 ms=11197
+affine p=13 n=4 H=2 R=511/924 modules=0 orbits=0 classes=1 ms=11201
+affine p=13 n=4 H=2 R=512/924 modules=0 orbits=0 classes=1 ms=11205
+affine p=13 n=4 H=2 R=513/924 modules=0 orbits=0 classes=1 ms=11209
+affine p=13 n=4 H=2 R=514/924 modules=0 orbits=0 classes=1 ms=11212
+affine p=13 n=4 H=2 R=515/924 modules=0 orbits=0 classes=1 ms=11217
+affine p=13 n=4 H=2 R=516/924 modules=0 orbits=0 classes=1 ms=11220
+affine p=13 n=4 H=2 R=517/924 modules=0 orbits=0 classes=1 ms=11224
+affine p=13 n=4 H=2 R=518/924 modules=0 orbits=0 classes=1 ms=11228
+affine p=13 n=4 H=2 R=519/924 modules=0 orbits=0 classes=1 ms=11228
+affine p=13 n=4 H=2 R=520/924 modules=0 orbits=0 classes=1 ms=11232
+affine p=13 n=4 H=2 R=521/924 modules=0 orbits=0 classes=1 ms=11235
+affine p=13 n=4 H=2 R=522/924 modules=0 orbits=0 classes=1 ms=11239
+affine p=13 n=4 H=2 R=523/924 modules=0 orbits=0 classes=1 ms=11242
+affine p=13 n=4 H=2 R=524/924 modules=0 orbits=0 classes=1 ms=11247
+affine p=13 n=4 H=2 R=525/924 modules=0 orbits=0 classes=1 ms=11251
+affine p=13 n=4 H=2 R=526/924 modules=0 orbits=0 classes=1 ms=11255
+affine p=13 n=4 H=2 R=527/924 modules=0 orbits=0 classes=1 ms=11265
+affine p=13 n=4 H=2 R=528/924 modules=0 orbits=0 classes=1 ms=11269
+affine p=13 n=4 H=2 R=529/924 modules=0 orbits=0 classes=1 ms=11274
+affine p=13 n=4 H=2 R=530/924 modules=0 orbits=0 classes=1 ms=11278
+affine p=13 n=4 H=2 R=531/924 modules=0 orbits=0 classes=1 ms=11282
+affine p=13 n=4 H=2 R=532/924 modules=0 orbits=0 classes=1 ms=11286
+affine p=13 n=4 H=2 R=533/924 modules=0 orbits=0 classes=1 ms=11290
+affine p=13 n=4 H=2 R=534/924 modules=0 orbits=0 classes=1 ms=11294
+affine p=13 n=4 H=2 R=535/924 modules=0 orbits=0 classes=1 ms=11298
+affine p=13 n=4 H=2 R=536/924 modules=0 orbits=0 classes=1 ms=11302
+affine p=13 n=4 H=2 R=537/924 modules=0 orbits=0 classes=1 ms=11306
+affine p=13 n=4 H=2 R=538/924 modules=0 orbits=0 classes=1 ms=11310
+affine p=13 n=4 H=2 R=539/924 modules=0 orbits=0 classes=1 ms=11314
+affine p=13 n=4 H=2 R=540/924 modules=0 orbits=0 classes=1 ms=11318
+affine p=13 n=4 H=2 R=541/924 modules=0 orbits=0 classes=1 ms=11321
+affine p=13 n=4 H=2 R=542/924 modules=0 orbits=0 classes=1 ms=11331
+affine p=13 n=4 H=2 R=543/924 modules=0 orbits=0 classes=1 ms=11335
+affine p=13 n=4 H=2 R=544/924 modules=0 orbits=0 classes=1 ms=11339
+affine p=13 n=4 H=2 R=545/924 modules=0 orbits=0 classes=1 ms=11342
+affine p=13 n=4 H=2 R=546/924 modules=0 orbits=0 classes=1 ms=11346
+affine p=13 n=4 H=2 R=547/924 modules=0 orbits=0 classes=1 ms=11350
+affine p=13 n=4 H=2 R=548/924 modules=0 orbits=0 classes=1 ms=11354
+affine p=13 n=4 H=2 R=549/924 modules=0 orbits=0 classes=1 ms=11358
+affine p=13 n=4 H=2 R=550/924 modules=2 orbits=1 classes=1 ms=11372
+affine p=13 n=4 H=2 R=551/924 modules=0 orbits=0 classes=1 ms=11376
+affine p=13 n=4 H=2 R=552/924 modules=2 orbits=1 classes=1 ms=11391
+affine p=13 n=4 H=2 R=553/924 modules=0 orbits=0 classes=1 ms=11394
+affine p=13 n=4 H=2 R=554/924 modules=0 orbits=0 classes=1 ms=11402
+affine p=13 n=4 H=2 R=555/924 modules=0 orbits=0 classes=1 ms=11406
+affine p=13 n=4 H=2 R=556/924 modules=2 orbits=1 classes=1 ms=11422
+affine p=13 n=4 H=2 R=557/924 modules=0 orbits=0 classes=1 ms=11425
+affine p=13 n=4 H=2 R=558/924 modules=0 orbits=0 classes=1 ms=11430
+affine p=13 n=4 H=2 R=559/924 modules=0 orbits=0 classes=1 ms=11434
+affine p=13 n=4 H=2 R=560/924 modules=0 orbits=0 classes=1 ms=11437
+affine p=13 n=4 H=2 R=561/924 modules=0 orbits=0 classes=1 ms=11442
+affine p=13 n=4 H=2 R=562/924 modules=0 orbits=0 classes=1 ms=11446
+affine p=13 n=4 H=2 R=563/924 modules=0 orbits=0 classes=1 ms=11450
+affine p=13 n=4 H=2 R=564/924 modules=0 orbits=0 classes=1 ms=11454
+affine p=13 n=4 H=2 R=565/924 modules=0 orbits=0 classes=1 ms=11457
+affine p=13 n=4 H=2 R=566/924 modules=0 orbits=0 classes=1 ms=11461
+affine p=13 n=4 H=2 R=567/924 modules=0 orbits=0 classes=1 ms=11465
+affine p=13 n=4 H=2 R=568/924 modules=0 orbits=0 classes=1 ms=11474
+affine p=13 n=4 H=2 R=569/924 modules=0 orbits=0 classes=1 ms=11478
+affine p=13 n=4 H=2 R=570/924 modules=0 orbits=0 classes=1 ms=11483
+affine p=13 n=4 H=2 R=571/924 modules=0 orbits=0 classes=1 ms=11487
+affine p=13 n=4 H=2 R=572/924 modules=0 orbits=0 classes=1 ms=11491
+affine p=13 n=4 H=2 R=573/924 modules=0 orbits=0 classes=1 ms=11494
+affine p=13 n=4 H=2 R=574/924 modules=0 orbits=0 classes=1 ms=11498
+affine p=13 n=4 H=2 R=575/924 modules=0 orbits=0 classes=1 ms=11502
+affine p=13 n=4 H=2 R=576/924 modules=0 orbits=0 classes=1 ms=11506
+affine p=13 n=4 H=2 R=577/924 modules=0 orbits=0 classes=1 ms=11510
+affine p=13 n=4 H=2 R=578/924 modules=0 orbits=0 classes=1 ms=11514
+affine p=13 n=4 H=2 R=579/924 modules=0 orbits=0 classes=1 ms=11518
+affine p=13 n=4 H=2 R=580/924 modules=0 orbits=0 classes=1 ms=11523
+affine p=13 n=4 H=2 R=581/924 modules=0 orbits=0 classes=1 ms=11527
+affine p=13 n=4 H=2 R=582/924 modules=0 orbits=0 classes=1 ms=11531
+affine p=13 n=4 H=2 R=583/924 modules=0 orbits=0 classes=1 ms=11540
+affine p=13 n=4 H=2 R=584/924 modules=0 orbits=0 classes=1 ms=11544
+affine p=13 n=4 H=2 R=585/924 modules=0 orbits=0 classes=1 ms=11548
+affine p=13 n=4 H=2 R=586/924 modules=0 orbits=0 classes=1 ms=11552
+affine p=13 n=4 H=2 R=587/924 modules=0 orbits=0 classes=1 ms=11556
+affine p=13 n=4 H=2 R=588/924 modules=0 orbits=0 classes=1 ms=11560
+affine p=13 n=4 H=2 R=589/924 modules=0 orbits=0 classes=1 ms=11564
+affine p=13 n=4 H=2 R=590/924 modules=0 orbits=0 classes=1 ms=11568
+affine p=13 n=4 H=2 R=591/924 modules=0 orbits=0 classes=1 ms=11572
+affine p=13 n=4 H=2 R=592/924 modules=0 orbits=0 classes=1 ms=11575
+affine p=13 n=4 H=2 R=593/924 modules=0 orbits=0 classes=1 ms=11579
+affine p=13 n=4 H=2 R=594/924 modules=0 orbits=0 classes=1 ms=11583
+affine p=13 n=4 H=2 R=595/924 modules=0 orbits=0 classes=1 ms=11586
+affine p=13 n=4 H=2 R=596/924 modules=0 orbits=0 classes=1 ms=11590
+affine p=13 n=4 H=2 R=597/924 modules=0 orbits=0 classes=1 ms=11593
+affine p=13 n=4 H=2 R=598/924 modules=0 orbits=0 classes=1 ms=11596
+affine p=13 n=4 H=2 R=599/924 modules=0 orbits=0 classes=1 ms=11604
+affine p=13 n=4 H=2 R=600/924 modules=0 orbits=0 classes=1 ms=11607
+affine p=13 n=4 H=2 R=601/924 modules=0 orbits=0 classes=1 ms=11610
+affine p=13 n=4 H=2 R=602/924 modules=0 orbits=0 classes=1 ms=11613
+affine p=13 n=4 H=2 R=603/924 modules=0 orbits=0 classes=1 ms=11617
+affine p=13 n=4 H=2 R=604/924 modules=0 orbits=0 classes=1 ms=11621
+affine p=13 n=4 H=2 R=605/924 modules=0 orbits=0 classes=1 ms=11625
+affine p=13 n=4 H=2 R=606/924 modules=0 orbits=0 classes=1 ms=11628
+affine p=13 n=4 H=2 R=607/924 modules=0 orbits=0 classes=1 ms=11632
+affine p=13 n=4 H=2 R=608/924 modules=0 orbits=0 classes=1 ms=11636
+affine p=13 n=4 H=2 R=609/924 modules=0 orbits=0 classes=1 ms=11639
+affine p=13 n=4 H=2 R=610/924 modules=0 orbits=0 classes=1 ms=11643
+affine p=13 n=4 H=2 R=611/924 modules=0 orbits=0 classes=1 ms=11647
+affine p=13 n=4 H=2 R=612/924 modules=0 orbits=0 classes=1 ms=11651
+affine p=13 n=4 H=2 R=613/924 modules=0 orbits=0 classes=1 ms=11655
+affine p=13 n=4 H=2 R=614/924 modules=0 orbits=0 classes=1 ms=11659
+affine p=13 n=4 H=2 R=615/924 modules=0 orbits=0 classes=1 ms=11663
+affine p=13 n=4 H=2 R=616/924 modules=0 orbits=0 classes=1 ms=11672
+affine p=13 n=4 H=2 R=617/924 modules=0 orbits=0 classes=1 ms=11676
+affine p=13 n=4 H=2 R=618/924 modules=0 orbits=0 classes=1 ms=11680
+affine p=13 n=4 H=2 R=619/924 modules=0 orbits=0 classes=1 ms=11684
+affine p=13 n=4 H=2 R=620/924 modules=0 orbits=0 classes=1 ms=11688
+affine p=13 n=4 H=2 R=621/924 modules=0 orbits=0 classes=1 ms=11691
+affine p=13 n=4 H=2 R=622/924 modules=0 orbits=0 classes=1 ms=11695
+affine p=13 n=4 H=2 R=623/924 modules=0 orbits=0 classes=1 ms=11699
+affine p=13 n=4 H=2 R=624/924 modules=0 orbits=0 classes=1 ms=11703
+affine p=13 n=4 H=2 R=625/924 modules=0 orbits=0 classes=1 ms=11706
+affine p=13 n=4 H=2 R=626/924 modules=0 orbits=0 classes=1 ms=11710
+affine p=13 n=4 H=2 R=627/924 modules=0 orbits=0 classes=1 ms=11714
+affine p=13 n=4 H=2 R=628/924 modules=0 orbits=0 classes=1 ms=11718
+affine p=13 n=4 H=2 R=629/924 modules=0 orbits=0 classes=1 ms=11721
+affine p=13 n=4 H=2 R=630/924 modules=0 orbits=0 classes=1 ms=11725
+affine p=13 n=4 H=2 R=631/924 modules=0 orbits=0 classes=1 ms=11734
+affine p=13 n=4 H=2 R=632/924 modules=0 orbits=0 classes=1 ms=11738
+affine p=13 n=4 H=2 R=633/924 modules=0 orbits=0 classes=1 ms=11742
+affine p=13 n=4 H=2 R=634/924 modules=0 orbits=0 classes=1 ms=11745
+affine p=13 n=4 H=2 R=635/924 modules=0 orbits=0 classes=1 ms=11749
+affine p=13 n=4 H=2 R=636/924 modules=0 orbits=0 classes=1 ms=11752
+affine p=13 n=4 H=2 R=637/924 modules=0 orbits=0 classes=1 ms=11756
+affine p=13 n=4 H=2 R=638/924 modules=0 orbits=0 classes=1 ms=11760
+affine p=13 n=4 H=2 R=639/924 modules=0 orbits=0 classes=1 ms=11763
+affine p=13 n=4 H=2 R=640/924 modules=0 orbits=0 classes=1 ms=11767
+affine p=13 n=4 H=2 R=641/924 modules=0 orbits=0 classes=1 ms=11771
+affine p=13 n=4 H=2 R=642/924 modules=0 orbits=0 classes=1 ms=11774
+affine p=13 n=4 H=2 R=643/924 modules=0 orbits=0 classes=1 ms=11778
+affine p=13 n=4 H=2 R=644/924 modules=0 orbits=0 classes=1 ms=11782
+affine p=13 n=4 H=2 R=645/924 modules=0 orbits=0 classes=1 ms=11786
+affine p=13 n=4 H=2 R=646/924 modules=0 orbits=0 classes=1 ms=11791
+affine p=13 n=4 H=2 R=647/924 modules=0 orbits=0 classes=1 ms=11800
+affine p=13 n=4 H=2 R=648/924 modules=0 orbits=0 classes=1 ms=11804
+affine p=13 n=4 H=2 R=649/924 modules=0 orbits=0 classes=1 ms=11808
+affine p=13 n=4 H=2 R=650/924 modules=0 orbits=0 classes=1 ms=11812
+affine p=13 n=4 H=2 R=651/924 modules=0 orbits=0 classes=1 ms=11815
+affine p=13 n=4 H=2 R=652/924 modules=2 orbits=1 classes=1 ms=11829
+affine p=13 n=4 H=2 R=653/924 modules=2 orbits=1 classes=1 ms=11843
+affine p=13 n=4 H=2 R=654/924 modules=0 orbits=0 classes=1 ms=11846
+affine p=13 n=4 H=2 R=655/924 modules=2 orbits=1 classes=1 ms=11860
+affine p=13 n=4 H=2 R=656/924 modules=2 orbits=1 classes=1 ms=11880
+affine p=13 n=4 H=2 R=657/924 modules=0 orbits=0 classes=1 ms=11883
+affine p=13 n=4 H=2 R=658/924 modules=2 orbits=1 classes=1 ms=11896
+affine p=13 n=4 H=2 R=659/924 modules=2 orbits=1 classes=1 ms=11910
+affine p=13 n=4 H=2 R=660/924 modules=0 orbits=0 classes=1 ms=11913
+affine p=13 n=4 H=2 R=661/924 modules=0 orbits=0 classes=1 ms=11917
+affine p=13 n=4 H=2 R=662/924 modules=2 orbits=1 classes=1 ms=11931
+affine p=13 n=4 H=2 R=663/924 modules=0 orbits=0 classes=1 ms=11939
+affine p=13 n=4 H=2 R=664/924 modules=0 orbits=0 classes=1 ms=11943
+affine p=13 n=4 H=2 R=665/924 modules=0 orbits=0 classes=1 ms=11947
+affine p=13 n=4 H=2 R=666/924 modules=0 orbits=0 classes=1 ms=11950
+affine p=13 n=4 H=2 R=667/924 modules=0 orbits=0 classes=1 ms=11953
+affine p=13 n=4 H=2 R=668/924 modules=0 orbits=0 classes=1 ms=11957
+affine p=13 n=4 H=2 R=669/924 modules=0 orbits=0 classes=1 ms=11960
+affine p=13 n=4 H=2 R=670/924 modules=0 orbits=0 classes=1 ms=11964
+affine p=13 n=4 H=2 R=671/924 modules=0 orbits=0 classes=1 ms=11967
+affine p=13 n=4 H=2 R=672/924 modules=2 orbits=1 classes=1 ms=11982
+affine p=13 n=4 H=2 R=673/924 modules=2 orbits=1 classes=1 ms=11997
+affine p=13 n=4 H=2 R=674/924 modules=2 orbits=1 classes=1 ms=12018
+affine p=13 n=4 H=2 R=675/924 modules=2 orbits=1 classes=1 ms=12033
+affine p=13 n=4 H=2 R=676/924 modules=2 orbits=1 classes=1 ms=12048
+affine p=13 n=4 H=2 R=677/924 modules=2 orbits=1 classes=1 ms=12063
+affine p=13 n=4 H=2 R=678/924 modules=2 orbits=2 classes=1 ms=12087
+affine p=13 n=4 H=2 R=679/924 modules=0 orbits=0 classes=1 ms=12091
+affine p=13 n=4 H=2 R=680/924 modules=0 orbits=0 classes=1 ms=12095
+affine p=13 n=4 H=2 R=681/924 modules=0 orbits=0 classes=1 ms=12099
+affine p=13 n=4 H=2 R=682/924 modules=0 orbits=0 classes=1 ms=12103
+affine p=13 n=4 H=2 R=683/924 modules=0 orbits=0 classes=1 ms=12107
+affine p=13 n=4 H=2 R=684/924 modules=0 orbits=0 classes=1 ms=12111
+affine p=13 n=4 H=2 R=685/924 modules=0 orbits=0 classes=1 ms=12115
+affine p=13 n=4 H=2 R=686/924 modules=0 orbits=0 classes=1 ms=12119
+affine p=13 n=4 H=2 R=687/924 modules=0 orbits=0 classes=1 ms=12123
+affine p=13 n=4 H=2 R=688/924 modules=0 orbits=0 classes=1 ms=12126
+affine p=13 n=4 H=2 R=689/924 modules=0 orbits=0 classes=1 ms=12130
+affine p=13 n=4 H=2 R=690/924 modules=0 orbits=0 classes=1 ms=12134
+affine p=13 n=4 H=2 R=691/924 modules=0 orbits=0 classes=1 ms=12138
+affine p=13 n=4 H=2 R=692/924 modules=0 orbits=0 classes=1 ms=12147
+affine p=13 n=4 H=2 R=693/924 modules=0 orbits=0 classes=1 ms=12150
+affine p=13 n=4 H=2 R=694/924 modules=0 orbits=0 classes=1 ms=12154
+affine p=13 n=4 H=2 R=695/924 modules=0 orbits=0 classes=1 ms=12157
+affine p=13 n=4 H=2 R=696/924 modules=0 orbits=0 classes=1 ms=12161
+affine p=13 n=4 H=2 R=697/924 modules=0 orbits=0 classes=1 ms=12165
+affine p=13 n=4 H=2 R=698/924 modules=0 orbits=0 classes=1 ms=12168
+affine p=13 n=4 H=2 R=699/924 modules=0 orbits=0 classes=1 ms=12172
+affine p=13 n=4 H=2 R=700/924 modules=0 orbits=0 classes=1 ms=12175
+affine p=13 n=4 H=2 R=701/924 modules=0 orbits=0 classes=1 ms=12179
+affine p=13 n=4 H=2 R=702/924 modules=0 orbits=0 classes=1 ms=12182
+affine p=13 n=4 H=2 R=703/924 modules=0 orbits=0 classes=1 ms=12186
+affine p=13 n=4 H=2 R=704/924 modules=0 orbits=0 classes=1 ms=12190
+affine p=13 n=4 H=2 R=705/924 modules=0 orbits=0 classes=1 ms=12194
+affine p=13 n=4 H=2 R=706/924 modules=0 orbits=0 classes=1 ms=12197
+affine p=13 n=4 H=2 R=707/924 modules=0 orbits=0 classes=1 ms=12201
+affine p=13 n=4 H=2 R=708/924 modules=0 orbits=0 classes=1 ms=12210
+affine p=13 n=4 H=2 R=709/924 modules=0 orbits=0 classes=1 ms=12213
+affine p=13 n=4 H=2 R=710/924 modules=0 orbits=0 classes=1 ms=12217
+affine p=13 n=4 H=2 R=711/924 modules=0 orbits=0 classes=1 ms=12221
+affine p=13 n=4 H=2 R=712/924 modules=0 orbits=0 classes=1 ms=12224
+affine p=13 n=4 H=2 R=713/924 modules=0 orbits=0 classes=1 ms=12228
+affine p=13 n=4 H=2 R=714/924 modules=0 orbits=0 classes=1 ms=12232
+affine p=13 n=4 H=2 R=715/924 modules=0 orbits=0 classes=1 ms=12235
+affine p=13 n=4 H=2 R=716/924 modules=0 orbits=0 classes=1 ms=12238
+affine p=13 n=4 H=2 R=717/924 modules=0 orbits=0 classes=1 ms=12242
+affine p=13 n=4 H=2 R=718/924 modules=0 orbits=0 classes=1 ms=12245
+affine p=13 n=4 H=2 R=719/924 modules=0 orbits=0 classes=1 ms=12248
+affine p=13 n=4 H=2 R=720/924 modules=0 orbits=0 classes=1 ms=12251
+affine p=13 n=4 H=2 R=721/924 modules=0 orbits=0 classes=1 ms=12254
+affine p=13 n=4 H=2 R=722/924 modules=0 orbits=0 classes=1 ms=12257
+affine p=13 n=4 H=2 R=723/924 modules=0 orbits=0 classes=1 ms=12260
+affine p=13 n=4 H=2 R=724/924 modules=0 orbits=0 classes=1 ms=12263
+affine p=13 n=4 H=2 R=725/924 modules=0 orbits=0 classes=1 ms=12271
+affine p=13 n=4 H=2 R=726/924 modules=0 orbits=0 classes=1 ms=12274
+affine p=13 n=4 H=2 R=727/924 modules=0 orbits=0 classes=1 ms=12277
+affine p=13 n=4 H=2 R=728/924 modules=0 orbits=0 classes=1 ms=12280
+affine p=13 n=4 H=2 R=729/924 modules=0 orbits=0 classes=1 ms=12283
+affine p=13 n=4 H=2 R=730/924 modules=0 orbits=0 classes=1 ms=12286
+affine p=13 n=4 H=2 R=731/924 modules=0 orbits=0 classes=1 ms=12289
+affine p=13 n=4 H=2 R=732/924 modules=0 orbits=0 classes=1 ms=12292
+affine p=13 n=4 H=2 R=733/924 modules=0 orbits=0 classes=1 ms=12296
+affine p=13 n=4 H=2 R=734/924 modules=0 orbits=0 classes=1 ms=12299
+affine p=13 n=4 H=2 R=735/924 modules=0 orbits=0 classes=1 ms=12302
+affine p=13 n=4 H=2 R=736/924 modules=0 orbits=0 classes=1 ms=12305
+affine p=13 n=4 H=2 R=737/924 modules=0 orbits=0 classes=1 ms=12308
+affine p=13 n=4 H=2 R=738/924 modules=0 orbits=0 classes=1 ms=12312
+affine p=13 n=4 H=2 R=739/924 modules=0 orbits=0 classes=1 ms=12315
+affine p=13 n=4 H=2 R=740/924 modules=0 orbits=0 classes=1 ms=12318
+affine p=13 n=4 H=2 R=741/924 modules=0 orbits=0 classes=1 ms=12321
+affine p=13 n=4 H=2 R=742/924 modules=0 orbits=0 classes=1 ms=12325
+affine p=13 n=4 H=2 R=743/924 modules=0 orbits=0 classes=1 ms=12333
+affine p=13 n=4 H=2 R=744/924 modules=0 orbits=0 classes=1 ms=12337
+affine p=13 n=4 H=2 R=745/924 modules=0 orbits=0 classes=1 ms=12342
+affine p=13 n=4 H=2 R=746/924 modules=0 orbits=0 classes=1 ms=12346
+affine p=13 n=4 H=2 R=747/924 modules=0 orbits=0 classes=1 ms=12350
+affine p=13 n=4 H=2 R=748/924 modules=0 orbits=0 classes=1 ms=12354
+affine p=13 n=4 H=2 R=749/924 modules=0 orbits=0 classes=1 ms=12358
+affine p=13 n=4 H=2 R=750/924 modules=0 orbits=0 classes=1 ms=12362
+affine p=13 n=4 H=2 R=751/924 modules=0 orbits=0 classes=1 ms=12367
+affine p=13 n=4 H=2 R=752/924 modules=0 orbits=0 classes=1 ms=12371
+affine p=13 n=4 H=2 R=753/924 modules=0 orbits=0 classes=1 ms=12374
+affine p=13 n=4 H=2 R=754/924 modules=0 orbits=0 classes=1 ms=12378
+affine p=13 n=4 H=2 R=755/924 modules=0 orbits=0 classes=1 ms=12382
+affine p=13 n=4 H=2 R=756/924 modules=0 orbits=0 classes=1 ms=12391
+affine p=13 n=4 H=2 R=757/924 modules=0 orbits=0 classes=1 ms=12395
+affine p=13 n=4 H=2 R=758/924 modules=0 orbits=0 classes=1 ms=12399
+affine p=13 n=4 H=2 R=759/924 modules=0 orbits=0 classes=1 ms=12403
+affine p=13 n=4 H=2 R=760/924 modules=0 orbits=0 classes=1 ms=12407
+affine p=13 n=4 H=2 R=761/924 modules=0 orbits=0 classes=1 ms=12411
+affine p=13 n=4 H=2 R=762/924 modules=0 orbits=0 classes=1 ms=12416
+affine p=13 n=4 H=2 R=763/924 modules=0 orbits=0 classes=1 ms=12420
+affine p=13 n=4 H=2 R=764/924 modules=0 orbits=0 classes=1 ms=12424
+affine p=13 n=4 H=2 R=765/924 modules=0 orbits=0 classes=1 ms=12428
+affine p=13 n=4 H=2 R=766/924 modules=0 orbits=0 classes=1 ms=12432
+affine p=13 n=4 H=2 R=767/924 modules=0 orbits=0 classes=1 ms=12436
+affine p=13 n=4 H=2 R=768/924 modules=0 orbits=0 classes=1 ms=12440
+affine p=13 n=4 H=2 R=769/924 modules=0 orbits=0 classes=1 ms=12449
+affine p=13 n=4 H=2 R=770/924 modules=0 orbits=0 classes=1 ms=12453
+affine p=13 n=4 H=2 R=771/924 modules=0 orbits=0 classes=1 ms=12458
+affine p=13 n=4 H=2 R=772/924 modules=0 orbits=0 classes=1 ms=12462
+affine p=13 n=4 H=2 R=773/924 modules=0 orbits=0 classes=1 ms=12466
+affine p=13 n=4 H=2 R=774/924 modules=0 orbits=0 classes=1 ms=12470
+affine p=13 n=4 H=2 R=775/924 modules=0 orbits=0 classes=1 ms=12474
+affine p=13 n=4 H=2 R=776/924 modules=0 orbits=0 classes=1 ms=12479
+affine p=13 n=4 H=2 R=777/924 modules=0 orbits=0 classes=1 ms=12482
+affine p=13 n=4 H=2 R=778/924 modules=0 orbits=0 classes=1 ms=12486
+affine p=13 n=4 H=2 R=779/924 modules=0 orbits=0 classes=1 ms=12490
+affine p=13 n=4 H=2 R=780/924 modules=0 orbits=0 classes=1 ms=12494
+affine p=13 n=4 H=2 R=781/924 modules=0 orbits=0 classes=1 ms=12498
+affine p=13 n=4 H=2 R=782/924 modules=0 orbits=0 classes=1 ms=12506
+affine p=13 n=4 H=2 R=783/924 modules=0 orbits=0 classes=1 ms=12510
+affine p=13 n=4 H=2 R=784/924 modules=0 orbits=0 classes=1 ms=12514
+affine p=13 n=4 H=2 R=785/924 modules=0 orbits=0 classes=1 ms=12518
+affine p=13 n=4 H=2 R=786/924 modules=0 orbits=0 classes=1 ms=12522
+affine p=13 n=4 H=2 R=787/924 modules=0 orbits=0 classes=1 ms=12525
+affine p=13 n=4 H=2 R=788/924 modules=0 orbits=0 classes=1 ms=12529
+affine p=13 n=4 H=2 R=789/924 modules=0 orbits=0 classes=1 ms=12533
+affine p=13 n=4 H=2 R=790/924 modules=0 orbits=0 classes=1 ms=12537
+affine p=13 n=4 H=2 R=791/924 modules=0 orbits=0 classes=1 ms=12541
+affine p=13 n=4 H=2 R=792/924 modules=0 orbits=0 classes=1 ms=12545
+affine p=13 n=4 H=2 R=793/924 modules=0 orbits=0 classes=1 ms=12549
+affine p=13 n=4 H=2 R=794/924 modules=0 orbits=0 classes=1 ms=12552
+affine p=13 n=4 H=2 R=795/924 modules=0 orbits=0 classes=1 ms=12556
+affine p=13 n=4 H=2 R=796/924 modules=0 orbits=0 classes=1 ms=12560
+affine p=13 n=4 H=2 R=797/924 modules=0 orbits=0 classes=1 ms=12568
+affine p=13 n=4 H=2 R=798/924 modules=0 orbits=0 classes=1 ms=12571
+affine p=13 n=4 H=2 R=799/924 modules=0 orbits=0 classes=1 ms=12575
+affine p=13 n=4 H=2 R=800/924 modules=0 orbits=0 classes=1 ms=12579
+affine p=13 n=4 H=2 R=801/924 modules=0 orbits=0 classes=1 ms=12582
+affine p=13 n=4 H=2 R=802/924 modules=0 orbits=0 classes=1 ms=12586
+affine p=13 n=4 H=2 R=803/924 modules=0 orbits=0 classes=1 ms=12589
+affine p=13 n=4 H=2 R=804/924 modules=0 orbits=0 classes=1 ms=12593
+affine p=13 n=4 H=2 R=805/924 modules=0 orbits=0 classes=1 ms=12596
+affine p=13 n=4 H=2 R=806/924 modules=0 orbits=0 classes=1 ms=12600
+affine p=13 n=4 H=2 R=807/924 modules=0 orbits=0 classes=1 ms=12603
+affine p=13 n=4 H=2 R=808/924 modules=0 orbits=0 classes=1 ms=12607
+affine p=13 n=4 H=2 R=809/924 modules=2 orbits=1 classes=1 ms=12621
+affine p=13 n=4 H=2 R=810/924 modules=2 orbits=1 classes=1 ms=12640
+affine p=13 n=4 H=2 R=811/924 modules=0 orbits=0 classes=1 ms=12643
+affine p=13 n=4 H=2 R=812/924 modules=2 orbits=1 classes=1 ms=12658
+affine p=13 n=4 H=2 R=813/924 modules=0 orbits=0 classes=1 ms=12661
+affine p=13 n=4 H=2 R=814/924 modules=0 orbits=0 classes=1 ms=12665
+affine p=13 n=4 H=2 R=815/924 modules=2 orbits=1 classes=1 ms=12679
+affine p=13 n=4 H=2 R=816/924 modules=2 orbits=1 classes=1 ms=12698
+affine p=13 n=4 H=2 R=817/924 modules=0 orbits=0 classes=1 ms=12701
+affine p=13 n=4 H=2 R=818/924 modules=0 orbits=0 classes=1 ms=12705
+affine p=13 n=4 H=2 R=819/924 modules=2 orbits=1 classes=1 ms=12719
+affine p=13 n=4 H=2 R=820/924 modules=0 orbits=0 classes=1 ms=12723
+affine p=13 n=4 H=2 R=821/924 modules=0 orbits=0 classes=1 ms=12726
+affine p=13 n=4 H=2 R=822/924 modules=0 orbits=0 classes=1 ms=12729
+affine p=13 n=4 H=2 R=823/924 modules=0 orbits=0 classes=1 ms=12732
+affine p=13 n=4 H=2 R=824/924 modules=0 orbits=0 classes=1 ms=12735
+affine p=13 n=4 H=2 R=825/924 modules=0 orbits=0 classes=1 ms=12738
+affine p=13 n=4 H=2 R=826/924 modules=0 orbits=0 classes=1 ms=12741
+affine p=13 n=4 H=2 R=827/924 modules=0 orbits=0 classes=1 ms=12744
+affine p=13 n=4 H=2 R=828/924 modules=0 orbits=0 classes=1 ms=12751
+affine p=13 n=4 H=2 R=829/924 modules=0 orbits=0 classes=1 ms=12755
+affine p=13 n=4 H=2 R=830/924 modules=0 orbits=0 classes=1 ms=12759
+affine p=13 n=4 H=2 R=831/924 modules=0 orbits=0 classes=1 ms=12762
+affine p=13 n=4 H=2 R=832/924 modules=0 orbits=0 classes=1 ms=12765
+affine p=13 n=4 H=2 R=833/924 modules=0 orbits=0 classes=1 ms=12769
+affine p=13 n=4 H=2 R=834/924 modules=0 orbits=0 classes=1 ms=12772
+affine p=13 n=4 H=2 R=835/924 modules=0 orbits=0 classes=1 ms=12775
+affine p=13 n=4 H=2 R=836/924 modules=0 orbits=0 classes=1 ms=12779
+affine p=13 n=4 H=2 R=837/924 modules=0 orbits=0 classes=1 ms=12782
+affine p=13 n=4 H=2 R=838/924 modules=0 orbits=0 classes=1 ms=12785
+affine p=13 n=4 H=2 R=839/924 modules=0 orbits=0 classes=1 ms=12789
+affine p=13 n=4 H=2 R=840/924 modules=0 orbits=0 classes=1 ms=12792
+affine p=13 n=4 H=2 R=841/924 modules=0 orbits=0 classes=1 ms=12795
+affine p=13 n=4 H=2 R=842/924 modules=0 orbits=0 classes=1 ms=12799
+affine p=13 n=4 H=2 R=843/924 modules=0 orbits=0 classes=1 ms=12802
+affine p=13 n=4 H=2 R=844/924 modules=0 orbits=0 classes=1 ms=12810
+affine p=13 n=4 H=2 R=845/924 modules=0 orbits=0 classes=1 ms=12813
+affine p=13 n=4 H=2 R=846/924 modules=0 orbits=0 classes=1 ms=12816
+affine p=13 n=4 H=2 R=847/924 modules=0 orbits=0 classes=1 ms=12819
+affine p=13 n=4 H=2 R=848/924 modules=0 orbits=0 classes=1 ms=12823
+affine p=13 n=4 H=2 R=849/924 modules=2 orbits=1 classes=1 ms=12838
+affine p=13 n=4 H=2 R=850/924 modules=2 orbits=1 classes=1 ms=12854
+affine p=13 n=4 H=2 R=851/924 modules=2 orbits=1 classes=1 ms=12873
+affine p=13 n=4 H=2 R=852/924 modules=2 orbits=1 classes=1 ms=12888
+affine p=13 n=4 H=2 R=853/924 modules=0 orbits=0 classes=1 ms=12891
+affine p=13 n=4 H=2 R=854/924 modules=0 orbits=0 classes=1 ms=12894
+affine p=13 n=4 H=2 R=855/924 modules=2 orbits=1 classes=1 ms=12908
+affine p=13 n=4 H=2 R=856/924 modules=2 orbits=1 classes=1 ms=12923
+affine p=13 n=4 H=2 R=857/924 modules=0 orbits=0 classes=1 ms=12926
+affine p=13 n=4 H=2 R=858/924 modules=0 orbits=0 classes=1 ms=12930
+affine p=13 n=4 H=2 R=859/924 modules=2 orbits=1 classes=1 ms=12950
+affine p=13 n=4 H=2 R=860/924 modules=0 orbits=0 classes=1 ms=12953
+affine p=13 n=4 H=2 R=861/924 modules=0 orbits=0 classes=1 ms=12956
+affine p=13 n=4 H=2 R=862/924 modules=0 orbits=0 classes=1 ms=12959
+affine p=13 n=4 H=2 R=863/924 modules=0 orbits=0 classes=1 ms=12963
+affine p=13 n=4 H=2 R=864/924 modules=0 orbits=0 classes=1 ms=12966
+affine p=13 n=4 H=2 R=865/924 modules=0 orbits=0 classes=1 ms=12969
+affine p=13 n=4 H=2 R=866/924 modules=0 orbits=0 classes=1 ms=12972
+affine p=13 n=4 H=2 R=867/924 modules=2 orbits=1 classes=1 ms=12987
+affine p=13 n=4 H=2 R=868/924 modules=2 orbits=1 classes=1 ms=13008
+affine p=13 n=4 H=2 R=869/924 modules=14 orbits=3 classes=2 ms=13034
+affine p=13 n=4 H=2 R=870/924 modules=14 orbits=2 classes=2 ms=13051
+affine p=13 n=4 H=2 R=871/924 modules=2 orbits=1 classes=1 ms=13069
+affine p=13 n=4 H=2 R=872/924 modules=14 orbits=3 classes=3 ms=13088
+affine p=13 n=4 H=2 R=873/924 modules=2 orbits=1 classes=1 ms=13101
+affine p=13 n=4 H=2 R=874/924 modules=2 orbits=1 classes=1 ms=13116
+affine p=13 n=4 H=2 R=875/924 modules=0 orbits=0 classes=1 ms=13118
+affine p=13 n=4 H=2 R=876/924 modules=2 orbits=1 classes=1 ms=13136
+affine p=13 n=4 H=2 R=877/924 modules=2 orbits=1 classes=1 ms=13149
+affine p=13 n=4 H=2 R=878/924 modules=0 orbits=0 classes=1 ms=13153
+affine p=13 n=4 H=2 R=879/924 modules=2 orbits=1 classes=1 ms=13166
+affine p=13 n=4 H=2 R=880/924 modules=2 orbits=1 classes=1 ms=13180
+affine p=13 n=4 H=2 R=881/924 modules=0 orbits=0 classes=1 ms=13183
+affine p=13 n=4 H=2 R=882/924 modules=2 orbits=1 classes=1 ms=13201
+affine p=13 n=4 H=2 R=883/924 modules=0 orbits=0 classes=1 ms=13204
+affine p=13 n=4 H=2 R=884/924 modules=0 orbits=0 classes=1 ms=13207
+affine p=13 n=4 H=2 R=885/924 modules=2 orbits=1 classes=1 ms=13216
+affine p=13 n=4 H=2 R=886/924 modules=2 orbits=1 classes=1 ms=13229
+affine p=13 n=4 H=2 R=887/924 modules=0 orbits=0 classes=1 ms=13232
+affine p=13 n=4 H=2 R=888/924 modules=0 orbits=0 classes=1 ms=13234
+affine p=13 n=4 H=2 R=889/924 modules=2 orbits=1 classes=1 ms=13252
+affine p=13 n=4 H=2 R=890/924 modules=0 orbits=0 classes=1 ms=13254
+affine p=13 n=4 H=2 R=891/924 modules=0 orbits=0 classes=1 ms=13257
+affine p=13 n=4 H=2 R=892/924 modules=0 orbits=0 classes=1 ms=13259
+affine p=13 n=4 H=2 R=893/924 modules=0 orbits=0 classes=1 ms=13262
+affine p=13 n=4 H=2 R=894/924 modules=0 orbits=0 classes=1 ms=13264
+affine p=13 n=4 H=2 R=895/924 modules=0 orbits=0 classes=1 ms=13267
+affine p=13 n=4 H=2 R=896/924 modules=0 orbits=0 classes=1 ms=13269
+affine p=13 n=4 H=2 R=897/924 modules=0 orbits=0 classes=1 ms=13271
+affine p=13 n=4 H=2 R=898/924 modules=0 orbits=0 classes=1 ms=13274
+affine p=13 n=4 H=2 R=899/924 modules=14 orbits=3 classes=2 ms=13300
+affine p=13 n=4 H=2 R=900/924 modules=14 orbits=3 classes=2 ms=13325
+affine p=13 n=4 H=2 R=901/924 modules=14 orbits=4 classes=2 ms=13354
+affine p=13 n=4 H=2 R=902/924 modules=14 orbits=2 classes=2 ms=13375
+affine p=13 n=4 H=2 R=903/924 modules=2 orbits=1 classes=1 ms=13389
+affine p=13 n=4 H=2 R=904/924 modules=2 orbits=1 classes=1 ms=13402
+affine p=13 n=4 H=2 R=905/924 modules=2 orbits=1 classes=1 ms=13416
+affine p=13 n=4 H=2 R=906/924 modules=2 orbits=1 classes=1 ms=13431
+affine p=13 n=4 H=2 R=907/924 modules=2 orbits=1 classes=1 ms=13450
+affine p=13 n=4 H=2 R=908/924 modules=2 orbits=1 classes=1 ms=13464
+affine p=13 n=4 H=2 R=909/924 modules=14 orbits=3 classes=2 ms=13490
+affine p=13 n=4 H=2 R=910/924 modules=14 orbits=2 classes=2 ms=13511
+affine p=13 n=4 H=2 R=911/924 modules=2 orbits=1 classes=1 ms=13520
+affine p=13 n=4 H=2 R=912/924 modules=14 orbits=3 classes=3 ms=13540
+affine p=13 n=4 H=2 R=913/924 modules=2 orbits=1 classes=1 ms=13554
+affine p=13 n=4 H=2 R=914/924 modules=2 orbits=1 classes=1 ms=13572
+affine p=13 n=4 H=2 R=915/924 modules=0 orbits=0 classes=1 ms=13575
+affine p=13 n=4 H=2 R=916/924 modules=0 orbits=0 classes=1 ms=13577
+affine p=13 n=4 H=2 R=917/924 modules=2 orbits=1 classes=1 ms=13591
+affine p=13 n=4 H=2 R=918/924 modules=0 orbits=0 classes=1 ms=13594
+affine p=13 n=4 H=2 R=919/924 modules=14 orbits=6 classes=3 ms=13635
+affine p=13 n=4 H=2 R=920/924 modules=2 orbits=2 classes=1 ms=13652
+affine p=13 n=4 H=2 R=921/924 modules=14 orbits=3 classes=2 ms=13681
+affine p=13 n=4 H=2 R=922/924 modules=14 orbits=3 classes=2 ms=13705
+affine p=13 n=4 H=2 R=923/924 modules=14 orbits=4 classes=2 ms=13737
+affine p=13 n=4 H=2 R=924/924 modules=14 orbits=2 classes=2 ms=13760
+AFFINE DONE p=13 n=4 H=2 classes=944 ms=13877
+simple-trivial m=13 n=4 S=7 H=2 classes=1
+simple m=13 n=4 S=8 H=2 classes=10 stats=
+[ [ 4, 7, 5, 10, 10 ], [ 2, 3, 3, 6, 0 ], [ 1, 2, 2, 3, 0 ] ] ms=2270
+FQ DONE

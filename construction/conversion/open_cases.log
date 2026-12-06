@@ -1,12 +1,11 @@
-50 3115 size 62208000000 minimal false by witness ms=2534
+50 3115 size 62208000000 minimal false by witness ms=2534
 50 3116 size 4076863488000000 minimal false by witness ms=9056
 50 3221 size 62208000000 minimal false by witness ms=82
 50 3222 size 62208000000 minimal false by witness ms=50
 50 3223 size 62208000000 minimal false by witness ms=496
 50 3224 size 62208000000 minimal false by witness ms=164
 50 3225 size 62208000000 minimal false by witness ms=41
-50 3581 size 130117460659166655673270272000000 minimal false by witness ms=
-3478
+50 3581 size 130117460659166655673270272000000 minimal false by witness ms=3478
 50 10099 size 781250000 minimal false by maxsub ms=95
 50 10100 size 781250000 minimal false by maxsub ms=83
 50 10101 size 781250000 minimal false by maxsub ms=134
@@ -70,4 +69,3 @@
 50 15247 size 30233088000000 minimal false by maxsub ms=3552
 51 146 size 731794257 minimal true by maxsub ms=81
 51 229 size 7655588740228036608000 minimal false by witness ms=60
-EXIT 0

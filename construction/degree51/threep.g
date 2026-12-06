@@ -249,7 +249,7 @@ end;;
 
 #############################################################################
 ##
-##  All transitive groups of degree 3p. Distinctness is tested separately.
+##  All transitive groups of degree 3p. Distinctness: see distinct51.g.
 ##
 T3PAll:=function(p)
 local res,H,hi,l,g,i;

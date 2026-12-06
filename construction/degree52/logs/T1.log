@@ -1,0 +1,69 @@
+Syntax warning: Unbound global variable in lincompl.g:16
+  return T52LinComplGen(n,List(pres.gens,g->PermutationMat(g,n,GF(2))),
+         ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:57
+  d:=rec(h:=h,nh:=T52NormalizerSym(h,m),z:=T50Cycles(m,2));
+                  ^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:113
+    o:=T52AffineCoh(d.b,d.t,st,M,raw);
+       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in label.g:119
+  s:=T52AffineOrbit(o,o.lam(g2));
+     ^^^^^^^^^^^^^^
+two-block n=26 L=12 raw kernels=8
+two-block n=26 L=12 kernels=8 pairs=14 ms=791
+two-block n=26 L=14 raw kernels=4
+two-block n=26 L=14 kernels=4 pairs=6 ms=381
+two-block n=26 L=16 raw kernels=12
+two-block n=26 L=16 kernels=12 pairs=20 ms=914
+two-block n=26 L=18 raw kernels=20
+two-block n=26 L=18 kernels=20 pairs=42 ms=1592
+two-block n=26 L=20 raw kernels=10
+two-block n=26 L=20 kernels=10 pairs=18 ms=905
+two-block n=26 L=22 raw kernels=22
+two-block n=26 L=22 kernels=22 pairs=45 ms=1490
+two-block n=26 L=24 raw kernels=6
+two-block n=26 L=24 kernels=6 pairs=16 ms=681
+two-block n=26 L=26 raw kernels=14
+two-block n=26 L=26 kernels=14 pairs=41 ms=1451
+two-block n=26 L=28 raw kernels=16
+two-block n=26 L=28 kernels=16 pairs=29 ms=1648
+two-block n=26 L=30 raw kernels=19
+two-block n=26 L=30 kernels=19 pairs=46 ms=1676
+two-block n=26 L=32 raw kernels=32
+two-block n=26 L=32 kernels=32 pairs=56 ms=2058
+two-block n=26 L=34 raw kernels=23
+two-block n=26 L=34 kernels=23 pairs=50 ms=2115
+two-block n=26 L=36 raw kernels=11
+two-block n=26 L=36 kernels=11 pairs=29 ms=1430
+two-block n=26 L=38 raw kernels=33
+two-block n=26 L=38 kernels=33 pairs=73 ms=2318
+two-block n=26 L=41 raw kernels=16
+two-block n=26 L=41 kernels=16 pairs=40 ms=1729
+two-block n=26 L=43 raw kernels=116
+two-block n=26 L=43 kernels=116 pairs=261 ms=7361
+two-block n=26 L=45 raw kernels=40
+two-block n=26 L=45 kernels=40 pairs=119 ms=3401
+two-block n=26 L=49 raw kernels=3
+two-block n=26 L=49 kernels=3 pairs=4 ms=386
+two-block n=26 L=51 raw kernels=55
+two-block n=26 L=51 kernels=55 pairs=134 ms=4296
+two-block n=26 L=53 raw kernels=31
+two-block n=26 L=53 kernels=31 pairs=83 ms=3336
+two-block n=26 L=55 raw kernels=3
+two-block n=26 L=55 kernels=3 pairs=5 ms=752
+two-block n=26 L=57 raw kernels=3
+two-block n=26 L=57 kernels=3 pairs=5 ms=536
+two-block n=26 L=59 raw kernels=97
+two-block n=26 L=59 kernels=97 pairs=217 ms=6307
+two-block n=26 L=61 raw kernels=76
+two-block n=26 L=61 kernels=76 pairs=257 ms=8290
+two-block n=26 L=63 raw kernels=184
+two-block n=26 L=63 kernels=184 pairs=436 ms=16668
+two-block n=26 L=91 raw kernels=3
+two-block n=26 L=91 kernels=3 pairs=5 ms=30173
+two-block n=26 L=93 raw kernels=6
+two-block n=26 L=93 kernels=6 pairs=12 ms=49156
+two-block n=26 L=95 raw kernels=2
+two-block n=26 L=95 kernels=2 pairs=3 ms=3157
+T DONE
