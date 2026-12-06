@@ -1,8 +1,12 @@
 # Decides minimal transitivity for the groups that props.g left "open"
 # (order above 10^8, no proper transitive subgroup found by the fast tests).
-# Reads out/*_<deg>.g as written by props.g, writes open_cases_result.g:
+# Reads out/*_<deg>.g as written by props.g, writes CONV_OPEN (default
+# open_cases_result.g):
 # entries [degree, construction index, minimally transitive?].
 LoadPackage("transgrp");;
+# Degrees and output file; set them before reading this file for other degrees.
+if not IsBound(CONV_DEGREES) then CONV_DEGREES:=[49,50,51];fi;
+if not IsBound(CONV_OPEN) then CONV_OPEN:="open_cases_result.g";fi;
 OpenWitness:=function(g,n)
 local dom,b,B,K,M,p,q;
   dom:=[1..n];
@@ -33,7 +37,7 @@ local w,m;
   return [ForAll(m[2],h->not IsTransitive(h,[1..n])),"maxsub"];
 end;;
 res:=[];;
-for deg in [49,50,51] do
+for deg in CONV_DEGREES do
   recs:=[];
   for f in Filtered(DirectoryContents("out"),
         x->EndsWith(x,Concatenation("_",String(deg),".g"))) do
@@ -47,7 +51,7 @@ for deg in [49,50,51] do
     Add(res,[deg,r[1],d[1]]);
   od;
 od;
-out:=OutputTextFile("open_cases_result.g",false);; SetPrintFormattingStatus(out,false);;
+out:=OutputTextFile(CONV_OPEN,false);; SetPrintFormattingStatus(out,false);;
 AppendTo(out,"# [degree, construction index, minimally transitive?]\nreturn [\n");;
 for x in res do AppendTo(out,x,",\n"); od;; AppendTo(out,"];\n");; CloseStream(out);;
 QUIT;

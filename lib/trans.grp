@@ -270,10 +270,10 @@ if IsHPCGAP then
   od;
 fi;
 
-TRANSAVAILABLE:=BlistList([1..51],[2..7]);
+TRANSAVAILABLE:=BlistList([1..53],[2..7]);
 CallFuncList(function()
   local dir,fnam,tradeg;
-  for tradeg in [8..51] do
+  for tradeg in [8..53] do
     fnam:=Concatenation("trans",String(tradeg),".grp");
     if tradeg=32 then
       dir:= DirectoriesPackageLibrary( "transgrp", "dat32" );

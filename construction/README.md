@@ -1,8 +1,7 @@
-# Construction of the transitive groups of degrees 49, 50 and 51
+# Construction of the transitive groups of degrees 49 to 53
 
-This directory documents how the groups of degrees 49, 50 and 51 in
-`data/trans49*.grp`, `data/trans50*.grp` and `data/trans51*.grp` were
-obtained. It is not needed to use the library. The groups were computed
+This directory documents how the groups of degrees 49 to 53 in
+`data/trans49*.grp` to `data/trans53*.grp` were obtained. It is not needed to use the library. The groups were computed
 with GPT-6 Luna and Claude Opus 5.5 on the initiative of Stefanos Aivazidis.
 
 | Degree | Imprimitive | Primitive | Total |
@@ -10,6 +9,8 @@ with GPT-6 Luna and Claude Opus 5.5 on the initiative of Stefanos Aivazidis.
 | 49 | 505 | 40 | 545 |
 | 50 | 15518 | 9 | 15527 |
 | 51 | 243 | 2 | 245 |
+| 52 | 6516 | 3 | 6519 |
+| 53 | 0 | 8 | 8 |
 
 All computations used GAP 4.16.1 with TransGrp 3.6.5 and PrimGrp 4.0.3.
 
@@ -50,6 +51,17 @@ the group lies in `S_3 wr H` for a transitive group `H` of degree p.
 compares the results with the library: degrees 15, 21, 33 and 39 give
 104, 164, 162 and 306 groups, each in bijection with the library.
 
+## Degree 52
+
+See `degree52/README.md`. `degree52/run52.sh` constructs the groups in
+about 21 minutes on six cores.
+
+## Degree 53
+
+Since 53 is prime, the transitive groups are the primitive groups.
+`TransitiveGroup(53,i)` is `PrimitiveGroup(53,i)` with the generators of
+PrimGrp; both are ordered by size, and the eight orders are distinct.
+
 ## Further checks
 
 `checks/check18.g` runs the complete degree-50 pipeline for degree
@@ -67,20 +79,25 @@ classification. It also gives 545 groups.
 3-sets) and tests minimal transitivity. The answer "not minimal" is only
 given with a proper transitive subgroup as witness, the answer "minimal"
 only after checking all classes of maximal subgroups. Groups of order
-above 10^8 without a witness from the fast tests are left "open".
+above 10^8 without a witness from the fast tests are left "open". For
+degrees 52 and 53, `conversion/prep52.g` writes the input files.
 
-`conversion/open_cases.g` decides these open groups, 73 in total
-(69 of degree 50, 2 of degree 51). It first looks for a witness: for a
-block system with kernel K, the normalizer of a Sylow p-subgroup of K if
-the block size p is prime, and K together with Sylow subgroups for the
-primes dividing the number of blocks. Otherwise it checks all classes of
-maximal subgroups. Result and log are `open_cases_result.g` and
-`open_cases.log`.
+`conversion/open_cases.g` decides these open groups: 73 for degrees 49 to
+51 (69 of degree 50, 2 of degree 51) and 368 of degree 52. It first looks
+for a witness: for a block system with kernel K, the normalizer of a Sylow
+p-subgroup of K if the block size p is prime, and K together with Sylow
+subgroups for the primes dividing the number of blocks. Otherwise it
+checks all classes of maximal subgroups. Results and logs are
+`open_cases_result.g`, `open_cases.log` (degrees 49 to 51) and
+`open_cases_result52.g`, `open_cases52.log` (degree 52; run with
+`CONV_DEGREES:=[52,53]` and `CONV_OPEN:="open_cases_result52.g"`).
 
 `conversion/assemble.g` sorts the groups by order, ties by the
 construction index, and writes the data files with `PrintTransGrps` from
 the file `splittrans` of this repository. It also writes the indices of
 the minimally transitive groups, which were appended to
-`data/transminimals.grp`: 2 of degree 49, 86 of degree 50, 4 of degree 51.
-`conversion/index49.csv`, `index50.csv` and `index51.csv` give the
-correspondence between library indices and construction indices.
+`data/transminimals.grp`: 2 of degree 49, 86 of degree 50, 4 of degree 51,
+463 of degree 52 and 1 of degree 53. `conversion/index49.csv` to
+`index53.csv` give the correspondence between library indices and
+construction indices (for degree 52 the position in `all_n52.g` of the
+run of `run52.sh`, for degree 53 the index in PrimGrp).

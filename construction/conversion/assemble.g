@@ -1,14 +1,17 @@
-# Writes the TransGrp data files for degrees 49, 50, 51 with Hulpke's
+# Writes the TransGrp data files for the degrees CONV_DEGREES (default 49,
+# 50, 51) with Hulpke's
 # PrintTransGrps (file splittrans of the TransGrp repository).
 # Order: by group order, ties by the index of the construction.
 LoadPackage("transgrp");;
 Read("splittrans");;
+if not IsBound(CONV_DEGREES) then CONV_DEGREES:=[49,50,51];fi;
+if not IsBound(CONV_OPEN) then CONV_OPEN:="open_cases_result.g";fi;
 (function()
 local deg,recs,f,n,grps,props,i,g,min,open,out,over,o,r;
   # minimality decided separately for the groups the fast tests left open:
   # [degree, construction index, minimal?]
-  over:=ReadAsFunction("open_cases_result.g")();
-  for deg in [49,50,51] do
+  over:=ReadAsFunction(CONV_OPEN)();
+  for deg in CONV_DEGREES do
     recs:=[];
     for f in Filtered(DirectoryContents("out"),
           x->EndsWith(x,Concatenation("_",String(deg),".g"))) do
