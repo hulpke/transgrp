@@ -3,7 +3,7 @@
 This directory documents how the groups of degrees 49 to 53 in
 `data/trans49*.grp` to `data/trans53*.grp` were obtained. It is not needed
 to use the library. The groups were computed with GPT-6 Luna and Claude
-Opus 5.5 on the initiative of Stefanos Aivazidis.
+Opus 5.5 on the initiative of Stefanos Aivazidis and Benjamin Sambale.
 
 | Degree | Imprimitive | Primitive | Total |
 | --- | ---: | ---: | ---: |
