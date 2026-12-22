@@ -22,10 +22,10 @@ Groups of prime degree of course are primitive and were known long before.
 The transitive groups library will contain representatives for all
 transitive permutation groups of degree at most  47. Not all degrees might
 be yet available in the current release. Due to the total number,
-degree 32 and 48 need to be downloaded separately, see section ``Supplemental
+degrees 32 and 48 need to be downloaded separately, see section ``Supplemental
 Downloads'' below.
 
-Two permutations groups of the same degree are considered to be
+Two permutation groups of the same degree are considered to be
 equivalent, if there is a renumbering of points, which maps one group into
 the other one.
 In other words, if they lie in the same conjugacy class under operation
@@ -36,7 +36,7 @@ of the full symmetric group by conjugation.
 
 \>TransitiveGroupsAvailable( <deg> ) F
 
-returns whether the transitive groups groups of degree <deg> are available
+returns whether the transitive groups of degree <deg> are available
 for use. This function should be used to test for the scope of the library
 available.
 
@@ -55,14 +55,14 @@ returns the number of transitive groups of degree <deg> stored in the
 library of transitive groups. The function returns `fail' if <deg> is
 beyond the range of the library.
 
-The arrangement and the names of the groups of degree up to 15 is the same
+The arrangement and the names of the groups of degree up to 15 are the same
 as given in \cite{ConwayHulpkeMcKay98}. With the exception of the symmetric
 and alternating group (which are represented as `SymmetricGroup' and
 `AlternatingGroup') the generators for these groups also conform to this
 paper with the only difference that 0 (which is not permitted in {\GAP} for
 permutations to act on) is always replaced by the degree.
 
-The arrangement for all degrees is intended to be equal to the arangement
+The arrangement for all degrees is intended to be equal to the arrangement
 within the system Magma, thus it should be safe to refer to particular
 (classes of) groups by their index numbers.
 
@@ -97,7 +97,7 @@ gap> TransitiveIdentification(Group((1,2),(1,2,3)));
 \>MinimalTransitiveIndices( <deg> ) F
 
 returns a list of indices of the transitive groups of degree <deg>, which
-are minimally trransitive, i.e. for which every proper subgroup is not
+are minimally transitive, i.e. for which every proper subgroup is not
 transitive.
 
 \beginexample
@@ -117,7 +117,7 @@ of arguments. The first argument in such a pair is a function that can be
 applied to the groups in the library, and the second argument is either a
 single value that this function must return in order to have  this  group
 included in the selection, or a list of such  values. 
-It returns all (ore one) group satisfying the parameters:
+It returns all (or one) group satisfying the parameters:
 
 %notest
 \beginexample
@@ -215,6 +215,6 @@ the `AllTransitiveGroups' selector will not work.
 Conversion of these groups to GAP is due in part to Jesse Lansdown, whose
 help is greatly appreciated
 
-Due to the compressed storage, it is perceivable that the groups of degree 48
+Due to the compressed storage, it is conceivable that the groups of degree 48
 do not work under Windows. This has not been tested and no promise for this
 particular functionality is made.
